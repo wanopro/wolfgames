@@ -3,6 +3,24 @@
 # 각 항목: (이모지, 6개 언어 문장)
 
 CHANGELOG = [
+    dict(ver='2.2', date='2026-12-05', items=[
+        ('💰', dict(
+            ko='💰 여행 정산 · 중간 정산: 금액을 눌러서 실제로 주고받은 만큼 직접 입력 (거스름돈·잔액이 모자랄 때), 0이면 빼고, 차이는 다음 정산으로',
+            en='💰 Split bill · Settle now: tap an amount to enter what was actually paid (when change or cash runs short), 0 skips it, the difference carries over',
+            ja='💰 旅行精算・途中精算：金額をタップして実際にやり取りした額を直接入力（お釣りや手持ちが足りないとき）、0なら除外、差額は次の精算へ',
+            zh='💰 旅行结算 · 中途结算：点金额直接输入实际收付的数目（零钱或余额不够时），0 就跳过，差额转到下次结算',
+            th='💰 หารค่าใช้จ่าย · เคลียร์ระหว่างทาง: แตะยอดเงินเพื่อใส่จำนวนที่จ่ายจริง (เวลาเงินทอนหรือเงินไม่พอ) 0 = ข้าม ส่วนต่างยกไปรอบถัดไป',
+            vi='💰 Chia tiền · Quyết toán giữa chừng: chạm vào số tiền để nhập số thực tế đã trả (khi thiếu tiền lẻ hay tiền mặt), 0 = bỏ qua, phần chênh lệch chuyển sang lần sau',
+        )),
+        ('💱', dict(
+            ko='💱 환율 계산: 처음 칸의 "1"은 흐린 안내 글자로 — 숫자를 누르면 그 숫자부터 바로 입력 (1 지울 필요 없음)',
+            en='💱 Exchange: the "1" in the empty box is now just a faded hint — type a number and it starts right away (no need to delete the 1)',
+            ja='💱 為替計算：最初の「1」は薄い案内文字に — 数字を押すとその数字からすぐ入力（1を消さなくてOK）',
+            zh='💱 汇率换算：一开始的"1"变成浅色提示 — 按数字就直接从该数字开始输入（不用再删掉1）',
+            th='💱 แลกเงิน: เลข "1" ตอนแรกเป็นแค่ตัวอักษรจางๆ — พิมพ์ตัวเลขก็เริ่มจากเลขนั้นทันที (ไม่ต้องลบ 1)',
+            vi='💱 Đổi tiền: số "1" ban đầu giờ chỉ là chữ gợi ý mờ — gõ số là nhập ngay từ số đó (không cần xóa số 1)',
+        )),
+    ]),
     dict(ver='2.1', date='2026-11-28', items=[
         ('💬', dict(
             ko='💬 피드백 주소 변경: 메인 화면 "미니 게임 모음" 옆 링크가 새 게시판 글로 가요',

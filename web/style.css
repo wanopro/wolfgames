@@ -311,6 +311,7 @@ canvas { display: block; touch-action: none; }
 .stres { background: #1F3A2C; border-radius: 16px; padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; }
 .stpay { display: flex; gap: 6px; align-items: center; font-size: 18px; }
 .stpay span { margin-left: auto; font-weight: 900; color: #69F0AE; }
+.stpay .stamt { margin-left: auto; width: 120px; font-size: 18px; font-weight: 900; color: #69F0AE; text-align: right; background: var(--surface2); border: 0; border-bottom: 2px solid #69F0AE; border-radius: 8px; padding: 6px 8px; outline: none; }
 .stshare { color: var(--sub); font-size: 13px; line-height: 1.5; }
 .stex { display: flex; flex-wrap: wrap; align-items: center; background: var(--surface); border-radius: 12px; padding: 8px 4px 8px 12px; }
 .stex-t { flex: 1; font-size: 16px; }

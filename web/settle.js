@@ -81,20 +81,30 @@ export function roundTransfers(out, unit) { return out.map((o) => ({ ...o, amt: 
 function midSheet(root, d, s, done) {
   let unit = 1000; try { const v = +localStorage.getItem('wg-st-unit'); if (ST_UNITS.includes(v)) unit = v; } catch (_) { /* 무시 */ }
   const list = h('div', { style: 'display:flex;flex-direction:column;gap:6px;width:100%' }), chips = h('div', { class: 'strow', style: 'justify-content:center' });
+  // 금액 직접 입력: 사람이 바꾼 금액은 '보내는사람-받는사람' 별로 기억 (단위를 바꿔도 그대로, 0·빈칸이면 뺌)
+  const custom = {}, key = (o) => o.from + '-' + o.to;
   let rows = [];
+  const amtOf = (o) => { const c = custom[key(o)]; return c == null ? o.amt : (parseFloat(c) || 0); };
   const draw = () => {
     rows = roundTransfers(settle(d).out, unit);
     chips.replaceChildren(...ST_UNITS.map((u) => btn(fmt(u), () => { unit = u; try { localStorage.setItem('wg-st-unit', String(u)); } catch (_) { /* 무시 */ } vibe.tap(); draw(); }, 'chip' + (u === unit ? ' on' : ''))));
-    list.replaceChildren(...(rows.length ? rows.map((o) => h('div', { class: 'stpay' }, h('b', {}, d.people[o.from]), ' → ', h('b', {}, d.people[o.to]), h('span', {}, fmt(o.amt)))) : [h('div', { class: 'stpay' }, s.stEven)]));
+    list.replaceChildren(...(rows.length ? rows.map((o) => {
+      const inp = h('input', { type: 'text', inputmode: 'decimal', class: 'stamt', value: custom[key(o)] ?? String(o.amt), placeholder: '0' });
+      inp.addEventListener('focus', () => { try { inp.select(); } catch (_) { /* 무시 */ } });
+      inp.addEventListener('input', () => { const v = inp.value.replace(/[^\d.]/g, ''); if (v !== inp.value) inp.value = v; custom[key(o)] = v; });
+      return h('div', { class: 'stpay' }, h('b', {}, d.people[o.from]), ' → ', h('b', {}, d.people[o.to]), inp);
+    }) : [h('div', { class: 'stpay' }, s.stEven)]));
   };
   draw();
   const ov = h('div', { class: 'overlay' }, h('div', { class: 'dialog' },
     h('div', { class: 'dt' }, s.stMid), h('div', { class: 'ds' }, s.stMidDesc),
     h('div', { class: 'stl' }, s.stUnit), chips, list,
+    h('div', { class: 'ds', style: 'font-size:13px' }, s.stMidEdit),
     btn(s.stMidDone, () => {
-      if (!rows.length) { ov.remove(); return; }
+      const pay = rows.map((o) => ({ ...o, amt: amtOf(o) })).filter((o) => o.amt > 0);
+      if (!pay.length) { ov.remove(); return; }
       const k = d.ex.reduce((m, e) => Math.max(m, e.mid || 0), 0) + 1, at = today();
-      for (const o of rows) d.ex.push({ amt: o.amt, by: o.from, for: [o.to], memo: one(s.stMidTag(k)), mid: k, at });
+      for (const o of pay) d.ex.push({ amt: o.amt, by: o.from, for: [o.to], memo: one(s.stMidTag(k)), mid: k, at });
       vibe.strong(); ov.remove(); done();
     }),
     btn(s.cancel, () => ov.remove(), 'btn alt')));

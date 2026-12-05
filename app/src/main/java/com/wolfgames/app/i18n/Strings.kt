@@ -571,6 +571,7 @@ class Strings {
     lateinit var bbPass: String
     lateinit var bbHold: (Int) -> String
     lateinit var bbNoSensor: String
+    lateinit var stMidEdit: String
 }
 
 val KoStrings = Strings().apply {
@@ -1097,6 +1098,7 @@ val KoStrings = Strings().apply {
     bbPass = "👉 넘겨!"
     bbHold = { "✋ ${it}번, 버텨!" }
     bbNoSensor = "📱 기울기 센서를 쓸 수 없어서 손가락으로 기울여요"
+    stMidEdit = "✏️ 금액을 누르면 실제로 주고받은 만큼 바꿀 수 있어요 (0이면 빼요). 모자라거나 더 준 차이는 다음 정산으로 넘어가요."
 }
 
 val EnStrings = Strings().apply {
@@ -1623,6 +1625,7 @@ val EnStrings = Strings().apply {
     bbPass = "👉 Pass!"
     bbHold = { "✋ Player $it, hold it!" }
     bbNoSensor = "📱 No tilt sensor — drag with your finger"
+    stMidEdit = "✏️ Tap an amount to change it to what was actually paid (0 = skip). Any shortfall or overpayment carries over to the next settle-up."
 }
 
 val JaStrings = Strings().apply {
@@ -2149,6 +2152,7 @@ val JaStrings = Strings().apply {
     bbPass = "👉 次へ！"
     bbHold = { "✋ ${it}番、がんばれ！" }
     bbNoSensor = "📱 傾きセンサーが使えないので指で傾けます"
+    stMidEdit = "✏️ 金額をタップすると実際にやり取りした額に変えられます（0なら除外）。足りない分・多く払った分は次の精算に回ります。"
 }
 
 val ZhStrings = Strings().apply {
@@ -2675,6 +2679,7 @@ val ZhStrings = Strings().apply {
     bbPass = "👉 传！"
     bbHold = { "✋ ${it}号，稳住！" }
     bbNoSensor = "📱 无法使用倾斜感应，用手指拖动"
+    stMidEdit = "✏️ 点金额可以改成实际收付的数目（0 就跳过）。少给或多给的差额会转到下次结算。"
 }
 
 val ThStrings = Strings().apply {
@@ -3201,6 +3206,7 @@ val ThStrings = Strings().apply {
     bbPass = "👉 ส่งต่อ!"
     bbHold = { "✋ คนที่ $it อดทน!" }
     bbNoSensor = "📱 ใช้เซ็นเซอร์เอียงไม่ได้ ใช้นิ้วลากแทน"
+    stMidEdit = "✏️ แตะยอดเงินเพื่อแก้เป็นจำนวนที่จ่ายจริง (0 = ข้าม) ส่วนที่ขาดหรือจ่ายเกินจะยกไปรอบถัดไป"
 }
 
 val ViStrings = Strings().apply {
@@ -3727,6 +3733,7 @@ val ViStrings = Strings().apply {
     bbPass = "👉 Chuyền!"
     bbHold = { "✋ Người số $it, giữ vững!" }
     bbNoSensor = "📱 Không có cảm biến nghiêng — kéo bằng ngón tay"
+    stMidEdit = "✏️ Chạm vào số tiền để sửa theo số thực tế đã trả (0 = bỏ qua). Phần thiếu hoặc trả dư sẽ chuyển sang lần quyết toán sau."
 }
 
 fun stringsFor(lang: Lang): Strings = when (lang) {

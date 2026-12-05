@@ -5,7 +5,7 @@ export const MANUAL = {
   "lead": "미니 게임 모음 · 설치 안내",
   "navAndroid": "🤖 안드로이드 설치",
   "navIphone": "🍎 아이폰 홈 화면 추가",
-  "navNew": "🆕 v2.1 구성",
+  "navNew": "🆕 v2.2 구성",
   "navUpdate": "🔄 업데이트",
   "navFaq": "❓ 자주 묻는 질문",
   "qAndroid": "🤖 안드로이드 앱",
@@ -101,9 +101,9 @@ export const MANUAL = {
    ]
   ],
   "mainT": "🎮 메인 화면",
-  "mainP": "로고 옆 🌐 언어 버튼으로 6개 언어 중에 고를 수 있고, 맨 아래에서 버전(<b>v2.1</b>)을 확인할 수 있어요.",
-  "hNew": "🆕 v2.1 구성",
-  "newIntro": "울프 게임즈 v2.1에는 아래 게임과 기능이 들어 있어요.",
+  "mainP": "로고 옆 🌐 언어 버튼으로 6개 언어 중에 고를 수 있고, 맨 아래에서 버전(<b>v2.2</b>)을 확인할 수 있어요.",
+  "hNew": "🆕 v2.2 구성",
+  "newIntro": "울프 게임즈 v2.2에는 아래 게임과 기능이 들어 있어요.",
   "newFeat": [
    "🌐 6개 언어: 한국어 · English · 日本語 · 简体中文 · ไทย · Tiếng Việt",
    "🆕 🎰 늑대 슬롯머신 · 🧱 늑대 젠가 · ⚖️ 늑대 균형 잡기 · 🃏 늑대 짝 맞추기",
@@ -123,6 +123,8 @@ export const MANUAL = {
   ],
   "hChange": "🛠 최근 수정 내용",
   "changes": [
+   "💰 여행 정산 · 중간 정산: 금액을 눌러서 실제로 주고받은 만큼 직접 입력 (거스름돈·잔액이 모자랄 때), 0이면 빼고, 차이는 다음 정산으로",
+   "💱 환율 계산: 처음 칸의 \"1\"은 흐린 안내 글자로 — 숫자를 누르면 그 숫자부터 바로 입력 (1 지울 필요 없음)",
    "💬 피드백 주소 변경: 메인 화면 \"미니 게임 모음\" 옆 링크가 새 게시판 글로 가요",
    "🎰 🍀 운빨게임에 늑대 슬롯머신 추가: 레버 당기면 그림 3개가 하나씩 멈춰요 — 💀 나오면 벌칙, 🐺 3개면 다 같이, 같은 그림 3개면 지목",
    "🧱 ⚡ 순발력게임에 늑대 젠가 추가: 블록을 꾹 눌러 바깥으로 끌어서 빼기 — 빨리 빼거나 빼는 중에 손이 위아래로 흔들리면 흔들림 게이지가 차고, 꽉 차면 와르르 벌칙",
@@ -393,7 +395,7 @@ export const MANUAL = {
    [
     "🧮 계산기 → <b>🧾 정산</b> 버튼. 같이 간 사람 이름을 넣어요 (2~12명, ➕ 사람 · ✕ 빼기).",
     "돈을 쓸 때마다 <b>금액 · 메모</b>를 넣고, <b>낸 사람</b>과 <b>같이 쓴 사람</b>을 고른 뒤 <b>➕ 쓴 돈 추가</b>.",
-    "<b>정산 결과</b>에 \"A → B 얼마\"처럼 누가 누구한테 얼마 보내면 되는지 나와요 (사람별 쓴 몫도). 기록은 이 휴대폰에만 저장돼요. <b>💰 중간 정산</b>: 1,000원 단위 등으로 반올림해서 받고 남은 차이는 다음으로. <b>📤 내보내기</b>: 엑셀(.csv) · 메모장(.txt)으로 저장하거나 카톡으로 공유."
+    "<b>정산 결과</b>에 \"A → B 얼마\"처럼 누가 누구한테 얼마 보내면 되는지 나와요 (사람별 쓴 몫도). 기록은 이 휴대폰에만 저장돼요. <b>💰 중간 정산</b>: 1,000원 단위 등으로 반올림해서 받고 남은 차이는 다음으로. 금액을 눌러 실제로 받은 만큼 바꿀 수 있어요 (거스름돈이 모자랄 때, 0이면 빼기). <b>📤 내보내기</b>: 엑셀(.csv) · 메모장(.txt)으로 저장하거나 카톡으로 공유."
    ],
    [
     "🧮 계산기 → <b>📏 사이즈</b> 버튼 (계산기에는 <b>🧾 정산</b> 버튼도 있어요).",
@@ -656,7 +658,7 @@ export const MANUAL = {
   "lead": "Mini game collection · Install guide",
   "navAndroid": "🤖 Android install",
   "navIphone": "🍎 iPhone home screen",
-  "navNew": "🆕 What's in v2.1",
+  "navNew": "🆕 What's in v2.2",
   "navUpdate": "🔄 Updates",
   "navFaq": "❓ FAQ",
   "qAndroid": "🤖 Android app",
@@ -752,9 +754,9 @@ export const MANUAL = {
    ]
   ],
   "mainT": "🎮 Main screen",
-  "mainP": "Choose from 6 languages with the 🌐 Language button next to the logo. The version (<b>v2.1</b>) is shown at the bottom.",
-  "hNew": "🆕 What's in v2.1",
-  "newIntro": "Wolf Games v2.1 includes these games and features.",
+  "mainP": "Choose from 6 languages with the 🌐 Language button next to the logo. The version (<b>v2.2</b>) is shown at the bottom.",
+  "hNew": "🆕 What's in v2.2",
+  "newIntro": "Wolf Games v2.2 includes these games and features.",
   "newFeat": [
    "🌐 6 languages: 한국어 · English · 日本語 · 简体中文 · ไทย · Tiếng Việt",
    "🆕 🎰 Wolf Slots · 🧱 Wolf Jenga · ⚖️ Wolf Balance · 🃏 Wolf Memory",
@@ -774,6 +776,8 @@ export const MANUAL = {
   ],
   "hChange": "🛠 Latest changes",
   "changes": [
+   "💰 Split bill · Settle now: tap an amount to enter what was actually paid (when change or cash runs short), 0 skips it, the difference carries over",
+   "💱 Exchange: the \"1\" in the empty box is now just a faded hint — type a number and it starts right away (no need to delete the 1)",
    "💬 Feedback link changed: the link next to \"Mini game collection\" on the main screen now opens the new board post",
    "🎰 New 🍀 Luck game, Wolf Slots: pull the lever and 3 reels stop one by one — 💀 = penalty, 🐺🐺🐺 = everyone, three of a kind = pick someone",
    "🧱 New ⚡ Quick game, Wolf Jenga: press and drag blocks out — pull too fast or let your finger drift up or down and the wobble gauge fills; full gauge = it falls, penalty",
@@ -1044,7 +1048,7 @@ export const MANUAL = {
    [
     "🧮 Calculator → <b>🧾 Split bill</b> button. Enter the travelers' names (2–12, ➕ Person · ✕ to remove).",
     "For each expense, enter the <b>amount · note</b>, pick <b>Paid by</b> and <b>Split between</b>, then <b>➕ Add expense</b>.",
-    "<b>Who pays whom</b> shows lines like \"A → B amount\" (plus everyone's share). Everything stays only on this phone. <b>💰 Settle now</b>: collect rounded amounts (e.g. to 1,000); the leftover carries over. <b>📤 Export</b>: save as Excel (.csv) / text (.txt) or share to a messenger."
+    "<b>Who pays whom</b> shows lines like \"A → B amount\" (plus everyone's share). Everything stays only on this phone. <b>💰 Settle now</b>: collect rounded amounts (e.g. to 1,000); the leftover carries over. Tap an amount to change it to what was actually paid (short on change? 0 skips it). <b>📤 Export</b>: save as Excel (.csv) / text (.txt) or share to a messenger."
    ],
    [
     "🧮 Calculator → <b>📏 Sizes</b> button (the calculator also has a <b>🧾 Split bill</b> button).",
@@ -1307,7 +1311,7 @@ export const MANUAL = {
   "lead": "ミニゲーム集 · インストール案内",
   "navAndroid": "🤖 Androidにインストール",
   "navIphone": "🍎 iPhoneのホーム画面に追加",
-  "navNew": "🆕 v2.1の内容",
+  "navNew": "🆕 v2.2の内容",
   "navUpdate": "🔄 アップデート",
   "navFaq": "❓ よくある質問",
   "qAndroid": "🤖 Androidアプリ",
@@ -1402,9 +1406,9 @@ export const MANUAL = {
    ]
   ],
   "mainT": "🎮 メイン画面",
-  "mainP": "ロゴ横の🌐言語ボタンで6言語から選べます。一番下でバージョン（<b>v2.1</b>）を確認できます。",
-  "hNew": "🆕 v2.1の内容",
-  "newIntro": "ウルフゲームズv2.1には次のゲームと機能が入っています。",
+  "mainP": "ロゴ横の🌐言語ボタンで6言語から選べます。一番下でバージョン（<b>v2.2</b>）を確認できます。",
+  "hNew": "🆕 v2.2の内容",
+  "newIntro": "ウルフゲームズv2.2には次のゲームと機能が入っています。",
   "newFeat": [
    "🌐 6言語：한국어 · English · 日本語 · 简体中文 · ไทย · Tiếng Việt",
    "🆕 🎰 オオカミスロット · 🧱 オオカミジェンガ · ⚖️ オオカミバランス · 🃏 オオカミ神経衰弱",
@@ -1424,6 +1428,8 @@ export const MANUAL = {
   ],
   "hChange": "🛠 最近の変更",
   "changes": [
+   "💰 旅行精算・途中精算：金額をタップして実際にやり取りした額を直接入力（お釣りや手持ちが足りないとき）、0なら除外、差額は次の精算へ",
+   "💱 為替計算：最初の「1」は薄い案内文字に — 数字を押すとその数字からすぐ入力（1を消さなくてOK）",
    "💬 フィードバックのリンク変更：メイン画面「ミニゲーム集」の横のリンクが新しい掲示板の投稿へ",
    "🎰 🍀 運ゲーに オオカミスロット 追加：レバーを引くと絵が3つ順番に止まる — 💀で罰ゲーム、🐺3つでみんな、同じ絵3つで指名",
    "🧱 ⚡ 反射神経ゲームに オオカミジェンガ 追加：ブロックを押して外へ引き抜く — 速すぎたり指が上下にぶれると揺れゲージが溜まり、満タンで崩壊・罰ゲーム",
@@ -1694,7 +1700,7 @@ export const MANUAL = {
    [
     "🧮 電卓 → <b>🧾 精算</b>ボタン。一緒に行く人の名前を入れます（2〜12人、➕ 人・✕ で削除）。",
     "お金を使うたびに<b>金額・メモ</b>を入れ、<b>払った人</b>と<b>一緒に使った人</b>を選んで<b>➕ 支出を追加</b>。",
-    "<b>精算結果</b>に「A → B いくら」のように誰が誰にいくら送ればいいか表示（一人ずつの使った分も）。記録はこのスマホだけに保存。 <b>💰 途中精算</b>：1,000単位などに丸めて受け取り、残りの差額は次へ。<b>📤 書き出し</b>：Excel（.csv）・メモ帳（.txt）で保存、またはLINEなどで共有。"
+    "<b>精算結果</b>に「A → B いくら」のように誰が誰にいくら送ればいいか表示（一人ずつの使った分も）。記録はこのスマホだけに保存。 <b>💰 途中精算</b>：1,000単位などに丸めて受け取り、残りの差額は次へ。 金額をタップすると実際に受け取った額に変えられます（お釣りが足りないとき、0なら除外）。 <b>📤 書き出し</b>：Excel（.csv）・メモ帳（.txt）で保存、またはLINEなどで共有。"
    ],
    [
     "🧮 電卓 → <b>📏 サイズ</b>ボタン（電卓には<b>🧾 精算</b>ボタンもあります）。",
@@ -1957,7 +1963,7 @@ export const MANUAL = {
   "lead": "迷你游戏合集 · 安装说明",
   "navAndroid": "🤖 安卓安装",
   "navIphone": "🍎 iPhone添加到主屏幕",
-  "navNew": "🆕 v2.1内容",
+  "navNew": "🆕 v2.2内容",
   "navUpdate": "🔄 更新",
   "navFaq": "❓ 常见问题",
   "qAndroid": "🤖 安卓应用",
@@ -2052,9 +2058,9 @@ export const MANUAL = {
    ]
   ],
   "mainT": "🎮 主界面",
-  "mainP": "用标志旁边的🌐语言按钮可以在6种语言中选择，最下面可以看到版本（<b>v2.1</b>）。",
-  "hNew": "🆕 v2.1内容",
-  "newIntro": "沃夫游戏v2.1包含以下游戏和功能。",
+  "mainP": "用标志旁边的🌐语言按钮可以在6种语言中选择，最下面可以看到版本（<b>v2.2</b>）。",
+  "hNew": "🆕 v2.2内容",
+  "newIntro": "沃夫游戏v2.2包含以下游戏和功能。",
   "newFeat": [
    "🌐 6种语言：한국어 · English · 日本語 · 简体中文 · ไทย · Tiếng Việt",
    "🆕 🎰 狼老虎机 · 🧱 狼叠叠乐 · ⚖️ 狼平衡 · 🃏 狼狼配对",
@@ -2074,6 +2080,8 @@ export const MANUAL = {
   ],
   "hChange": "🛠 最近修改",
   "changes": [
+   "💰 旅行结算 · 中途结算：点金额直接输入实际收付的数目（零钱或余额不够时），0 就跳过，差额转到下次结算",
+   "💱 汇率换算：一开始的\"1\"变成浅色提示 — 按数字就直接从该数字开始输入（不用再删掉1）",
    "💬 反馈链接已更换：主界面\"迷你游戏合集\"旁的链接现在打开新的帖子",
    "🎰 🍀 拼手气新增 狼老虎机：拉下拉杆3个图案依次停下 — 💀受罚，3个🐺大家一起，3个相同就指定一人",
    "🧱 ⚡ 反应游戏新增 狼叠叠乐：按住积木往外拖 — 拖太快或手指上下晃，摇晃计量条就会上涨，满了就倒，受罚",
@@ -2344,7 +2352,7 @@ export const MANUAL = {
    [
     "🧮 计算器 → <b>🧾 结算</b>按钮。输入同行人的名字（2~12人，➕ 添加 · ✕ 删除）。",
     "每次花钱都输入<b>金额 · 备注</b>，选好<b>付款人</b>和<b>一起分摊的人</b>，再点<b>➕ 添加支出</b>。",
-    "<b>结算结果</b>会显示“A → B 多少钱”，告诉你谁该转给谁多少（还有每人应摊的钱）。记录只保存在这部手机里。 <b>💰 中途结算</b>：按1,000等单位取整先收，剩下的差额留到下次。<b>📤 导出</b>：存成 Excel（.csv）或文本（.txt），或分享到聊天软件。"
+    "<b>结算结果</b>会显示“A → B 多少钱”，告诉你谁该转给谁多少（还有每人应摊的钱）。记录只保存在这部手机里。 <b>💰 中途结算</b>：按1,000等单位取整先收，剩下的差额留到下次。 点金额可改成实际收到的数目（零钱不够时，0 就跳过）。 <b>📤 导出</b>：存成 Excel（.csv）或文本（.txt），或分享到聊天软件。"
    ],
    [
     "🧮 计算器 → <b>📏 尺码</b>按钮（计算器里也有 <b>🧾 结算</b> 按钮）。",
@@ -2607,7 +2615,7 @@ export const MANUAL = {
   "lead": "รวมมินิเกม · วิธีติดตั้ง",
   "navAndroid": "🤖 ติดตั้งบน Android",
   "navIphone": "🍎 เพิ่มลงหน้าจอโฮม iPhone",
-  "navNew": "🆕 มีอะไรใน v2.1",
+  "navNew": "🆕 มีอะไรใน v2.2",
   "navUpdate": "🔄 อัปเดต",
   "navFaq": "❓ คำถามที่พบบ่อย",
   "qAndroid": "🤖 แอป Android",
@@ -2702,9 +2710,9 @@ export const MANUAL = {
    ]
   ],
   "mainT": "🎮 หน้าหลัก",
-  "mainP": "เลือกได้ 6 ภาษาด้วยปุ่ม 🌐 ภาษา ข้างโลโก้ ดูเวอร์ชัน (<b>v2.1</b>) ได้ที่ด้านล่างสุด",
-  "hNew": "🆕 มีอะไรใน v2.1",
-  "newIntro": "Wolf Games v2.1 มีเกมและฟีเจอร์ต่อไปนี้",
+  "mainP": "เลือกได้ 6 ภาษาด้วยปุ่ม 🌐 ภาษา ข้างโลโก้ ดูเวอร์ชัน (<b>v2.2</b>) ได้ที่ด้านล่างสุด",
+  "hNew": "🆕 มีอะไรใน v2.2",
+  "newIntro": "Wolf Games v2.2 มีเกมและฟีเจอร์ต่อไปนี้",
   "newFeat": [
    "🌐 6 ภาษา: 한국어 · English · 日本語 · 简体中文 · ไทย · Tiếng Việt",
    "🆕 🎰 สล็อตหมาป่า · 🧱 เจงก้าหมาป่า · ⚖️ ทรงตัวหมาป่า · 🃏 จับคู่หมาป่า",
@@ -2724,6 +2732,8 @@ export const MANUAL = {
   ],
   "hChange": "🛠 การแก้ไขล่าสุด",
   "changes": [
+   "💰 หารค่าใช้จ่าย · เคลียร์ระหว่างทาง: แตะยอดเงินเพื่อใส่จำนวนที่จ่ายจริง (เวลาเงินทอนหรือเงินไม่พอ) 0 = ข้าม ส่วนต่างยกไปรอบถัดไป",
+   "💱 แลกเงิน: เลข \"1\" ตอนแรกเป็นแค่ตัวอักษรจางๆ — พิมพ์ตัวเลขก็เริ่มจากเลขนั้นทันที (ไม่ต้องลบ 1)",
    "💬 เปลี่ยนลิงก์ส่งความเห็น: ลิงก์ข้าง \"รวมมินิเกม\" ในหน้าหลักจะไปที่โพสต์ใหม่",
    "🎰 เพิ่ม สล็อตหมาป่า ใน 🍀 เกมดวง: ดึงคันโยกแล้วรูป 3 ช่องหยุดทีละช่อง — 💀 โดนทำโทษ, 🐺 3 ตัว ทุกคน, รูปเหมือนกัน 3 อัน ชี้คน",
    "🧱 เพิ่ม เจงก้าหมาป่า ใน ⚡ เกมไหวพริบ: กดบล็อกแล้วลากออก — ลากเร็วหรือนิ้วขยับขึ้นลง เกจโยกจะเพิ่ม เกจเต็มหอถล่ม โดนทำโทษ",
@@ -2994,7 +3004,7 @@ export const MANUAL = {
    [
     "🧮 เครื่องคิดเลข → ปุ่ม <b>🧾 แบ่งจ่าย</b> ใส่ชื่อคนที่ไปด้วยกัน (2–12 คน ➕ คน · ✕ เพื่อลบ)",
     "ทุกครั้งที่จ่ายเงิน ใส่<b>จำนวนเงิน · โน้ต</b> เลือก<b>คนจ่าย</b>และ<b>หารกับใคร</b> แล้วแตะ <b>➕ เพิ่มค่าใช้จ่าย</b>",
-    "<b>ผลการแบ่งจ่าย</b>จะบอกเป็น \"A → B เท่าไหร่\" ว่าใครต้องโอนให้ใคร (พร้อมส่วนที่แต่ละคนใช้) ข้อมูลเก็บในมือถือเครื่องนี้เท่านั้น <b>💰 เคลียร์ระหว่างทาง</b>: ปัดเป็นหลัก 1,000 ฯลฯ แล้วเก็บก่อน ส่วนต่างยกไปรอบหน้า <b>📤 ส่งออก</b>: บันทึกเป็น Excel (.csv) / ข้อความ (.txt) หรือแชร์ไปแชท"
+    "<b>ผลการแบ่งจ่าย</b>จะบอกเป็น \"A → B เท่าไหร่\" ว่าใครต้องโอนให้ใคร (พร้อมส่วนที่แต่ละคนใช้) ข้อมูลเก็บในมือถือเครื่องนี้เท่านั้น <b>💰 เคลียร์ระหว่างทาง</b>: ปัดเป็นหลัก 1,000 ฯลฯ แล้วเก็บก่อน ส่วนต่างยกไปรอบหน้า แตะยอดเงินเพื่อแก้เป็นจำนวนที่ได้รับจริงได้ (เงินทอนไม่พอ, 0 = ข้าม) <b>📤 ส่งออก</b>: บันทึกเป็น Excel (.csv) / ข้อความ (.txt) หรือแชร์ไปแชท"
    ],
    [
     "🧮 เครื่องคิดเลข → ปุ่ม <b>📏 ไซซ์</b> (ในเครื่องคิดเลขมีปุ่ม <b>🧾 แบ่งจ่าย</b> ด้วย)",
@@ -3257,7 +3267,7 @@ export const MANUAL = {
   "lead": "Tuyển tập mini game · Hướng dẫn cài đặt",
   "navAndroid": "🤖 Cài trên Android",
   "navIphone": "🍎 Thêm vào MH chính iPhone",
-  "navNew": "🆕 Có gì trong v2.1",
+  "navNew": "🆕 Có gì trong v2.2",
   "navUpdate": "🔄 Cập nhật",
   "navFaq": "❓ Câu hỏi thường gặp",
   "qAndroid": "🤖 Ứng dụng Android",
@@ -3352,9 +3362,9 @@ export const MANUAL = {
    ]
   ],
   "mainT": "🎮 Màn hình chính",
-  "mainP": "Chọn 1 trong 6 ngôn ngữ bằng nút 🌐 Ngôn ngữ cạnh logo. Phiên bản (<b>v2.1</b>) hiện ở dưới cùng.",
-  "hNew": "🆕 Có gì trong v2.1",
-  "newIntro": "Wolf Games v2.1 gồm các trò chơi và tính năng sau.",
+  "mainP": "Chọn 1 trong 6 ngôn ngữ bằng nút 🌐 Ngôn ngữ cạnh logo. Phiên bản (<b>v2.2</b>) hiện ở dưới cùng.",
+  "hNew": "🆕 Có gì trong v2.2",
+  "newIntro": "Wolf Games v2.2 gồm các trò chơi và tính năng sau.",
   "newFeat": [
    "🌐 6 ngôn ngữ: 한국어 · English · 日本語 · 简体中文 · ไทย · Tiếng Việt",
    "🆕 🎰 Máy quay sói · 🧱 Jenga sói · ⚖️ Giữ thăng bằng sói · 🃏 Lật hình sói",
@@ -3374,6 +3384,8 @@ export const MANUAL = {
   ],
   "hChange": "🛠 Thay đổi gần đây",
   "changes": [
+   "💰 Chia tiền · Quyết toán giữa chừng: chạm vào số tiền để nhập số thực tế đã trả (khi thiếu tiền lẻ hay tiền mặt), 0 = bỏ qua, phần chênh lệch chuyển sang lần sau",
+   "💱 Đổi tiền: số \"1\" ban đầu giờ chỉ là chữ gợi ý mờ — gõ số là nhập ngay từ số đó (không cần xóa số 1)",
    "💬 Đổi link góp ý: link bên cạnh \"Tuyển tập mini game\" ở màn hình chính giờ mở bài viết mới",
    "🎰 Thêm Máy quay sói vào 🍀 Trò may rủi: kéo cần, 3 ô dừng lần lượt — 💀 bị phạt, 🐺 3 con cả nhóm, 3 hình giống nhau thì chỉ định",
    "🧱 Thêm Jenga sói vào ⚡ Trò phản xạ: giữ và kéo khối ra — kéo nhanh hoặc ngón tay lệch lên xuống thì thanh lắc tăng, đầy là đổ, bị phạt",
@@ -3644,7 +3656,7 @@ export const MANUAL = {
    [
     "🧮 Máy tính → nút <b>🧾 Chia tiền</b>. Nhập tên những người đi cùng (2–12 người, ➕ Người · ✕ để bỏ).",
     "Mỗi lần chi tiền, nhập <b>số tiền · ghi chú</b>, chọn <b>Người trả</b> và <b>Chia cho</b>, rồi chạm <b>➕ Thêm khoản chi</b>.",
-    "<b>Kết quả</b> hiện dạng \"A → B bao nhiêu\" để biết ai chuyển cho ai bao nhiêu (kèm phần chi của từng người). Mọi thứ chỉ lưu trên điện thoại này. <b>💰 Chốt giữa chừng</b>: làm tròn (vd theo 1,000) rồi thu, phần chênh lệch chuyển sang lần sau. <b>📤 Xuất ra</b>: lưu Excel (.csv) / văn bản (.txt) hoặc chia sẻ qua chat."
+    "<b>Kết quả</b> hiện dạng \"A → B bao nhiêu\" để biết ai chuyển cho ai bao nhiêu (kèm phần chi của từng người). Mọi thứ chỉ lưu trên điện thoại này. <b>💰 Chốt giữa chừng</b>: làm tròn (vd theo 1,000) rồi thu, phần chênh lệch chuyển sang lần sau. Chạm vào số tiền để sửa theo số thực nhận (khi thiếu tiền lẻ, 0 = bỏ qua). <b>📤 Xuất ra</b>: lưu Excel (.csv) / văn bản (.txt) hoặc chia sẻ qua chat."
    ],
    [
     "🧮 Máy tính → nút <b>📏 Cỡ</b> (máy tính còn có nút <b>🧾 Chia tiền</b>).",

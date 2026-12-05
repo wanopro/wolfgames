@@ -366,7 +366,8 @@ fun ExchangeScreen(onBack: () -> Unit, langCode: String) {
     var from by remember { mutableStateOf(prefs.getString("fx_from", null) ?: HOME_CUR[langCode] ?: "USD") }
     var to by remember { mutableStateOf(prefs.getString("fx_to", null) ?: if (from == "USD") "KRW" else "USD") }
     if (to == from) to = if (from == "USD") "KRW" else "USD"
-    var amount by remember { mutableStateOf(CalcState.value().let { if (it > 0) fmt(it, 2).replace(",", "") else "1" }) }
+    // 계산기 값이 없으면 칸은 비워 두고 흐린 "1"만 보여줌 → 숫자를 누르면 그 숫자부터 바로 입력 (비어 있으면 1로 계산)
+    var amount by remember { mutableStateOf(CalcState.value().let { if (it > 0) fmt(it, 2).replace(",", "") else "" }) }
     var rates by remember { mutableStateOf<Rates?>(null) }
     var status by remember { mutableStateOf(s.fxLoading) }
     var statusColor by remember { mutableStateOf(WG.SubText) }
@@ -425,6 +426,12 @@ fun ExchangeScreen(onBack: () -> Unit, langCode: String) {
                     textStyle = TextStyle(color = WG.Text, fontSize = 34.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.End),
                     cursorBrush = SolidColor(WG.Accent),
                     modifier = Modifier.fillMaxWidth(),
+                    decorationBox = { inner ->
+                        Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.CenterEnd) {
+                            if (amount.isEmpty()) Text("1", color = WG.SubText, fontSize = 34.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.End, modifier = Modifier.fillMaxWidth())
+                            inner()
+                        }
+                    },
                 )
             }
             Box(
@@ -433,7 +440,7 @@ fun ExchangeScreen(onBack: () -> Unit, langCode: String) {
                     .padding(horizontal = 22.dp, vertical = 6.dp),
             ) { Text("⇅", color = WG.Accent, fontSize = 26.sp, fontWeight = FontWeight.Bold) }
             CurrencyBox(to, curName(to, langCode), onPick = { picking = "to" }) {
-                val a = amount.toDoubleOrNull() ?: 0.0
+                val a = if (amount.isEmpty()) 1.0 else amount.toDoubleOrNull() ?: 0.0
                 Text(
                     if (rate.isNaN()) "—" else fmt(a * rate, if (to in NO_DECIMALS) 0 else 2),
                     color = WG.Accent, fontSize = 34.sp, fontWeight = FontWeight.Black, textAlign = TextAlign.End, modifier = Modifier.fillMaxWidth(),

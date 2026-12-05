@@ -6,6 +6,10 @@ data class ChangeItem(val emoji: String, val text: Map<String, String>)
 data class Release(val version: String, val date: String, val items: List<ChangeItem>)
 
 val CHANGELOG = listOf(
+    Release("2.2", "2026-12-05", listOf(
+        ChangeItem("💰", mapOf("ko" to "💰 여행 정산 · 중간 정산: 금액을 눌러서 실제로 주고받은 만큼 직접 입력 (거스름돈·잔액이 모자랄 때), 0이면 빼고, 차이는 다음 정산으로", "en" to "💰 Split bill · Settle now: tap an amount to enter what was actually paid (when change or cash runs short), 0 skips it, the difference carries over", "ja" to "💰 旅行精算・途中精算：金額をタップして実際にやり取りした額を直接入力（お釣りや手持ちが足りないとき）、0なら除外、差額は次の精算へ", "zh" to "💰 旅行结算 · 中途结算：点金额直接输入实际收付的数目（零钱或余额不够时），0 就跳过，差额转到下次结算", "th" to "💰 หารค่าใช้จ่าย · เคลียร์ระหว่างทาง: แตะยอดเงินเพื่อใส่จำนวนที่จ่ายจริง (เวลาเงินทอนหรือเงินไม่พอ) 0 = ข้าม ส่วนต่างยกไปรอบถัดไป", "vi" to "💰 Chia tiền · Quyết toán giữa chừng: chạm vào số tiền để nhập số thực tế đã trả (khi thiếu tiền lẻ hay tiền mặt), 0 = bỏ qua, phần chênh lệch chuyển sang lần sau")),
+        ChangeItem("💱", mapOf("ko" to "💱 환율 계산: 처음 칸의 \"1\"은 흐린 안내 글자로 — 숫자를 누르면 그 숫자부터 바로 입력 (1 지울 필요 없음)", "en" to "💱 Exchange: the \"1\" in the empty box is now just a faded hint — type a number and it starts right away (no need to delete the 1)", "ja" to "💱 為替計算：最初の「1」は薄い案内文字に — 数字を押すとその数字からすぐ入力（1を消さなくてOK）", "zh" to "💱 汇率换算：一开始的\"1\"变成浅色提示 — 按数字就直接从该数字开始输入（不用再删掉1）", "th" to "💱 แลกเงิน: เลข \"1\" ตอนแรกเป็นแค่ตัวอักษรจางๆ — พิมพ์ตัวเลขก็เริ่มจากเลขนั้นทันที (ไม่ต้องลบ 1)", "vi" to "💱 Đổi tiền: số \"1\" ban đầu giờ chỉ là chữ gợi ý mờ — gõ số là nhập ngay từ số đó (không cần xóa số 1)")),
+    )),
     Release("2.1", "2026-11-28", listOf(
         ChangeItem("💬", mapOf("ko" to "💬 피드백 주소 변경: 메인 화면 \"미니 게임 모음\" 옆 링크가 새 게시판 글로 가요", "en" to "💬 Feedback link changed: the link next to \"Mini game collection\" on the main screen now opens the new board post", "ja" to "💬 フィードバックのリンク変更：メイン画面「ミニゲーム集」の横のリンクが新しい掲示板の投稿へ", "zh" to "💬 反馈链接已更换：主界面\"迷你游戏合集\"旁的链接现在打开新的帖子", "th" to "💬 เปลี่ยนลิงก์ส่งความเห็น: ลิงก์ข้าง \"รวมมินิเกม\" ในหน้าหลักจะไปที่โพสต์ใหม่", "vi" to "💬 Đổi link góp ý: link bên cạnh \"Tuyển tập mini game\" ở màn hình chính giờ mở bài viết mới")),
     )),

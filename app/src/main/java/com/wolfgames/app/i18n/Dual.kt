@@ -539,4 +539,5 @@ private fun build(a: Strings, b: Strings): Strings = Strings().apply {
     bbPass = join2(a.bbPass, b.bbPass)
     bbHold = { p0 -> join2(a.bbHold(p0), b.bbHold(p0)) }
     bbNoSensor = join2(a.bbNoSensor, b.bbNoSensor)
+    stMidEdit = join2(a.stMidEdit, b.stMidEdit)
 }

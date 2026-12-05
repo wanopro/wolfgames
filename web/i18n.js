@@ -521,6 +521,7 @@ export const STRINGS = {
     bbPass: "👉 넘겨!",
     bbHold: (it) => `✋ ${it}번, 버텨!`,
     bbNoSensor: "📱 기울기 센서를 쓸 수 없어서 손가락으로 기울여요",
+    stMidEdit: "✏️ 금액을 누르면 실제로 주고받은 만큼 바꿀 수 있어요 (0이면 빼요). 모자라거나 더 준 차이는 다음 정산으로 넘어가요.",
   },
   en: {
     appName: "Wolf Games",
@@ -1043,6 +1044,7 @@ export const STRINGS = {
     bbPass: "👉 Pass!",
     bbHold: (it) => `✋ Player ${it}, hold it!`,
     bbNoSensor: "📱 No tilt sensor — drag with your finger",
+    stMidEdit: "✏️ Tap an amount to change it to what was actually paid (0 = skip). Any shortfall or overpayment carries over to the next settle-up.",
   },
   ja: {
     appName: "ウルフゲームズ",
@@ -1565,6 +1567,7 @@ export const STRINGS = {
     bbPass: "👉 次へ！",
     bbHold: (it) => `✋ ${it}番、がんばれ！`,
     bbNoSensor: "📱 傾きセンサーが使えないので指で傾けます",
+    stMidEdit: "✏️ 金額をタップすると実際にやり取りした額に変えられます（0なら除外）。足りない分・多く払った分は次の精算に回ります。",
   },
   zh: {
     appName: "沃夫游戏",
@@ -2087,6 +2090,7 @@ export const STRINGS = {
     bbPass: "👉 传！",
     bbHold: (it) => `✋ ${it}号，稳住！`,
     bbNoSensor: "📱 无法使用倾斜感应，用手指拖动",
+    stMidEdit: "✏️ 点金额可以改成实际收付的数目（0 就跳过）。少给或多给的差额会转到下次结算。",
   },
   th: {
     appName: "Wolf Games",
@@ -2609,6 +2613,7 @@ export const STRINGS = {
     bbPass: "👉 ส่งต่อ!",
     bbHold: (it) => `✋ คนที่ ${it} อดทน!`,
     bbNoSensor: "📱 ใช้เซ็นเซอร์เอียงไม่ได้ ใช้นิ้วลากแทน",
+    stMidEdit: "✏️ แตะยอดเงินเพื่อแก้เป็นจำนวนที่จ่ายจริง (0 = ข้าม) ส่วนที่ขาดหรือจ่ายเกินจะยกไปรอบถัดไป",
   },
   vi: {
     appName: "Wolf Games",
@@ -3131,5 +3136,6 @@ export const STRINGS = {
     bbPass: "👉 Chuyền!",
     bbHold: (it) => `✋ Người số ${it}, giữ vững!`,
     bbNoSensor: "📱 Không có cảm biến nghiêng — kéo bằng ngón tay",
+    stMidEdit: "✏️ Chạm vào số tiền để sửa theo số thực tế đã trả (0 = bỏ qua). Phần thiếu hoặc trả dư sẽ chuyển sang lần quyết toán sau.",
   },
 };

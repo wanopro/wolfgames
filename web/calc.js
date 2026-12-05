@@ -219,12 +219,14 @@ export function exchange(root, back) {
   try { Object.assign(sel, JSON.parse(localStorage.getItem('wg-fx-sel') || '{}')); } catch (_) { /* 무시 */ }
   if (!sel.to || sel.to === sel.from) sel.to = sel.from === 'USD' ? 'KRW' : 'USD';
   let rates = null, status = s.fxLoading, statusCls = '';
-  let amount = calcValue() > 0 ? String(Math.round(calcValue() * 100) / 100) : '1';
+  // 계산기 값이 없으면 칸은 비워 두고 흐린 '1'만 보여줌 → 숫자를 누르면 그 숫자부터 바로 입력 (비어 있으면 1로 계산)
+  let amount = calcValue() > 0 ? String(Math.round(calcValue() * 100) / 100) : '';
   const save = () => { try { localStorage.setItem('wg-fx-sel', JSON.stringify(sel)); } catch (_) { /* 무시 */ } };
 
   const body = h('div', { class: 'scroll' });
   root.append(top(s.fxTitle, back, btn('↻', () => refresh(true), 'tbtn accent')), body);
-  const input = h('input', { type: 'text', inputmode: 'decimal', value: amount, style: 'width:100%;background:transparent;border:0;color:var(--text);font-size:34px;font-weight:700;text-align:right;outline:none' });
+  const input = h('input', { type: 'text', inputmode: 'decimal', value: amount, placeholder: '1', style: 'width:100%;background:transparent;border:0;color:var(--text);font-size:34px;font-weight:700;text-align:right;outline:none' });
+  input.addEventListener('focus', () => { try { input.select(); } catch (_) { /* 무시 */ } }); // 계산기에서 넘어온 값도 누르면 통째로 바뀜
   input.addEventListener('input', () => { amount = input.value.replace(/[^\d.]/g, ''); calc(); });
   const resEl = h('div', { style: 'font-size:34px;font-weight:900;color:var(--accent);text-align:right;word-break:break-all' });
   const rateEl = h('div', { style: 'color:var(--sub);font-size:14px;text-align:center' });
@@ -249,7 +251,7 @@ export function exchange(root, back) {
     statusEl.textContent = status; statusEl.className = statusCls;
     if (!rates) { resEl.textContent = '—'; rateEl.textContent = ''; return; }
     const r = rates.rates[sel.to] / rates.rates[sel.from];
-    const a = parseFloat(amount) || 0;
+    const a = amount === '' ? 1 : (parseFloat(amount) || 0);
     resEl.textContent = fmt(a * r, NO_DECIMALS.includes(sel.to) ? 0 : 2);
     rateEl.textContent = `1 ${sel.from} = ${fmt(r, r < 1 ? 6 : 4)} ${sel.to}`;
   };

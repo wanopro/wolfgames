@@ -27,6 +27,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -140,6 +141,25 @@ private fun Field(value: String, hint: String, kb: KeyboardType, modifier: Modif
     }
 }
 
+private fun plainNum(v: Double): String { val r = Math.round(v * 100) / 100.0; return if (r == Math.floor(r)) r.toLong().toString() else r.toString() }
+
+/** 중간 정산 금액 칸: 누르면 통째로 선택돼서 바로 새 금액을 칠 수 있음 */
+@Composable
+private fun MoneyField(value: String, onChange: (String) -> Unit) {
+    var tf by remember { mutableStateOf(androidx.compose.ui.text.input.TextFieldValue(value)) }
+    if (tf.text != value) tf = tf.copy(text = value, selection = androidx.compose.ui.text.TextRange(value.length))
+    BasicTextField(
+        value = tf,
+        onValueChange = { v -> val t = v.text.filter { it.isDigit() || it == '.' }; tf = v.copy(text = t); onChange(t) },
+        singleLine = true,
+        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
+        textStyle = TextStyle(color = Color(0xFF69F0AE), fontSize = 18.sp, fontWeight = FontWeight.Black, textAlign = androidx.compose.ui.text.style.TextAlign.End),
+        cursorBrush = SolidColor(WG.Accent),
+        modifier = Modifier.width(120.dp).clip(RoundedCornerShape(8.dp)).background(WG.Surface2).padding(horizontal = 8.dp, vertical = 6.dp)
+            .onFocusChanged { if (it.isFocused) tf = tf.copy(selection = androidx.compose.ui.text.TextRange(0, tf.text.length)) },
+    )
+}
+
 @Composable
 private fun Chip(label: String, on: Boolean, onClick: () -> Unit) {
     Text(label, color = if (on) Color.Black else WG.Text, fontSize = 14.sp, fontWeight = FontWeight.Bold,
@@ -160,6 +180,7 @@ fun SettleScreen(onBack: () -> Unit) {
     var ask by remember { mutableStateOf(false) }
     var showExport by remember { mutableStateOf(false) }
     var showMid by remember { mutableStateOf(false) }
+    val midCustom = remember { androidx.compose.runtime.mutableStateMapOf<String, String>() }
     var saved by remember { mutableStateOf("") }
     val prefs = remember { ctx.getSharedPreferences("wolfgames", Context.MODE_PRIVATE) }
     var unit by remember { mutableIntStateOf(prefs.getInt("st_unit", 1000).let { if (it in ST_UNITS) it else 1000 }) }
@@ -261,21 +282,25 @@ fun SettleScreen(onBack: () -> Unit) {
             Text(s.stUnit, color = WG.SubText, fontSize = 14.sp, fontWeight = FontWeight.Bold)
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) { ST_UNITS.forEach { u -> Chip(fmtMoney(u.toDouble()), u == unit) { vibe.tap(); unit = u; prefs.edit().putInt("st_unit", u).apply() } } }
             if (rows.isEmpty()) Text(s.stEven, color = WG.Text, fontSize = 18.sp)
+            // 금액 직접 입력: 바꾼 금액은 '보내는사람-받는사람' 별로 기억 (단위를 바꿔도 그대로, 0·빈칸이면 뺌)
             rows.forEach { o ->
+                val key = "${o.from}-${o.to}"
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                     Text("${people.getOrElse(o.from) { "?" }} → ${people.getOrElse(o.to) { "?" }}", color = WG.Text, fontSize = 18.sp, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
-                    Text(fmtMoney(o.amt), color = Color(0xFF69F0AE), fontSize = 18.sp, fontWeight = FontWeight.Black)
+                    MoneyField(midCustom[key] ?: plainNum(o.amt)) { midCustom[key] = it }
                 }
             }
+            Text(s.stMidEdit, color = WG.SubText, fontSize = 13.sp, lineHeight = 18.sp)
             BigButton(s.stMidDone, Modifier.fillMaxWidth()) {
-                if (rows.isNotEmpty()) {
+                val pay = rows.map { o -> val c = midCustom["${o.from}-${o.to}"]; o.copy(amt = if (c == null) o.amt else c.toDoubleOrNull() ?: 0.0) }.filter { it.amt > 0 }
+                if (pay.isNotEmpty()) {
                     val k = (ex.maxOfOrNull { it.mid } ?: 0) + 1; val at = today()
-                    rows.forEach { o -> ex.add(Expense(o.amt, o.from, listOf(o.to), one(s.stMidTag(k)), at, k)) }
+                    pay.forEach { o -> ex.add(Expense(o.amt, o.from, listOf(o.to), one(s.stMidTag(k)), at, k)) }
                     vibe.strong(); commit()
                 }
-                showMid = false
+                midCustom.clear(); showMid = false
             }
-            BigButton(s.cancel, Modifier.fillMaxWidth(), color = WG.Surface2, contentColor = WG.Text) { showMid = false }
+            BigButton(s.cancel, Modifier.fillMaxWidth(), color = WG.Surface2, contentColor = WG.Text) { midCustom.clear(); showMid = false }
         }
     }
 }
