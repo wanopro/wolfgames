@@ -5,7 +5,7 @@ export const MANUAL = {
   "lead": "미니 게임 모음 · 설치 안내",
   "navAndroid": "🤖 안드로이드 설치",
   "navIphone": "🍎 아이폰 홈 화면 추가",
-  "navNew": "🆕 v2.2 구성",
+  "navNew": "🆕 v2.3 구성",
   "navUpdate": "🔄 업데이트",
   "navFaq": "❓ 자주 묻는 질문",
   "qAndroid": "🤖 안드로이드 앱",
@@ -101,11 +101,12 @@ export const MANUAL = {
    ]
   ],
   "mainT": "🎮 메인 화면",
-  "mainP": "로고 옆 🌐 언어 버튼으로 6개 언어 중에 고를 수 있고, 맨 아래에서 버전(<b>v2.2</b>)을 확인할 수 있어요.",
-  "hNew": "🆕 v2.2 구성",
-  "newIntro": "울프 게임즈 v2.2에는 아래 게임과 기능이 들어 있어요.",
+  "mainP": "로고 옆 🌐 언어 버튼으로 6개 언어 중에 고를 수 있고, 맨 아래에서 버전(<b>v2.3</b>)을 확인할 수 있어요.",
+  "hNew": "🆕 v2.3 구성",
+  "newIntro": "울프 게임즈 v2.3에는 아래 게임과 기능이 들어 있어요.",
   "newFeat": [
    "🌐 6개 언어: 한국어 · English · 日本語 · 简体中文 · ไทย · Tiếng Việt",
+   "🆕 v2.3: 🔮 숫자 맞추기 · 🗣️ 회화 발음 표기 · ☝️ 손가락선택 두 번 톡톡",
    "🆕 🎰 늑대 슬롯머신 · 🧱 늑대 젠가 · ⚖️ 늑대 균형 잡기 · 🃏 늑대 짝 맞추기",
    "✨ v1.9: 🐺 늑대 야바위 · 📤 공유 · 🏁 늑대달리기 순위 크게 · 🍺 늑대컬링 → 🐺 늑대게임 · 🎯 \"벌칙\" · \"당첨\"으로 통일",
    "✨ v1.8: 🏗️ 탑 쌓기 · 🔴 따라 하기 · 🍺 늑대컬링 · ✂️ 폭탄 선 자르기 · 📏 사이즈 변환표 · 💰 중간 정산 · 📤 내보내기 · 🔄 업데이트 확인",
@@ -123,13 +124,11 @@ export const MANUAL = {
   ],
   "hChange": "🛠 최근 수정 내용",
   "changes": [
+   "🔮 🎲 주사위게임에 숫자 맞추기 추가: 매판 숫자를 정하면(직접 · 🎲 랜덤) 가운데 크게 — 각자 손가락을 꾹 눌러 굴리고, 그 숫자가 나온 사람이 당첨! 두 번 톡톡 = 새 숫자",
+   "🗣️ 회화 카드: 앱 언어로 발음 표기 — 한국어는 한글(สวัสดี → 싸왓디), 일본어는 가타카나, 태국어는 태국 글자, 영어·중국어·베트남어는 로마자로 보여줘요",
+   "☝️ 손가락선택: 결과 화면에서 두 번 톡톡 눌러야 다시 시작 (실수로 한 번 닿아도 안 지워져요)",
    "💰 여행 정산 · 중간 정산: 금액을 눌러서 실제로 주고받은 만큼 직접 입력 (거스름돈·잔액이 모자랄 때), 0이면 빼고, 차이는 다음 정산으로",
-   "💱 환율 계산: 처음 칸의 \"1\"은 흐린 안내 글자로 — 숫자를 누르면 그 숫자부터 바로 입력 (1 지울 필요 없음)",
-   "💬 피드백 주소 변경: 메인 화면 \"미니 게임 모음\" 옆 링크가 새 게시판 글로 가요",
-   "🎰 🍀 운빨게임에 늑대 슬롯머신 추가: 레버 당기면 그림 3개가 하나씩 멈춰요 — 💀 나오면 벌칙, 🐺 3개면 다 같이, 같은 그림 3개면 지목",
-   "🧱 ⚡ 순발력게임에 늑대 젠가 추가: 블록을 꾹 눌러 바깥으로 끌어서 빼기 — 빨리 빼거나 빼는 중에 손이 위아래로 흔들리면 흔들림 게이지가 차고, 꽉 차면 와르르 벌칙",
-   "⚖️ ⚡ 순발력게임에 늑대 균형 잡기 추가: 폰을 기울여서 늑대를 접시 위에 — 6초 버티면 \"넘겨!\" (3초 동안 늑대 멈춤), 넘길 때마다 🔥 Lv 업 (접시 작고 미끄럽게·바람 세고 계속 밀기), 떨어뜨리면 벌칙",
-   "🃏 ⚔️ 대결게임에 늑대 짝 맞추기 추가: 카드 2장씩 뒤집어 같은 늑대 찾기 (2~6명, 4~10쌍) — 점수 제일 낮은 사람이 벌칙"
+   "💱 환율 계산: 처음 칸의 \"1\"은 흐린 안내 글자로 — 숫자를 누르면 그 숫자부터 바로 입력 (1 지울 필요 없음)"
   ],
   "hUpdate": "🔄 업데이트",
   "updA": "<b>안드로이드</b>: 같은 QR이나 같은 버튼으로 새 APK를 받아 설치하면 됩니다. <b>기존 앱을 지우지 않고</b> 덮어 설치돼요.",
@@ -191,6 +190,11 @@ export const MANUAL = {
     "인원(2~4명), 주사위 개수(2~4개), 계산 방법(더하기·곱하기)을 정해요.",
     "폰을 가운데 두면 화면이 인원수만큼 똑같이 나뉘어요. 자기 영역을 탭하면 주사위가 굴러가요.",
     "모두 굴리면 <b>👑 최고</b>와 <b>💀 최저</b>가 표시돼요. 가운데 원을 누르면 다시!"
+   ],
+   [
+    "🎲 주사위 → <b>🔮 숫자 맞추기</b>. 이번 판 숫자를 1~6 중에 누르거나 <b>🎲 랜덤으로 정하기</b>. 고른 숫자가 가운데 크게 떠요.",
+    "각자 화면에 손가락을 <b>0.5초 꾹</b> 눌렀다 떼면 그 자리에 주사위가 나와요 (여러 명 동시에 돼요).",
+    "가운데 숫자가 나온 사람은 빨갛게 <b>당첨! 💀</b> — 벌칙. <b>두 번 톡톡</b>(또는 위 🔄 새 숫자) 누르면 새 숫자로 다음 판."
    ],
    [
     "인원(2~8명)을 정해요. <b>누적</b> 옵션을 켜면 성공할 때마다 벌칙이 1개씩 쌓여요.",
@@ -300,7 +304,7 @@ export const MANUAL = {
    [
     "🍀 운빨게임 → <b>☝️ 손가락선택</b>. 걸릴 인원(1~9명)을 정하고 시작해요.",
     "다 같이 화면에 손가락을 하나씩 올려요. 손가락마다 다른 색 원이 생겨요.",
-    "모두 손을 떼고 0.5초가 지나면 걸린 사람 자리에만 늑대가 나타나 <b>메롱~</b> 하고 약올려요. 화면을 탭하면 다시 해요."
+    "모두 손을 떼고 0.5초가 지나면 걸린 사람 자리에만 늑대가 나타나 <b>메롱~</b> 하고 약올려요. 화면을 두 번 톡톡 누르면 다시 해요."
    ],
    [
     "인원(2~9명)과 결과 시간(3~30초)을 정하고, <b>각자 동물을 골라요</b> (12종, 누른 순서대로 레인 번호).",
@@ -389,7 +393,7 @@ export const MANUAL = {
    ],
    [
     "메인 화면 <b>🗣️ 회화</b> 버튼. 먼저 <b>보여줄 언어</b>(상대방 나라 말)를 고르고, 아래 묶음 — 👋 인사 · 🚕 교통 · 🍜 식당 · 🏨 숙소 · 🍻 술집 · 🛍️ 쇼핑·도움 · 🤬 장난 욕 — 중 하나를 골라요.",
-    "문장을 누르면 <b>흰 화면에 큰 글씨</b>로 상대방 말이 나와요 (아래엔 내 말 작게). ‹ › 로 같은 묶음 안에서 넘겨요.",
+    "문장을 누르면 <b>흰 화면에 큰 글씨</b>로 상대방 말이 나와요 (아래엔 내 말 작게). ‹ › 로 같은 묶음 안에서 넘겨요. 그 아래 <b>파란 글씨</b>는 내 앱 언어로 적은 발음이에요 (예: สวัสดี → 싸왓디).",
     "<b>🔊 들려주기</b>를 누르면 그 나라 말로 읽어줘요. 문장 95개, 인터넷 없이 돼요 (음성은 휴대폰에 그 언어 음성이 있어야 해요)."
    ],
    [
@@ -428,6 +432,10 @@ export const MANUAL = {
    [
     "how-duel",
     "duelTitle"
+   ],
+   [
+    "how-nmatch",
+    "nmTitle"
    ],
    [
     "how-updown",
@@ -608,6 +616,7 @@ export const MANUAL = {
    "🎲",
    "🎯",
    "⚔️",
+   "🔮",
    "↕️",
    "🇻🇳",
    "👑",
@@ -658,7 +667,7 @@ export const MANUAL = {
   "lead": "Mini game collection · Install guide",
   "navAndroid": "🤖 Android install",
   "navIphone": "🍎 iPhone home screen",
-  "navNew": "🆕 What's in v2.2",
+  "navNew": "🆕 What's in v2.3",
   "navUpdate": "🔄 Updates",
   "navFaq": "❓ FAQ",
   "qAndroid": "🤖 Android app",
@@ -754,11 +763,12 @@ export const MANUAL = {
    ]
   ],
   "mainT": "🎮 Main screen",
-  "mainP": "Choose from 6 languages with the 🌐 Language button next to the logo. The version (<b>v2.2</b>) is shown at the bottom.",
-  "hNew": "🆕 What's in v2.2",
-  "newIntro": "Wolf Games v2.2 includes these games and features.",
+  "mainP": "Choose from 6 languages with the 🌐 Language button next to the logo. The version (<b>v2.3</b>) is shown at the bottom.",
+  "hNew": "🆕 What's in v2.3",
+  "newIntro": "Wolf Games v2.3 includes these games and features.",
   "newFeat": [
    "🌐 6 languages: 한국어 · English · 日本語 · 简体中文 · ไทย · Tiếng Việt",
+   "🆕 v2.3: 🔮 Number Match · 🗣️ phrase pronunciation · ☝️ Finger Pick double-tap",
    "🆕 🎰 Wolf Slots · 🧱 Wolf Jenga · ⚖️ Wolf Balance · 🃏 Wolf Memory",
    "✨ v1.9: 🐺 Wolf Shell Game · 📤 Share · 🏁 Big Wolf Race rankings · 🍺 Wolf Curling → 🐺 Wolf Games · 🎯 \"penalty\" / \"you're it\" everywhere",
    "✨ v1.8: 🏗️ Tower Stack · 🔴 Copy Me · 🍺 Wolf Curling · ✂️ Cut the Wire · 📏 Size Chart · 💰 Settle now · 📤 Export · 🔄 Check for updates",
@@ -776,13 +786,11 @@ export const MANUAL = {
   ],
   "hChange": "🛠 Latest changes",
   "changes": [
+   "🔮 New in 🎲 Dice, Number Match: pick a number each round (or 🎲 random), shown big in the middle — everyone holds a finger to roll, whoever rolls it is it! Double-tap = new number",
+   "🗣️ Phrase Cards: pronunciation in your app language — Latin letters for English, Chinese and Vietnamese (สวัสดี → sa-wat-di), Hangul for Korean, katakana for Japanese, Thai script for Thai",
+   "☝️ Finger Pick: double-tap to start again from the result screen (a single accidental touch no longer clears it)",
    "💰 Split bill · Settle now: tap an amount to enter what was actually paid (when change or cash runs short), 0 skips it, the difference carries over",
-   "💱 Exchange: the \"1\" in the empty box is now just a faded hint — type a number and it starts right away (no need to delete the 1)",
-   "💬 Feedback link changed: the link next to \"Mini game collection\" on the main screen now opens the new board post",
-   "🎰 New 🍀 Luck game, Wolf Slots: pull the lever and 3 reels stop one by one — 💀 = penalty, 🐺🐺🐺 = everyone, three of a kind = pick someone",
-   "🧱 New ⚡ Quick game, Wolf Jenga: press and drag blocks out — pull too fast or let your finger drift up or down and the wobble gauge fills; full gauge = it falls, penalty",
-   "⚖️ New ⚡ Quick game, Wolf Balance: tilt the phone to keep the wolf on the plate — after 6s \"Pass!\" (wolf freezes 3s), every pass is 🔥 Lv up (smaller, slipperier plate, stronger and steady wind), drop it = penalty",
-   "🃏 New ⚔️ Versus game, Wolf Memory: flip 2 cards to find matching wolves (2–6 players, 4–10 pairs) — lowest score gets the penalty"
+   "💱 Exchange: the \"1\" in the empty box is now just a faded hint — type a number and it starts right away (no need to delete the 1)"
   ],
   "hUpdate": "🔄 Updates",
   "updA": "<b>Android</b>: download the new APK with the same QR code or button and install it. It installs <b>over the old app</b> — no need to delete it.",
@@ -844,6 +852,11 @@ export const MANUAL = {
     "Choose players (2–4), dice (2–4) and sum or product.",
     "Put the phone in the middle — the screen splits evenly. Tap your area to roll.",
     "When everyone has rolled, <b>👑 Highest</b> and <b>💀 Lowest</b> are shown. Tap the center to play again!"
+   ],
+   [
+    "🎲 Dice → <b>🔮 Number Match</b>. Tap a number 1–6 for this round or <b>🎲 Random</b>. The number shows big in the middle.",
+    "Everyone <b>press and hold 0.5s</b> on the screen, then let go — a die appears there (several people at once is fine).",
+    "Whoever rolls the middle number turns red: <b>You're it! 💀</b> — penalty. <b>Double-tap</b> (or 🔄 New number at the top) for the next round."
    ],
    [
     "Choose the number of players (2–8). With the <b>stack</b> option, 1 penalty is added to the pot for every success.",
@@ -953,7 +966,7 @@ export const MANUAL = {
    [
     "🍀 Luck Games → <b>☝️ Finger Pick</b>. Choose how many get picked (1–9) and start.",
     "Everyone puts one finger on the screen. Each finger gets its own colored circle.",
-    "When all fingers are lifted, after 0.5 sec a wolf pops up only on the picked spots and goes <b>Nyah~</b>. Tap the screen to play again."
+    "When all fingers are lifted, after 0.5 sec a wolf pops up only on the picked spots and goes <b>Nyah~</b>. Double-tap the screen to play again."
    ],
    [
     "Choose players (2–9) and race time (3–30 sec), then <b>each pick an animal</b> (12 kinds, lane number in the order you tap).",
@@ -1042,7 +1055,7 @@ export const MANUAL = {
    ],
    [
     "Tap <b>🗣️ Phrases</b> on the main screen. First pick the <b>language to show</b> (theirs), then a group — 👋 Hello · 🚕 Getting around · 🍜 Restaurant · 🏨 Hotel · 🍻 Bar · 🛍️ Shopping & help · 🤬 Swears.",
-    "Tap a phrase to show it <b>big on white</b> in their language (yours in small below). Use ‹ › to move within the group.",
+    "Tap a phrase to show it <b>big on white</b> in their language (yours in small below). Use ‹ › to move within the group. The <b>blue line</b> under it is the pronunciation in your app language (e.g. สวัสดี → sa-wat-di).",
     "Tap <b>🔊 Play sound</b> to hear it read aloud. 95 phrases, all offline (sound needs that language's voice on the phone)."
    ],
    [
@@ -1081,6 +1094,10 @@ export const MANUAL = {
    [
     "how-duel",
     "duelTitle"
+   ],
+   [
+    "how-nmatch",
+    "nmTitle"
    ],
    [
     "how-updown",
@@ -1261,6 +1278,7 @@ export const MANUAL = {
    "🎲",
    "🎯",
    "⚔️",
+   "🔮",
    "↕️",
    "🇻🇳",
    "👑",
@@ -1311,7 +1329,7 @@ export const MANUAL = {
   "lead": "ミニゲーム集 · インストール案内",
   "navAndroid": "🤖 Androidにインストール",
   "navIphone": "🍎 iPhoneのホーム画面に追加",
-  "navNew": "🆕 v2.2の内容",
+  "navNew": "🆕 v2.3の内容",
   "navUpdate": "🔄 アップデート",
   "navFaq": "❓ よくある質問",
   "qAndroid": "🤖 Androidアプリ",
@@ -1406,11 +1424,12 @@ export const MANUAL = {
    ]
   ],
   "mainT": "🎮 メイン画面",
-  "mainP": "ロゴ横の🌐言語ボタンで6言語から選べます。一番下でバージョン（<b>v2.2</b>）を確認できます。",
-  "hNew": "🆕 v2.2の内容",
-  "newIntro": "ウルフゲームズv2.2には次のゲームと機能が入っています。",
+  "mainP": "ロゴ横の🌐言語ボタンで6言語から選べます。一番下でバージョン（<b>v2.3</b>）を確認できます。",
+  "hNew": "🆕 v2.3の内容",
+  "newIntro": "ウルフゲームズv2.3には次のゲームと機能が入っています。",
   "newFeat": [
    "🌐 6言語：한국어 · English · 日本語 · 简体中文 · ไทย · Tiếng Việt",
+   "🆕 v2.3: 🔮 数字当て · 🗣️ 会話の読み方表示 · ☝️ 指えらび 2回トントン",
    "🆕 🎰 オオカミスロット · 🧱 オオカミジェンガ · ⚖️ オオカミバランス · 🃏 オオカミ神経衰弱",
    "✨ v1.9: 🐺 オオカミ当て · 📤 共有 · 🏁 ウルフレースの順位を大きく · 🍺 オオカミカーリング → 🐺 オオカミゲーム · 🎯「罰ゲーム」「当たり」に統一",
    "✨ v1.8: 🏗️ タワー積み · 🔴 まねっこ · 🍺 オオカミカーリング · ✂️ 爆弾の線切り · 📏 サイズ換算表 · 💰 途中精算 · 📤 書き出し · 🔄 アップデート確認",
@@ -1428,13 +1447,11 @@ export const MANUAL = {
   ],
   "hChange": "🛠 最近の変更",
   "changes": [
+   "🔮 🎲 サイコロに 数字当て 追加：毎回数字を決めると（選ぶ・🎲 ランダム）真ん中に大きく — 指を押してサイコロを振り、その数字が出た人が当たり！2回トントン = 新しい数字",
+   "🗣️ 会話カード：アプリの言語で読み方表示 — 日本語はカタカナ（안녕하세요 → アンニョンハセヨ）、韓国語はハングル、タイ語はタイ文字、英語・中国語・ベトナム語はローマ字",
+   "☝️ 指えらび：結果画面は2回トントンでもう一度（うっかり1回触れても消えません）",
    "💰 旅行精算・途中精算：金額をタップして実際にやり取りした額を直接入力（お釣りや手持ちが足りないとき）、0なら除外、差額は次の精算へ",
-   "💱 為替計算：最初の「1」は薄い案内文字に — 数字を押すとその数字からすぐ入力（1を消さなくてOK）",
-   "💬 フィードバックのリンク変更：メイン画面「ミニゲーム集」の横のリンクが新しい掲示板の投稿へ",
-   "🎰 🍀 運ゲーに オオカミスロット 追加：レバーを引くと絵が3つ順番に止まる — 💀で罰ゲーム、🐺3つでみんな、同じ絵3つで指名",
-   "🧱 ⚡ 反射神経ゲームに オオカミジェンガ 追加：ブロックを押して外へ引き抜く — 速すぎたり指が上下にぶれると揺れゲージが溜まり、満タンで崩壊・罰ゲーム",
-   "⚖️ ⚡ 反射神経ゲームに オオカミバランス 追加：スマホを傾けてオオカミをお皿の上に — 6秒で「次へ！」（3秒間オオカミ停止）、渡すたびに 🔥 Lvアップ（お皿は小さく滑りやすく、風は強く押し続ける）、落としたら罰ゲーム",
-   "🃏 ⚔️ 対決ゲームに オオカミ神経衰弱 追加：カードを2枚めくって同じオオカミ探し（2〜6人、4〜10ペア）— 最低点の人が罰ゲーム"
+   "💱 為替計算：最初の「1」は薄い案内文字に — 数字を押すとその数字からすぐ入力（1を消さなくてOK）"
   ],
   "hUpdate": "🔄 アップデート",
   "updA": "<b>Android</b>：同じQRコードかボタンで新しいAPKをダウンロードしてインストールします。<b>古いアプリを消さずに</b>上書きされます。",
@@ -1496,6 +1513,11 @@ export const MANUAL = {
     "人数（2〜4人）、サイコロの数（2〜4個）、計算方法（足し算・掛け算）を決めます。",
     "スマホを真ん中に置くと画面が人数分に分かれます。自分のエリアをタップでサイコロが転がります。",
     "全員振ると<b>👑 最高</b>と<b>💀 最低</b>が表示されます。真ん中を押すともう一度！"
+   ],
+   [
+    "🎲 サイコロ → <b>🔮 数字当て</b>。今回の数字を1〜6から押すか<b>🎲 ランダムで決める</b>。選んだ数字が真ん中に大きく出ます。",
+    "それぞれ画面に指を<b>0.5秒押して</b>離すと、その場所にサイコロが出ます（何人同時でもOK）。",
+    "真ん中の数字が出た人は赤く<b>当たり！💀</b> — 罰ゲーム。<b>2回トントン</b>（または上の 🔄 新しい数字）で新しい数字の次の回へ。"
    ],
    [
     "人数（2〜8人）を決めます。<b>累積</b>をオンにすると成功するたびに罰ゲームが1つずつ増えます。",
@@ -1605,7 +1627,7 @@ export const MANUAL = {
    [
     "🍀 運ゲー → <b>☝️ 指えらび</b>. 当たる人数（1〜9人）を決めてスタート。",
     "みんなで画面に指を1本ずつ置きます。指ごとに違う色の円が出ます。",
-    "全員が指を離して0.5秒たつと、当たった人の場所にだけオオカミが出てきて<b>あっかんべー</b>。画面をタップするともう一度。"
+    "全員が指を離して0.5秒たつと、当たった人の場所にだけオオカミが出てきて<b>あっかんべー</b>。画面を2回トントンでもう一度。"
    ],
    [
     "人数（2〜9人）と結果時間（3〜30秒）を決め、<b>それぞれ動物を選びます</b>（12種、押した順にレーン番号）。",
@@ -1694,7 +1716,7 @@ export const MANUAL = {
    ],
    [
     "メイン画面の<b>🗣️ 会話</b>ボタン。まず<b>見せる言語</b>（相手の国の言葉）を選び、下のグループ — 👋 あいさつ・🚕 交通・🍜 食堂・🏨 宿・🍻 飲み屋・🛍️ 買い物・助け・🤬 悪口 — から1つ選びます。",
-    "文をタップすると<b>白い画面に大きな文字</b>で相手の言葉が出ます（下に自分の言葉を小さく）。‹ › で同じグループ内を移動。",
+    "文をタップすると<b>白い画面に大きな文字</b>で相手の言葉が出ます（下に自分の言葉を小さく）。‹ › で同じグループ内を移動。 その下の<b>青い文字</b>はアプリの言語で書いた読み方です（例：안녕하세요 → アンニョンハセヨ）。",
     "<b>🔊 読み上げる</b>でその国の言葉で読み上げ。全95文、ネットなしでOK（音声はスマホにその言語の音声が必要）。"
    ],
    [
@@ -1733,6 +1755,10 @@ export const MANUAL = {
    [
     "how-duel",
     "duelTitle"
+   ],
+   [
+    "how-nmatch",
+    "nmTitle"
    ],
    [
     "how-updown",
@@ -1913,6 +1939,7 @@ export const MANUAL = {
    "🎲",
    "🎯",
    "⚔️",
+   "🔮",
    "↕️",
    "🇻🇳",
    "👑",
@@ -1963,7 +1990,7 @@ export const MANUAL = {
   "lead": "迷你游戏合集 · 安装说明",
   "navAndroid": "🤖 安卓安装",
   "navIphone": "🍎 iPhone添加到主屏幕",
-  "navNew": "🆕 v2.2内容",
+  "navNew": "🆕 v2.3内容",
   "navUpdate": "🔄 更新",
   "navFaq": "❓ 常见问题",
   "qAndroid": "🤖 安卓应用",
@@ -2058,11 +2085,12 @@ export const MANUAL = {
    ]
   ],
   "mainT": "🎮 主界面",
-  "mainP": "用标志旁边的🌐语言按钮可以在6种语言中选择，最下面可以看到版本（<b>v2.2</b>）。",
-  "hNew": "🆕 v2.2内容",
-  "newIntro": "沃夫游戏v2.2包含以下游戏和功能。",
+  "mainP": "用标志旁边的🌐语言按钮可以在6种语言中选择，最下面可以看到版本（<b>v2.3</b>）。",
+  "hNew": "🆕 v2.3内容",
+  "newIntro": "沃夫游戏v2.3包含以下游戏和功能。",
   "newFeat": [
    "🌐 6种语言：한국어 · English · 日本語 · 简体中文 · ไทย · Tiếng Việt",
+   "🆕 v2.3: 🔮 猜数字 · 🗣️ 会话读音 · ☝️ 手指选人 连点两下",
    "🆕 🎰 狼老虎机 · 🧱 狼叠叠乐 · ⚖️ 狼平衡 · 🃏 狼狼配对",
    "✨ v1.9: 🐺 狼猜猜猜 · 📤 分享 · 🏁 群狼赛跑名次放大 · 🍺 狼冰壶 → 🐺 狼游戏 · 🎯 统一为\"惩罚\"·\"中奖\"",
    "✨ v1.8: 🏗️ 叠高塔 · 🔴 跟着按 · 🍺 狼冰壶 · ✂️ 剪炸弹线 · 📏 尺码对照表 · 💰 中途结算 · 📤 导出 · 🔄 检查更新",
@@ -2080,13 +2108,11 @@ export const MANUAL = {
   ],
   "hChange": "🛠 最近修改",
   "changes": [
+   "🔮 🎲 骰子新增 猜数字：每局先定一个数字（自选 · 🎲 随机），在中间大大显示 — 各自按住手指掷骰子，掷出那个数字的人中招！连点两下 = 换新数字",
+   "🗣️ 会话卡片：用应用语言显示读音 — 中文、英语、越南语用拉丁字母（안녕하세요 → annyeonghaseyo），韩语用韩文，日语用片假名，泰语用泰文",
+   "☝️ 手指选人：结果画面要连点两下才重新开始（不小心碰一下不会清掉）",
    "💰 旅行结算 · 中途结算：点金额直接输入实际收付的数目（零钱或余额不够时），0 就跳过，差额转到下次结算",
-   "💱 汇率换算：一开始的\"1\"变成浅色提示 — 按数字就直接从该数字开始输入（不用再删掉1）",
-   "💬 反馈链接已更换：主界面\"迷你游戏合集\"旁的链接现在打开新的帖子",
-   "🎰 🍀 拼手气新增 狼老虎机：拉下拉杆3个图案依次停下 — 💀受罚，3个🐺大家一起，3个相同就指定一人",
-   "🧱 ⚡ 反应游戏新增 狼叠叠乐：按住积木往外拖 — 拖太快或手指上下晃，摇晃计量条就会上涨，满了就倒，受罚",
-   "⚖️ ⚡ 反应游戏新增 狼平衡：倾斜手机让狼留在盘子上 — 坚持6秒出现\"传！\"（狼停3秒），每传一次 🔥 Lv 升级（盘子更小更滑、风更强还一直推），掉下去就受罚",
-   "🃏 ⚔️ 对战游戏新增 狼狼配对：每次翻两张找一样的狼（2~6人，4~10对）— 分数最低的人受罚"
+   "💱 汇率换算：一开始的\"1\"变成浅色提示 — 按数字就直接从该数字开始输入（不用再删掉1）"
   ],
   "hUpdate": "🔄 更新",
   "updA": "<b>安卓</b>：用同一个二维码或按钮下载新的APK并安装即可。<b>不用删除旧应用</b>，直接覆盖安装。",
@@ -2148,6 +2174,11 @@ export const MANUAL = {
     "选择人数（2~4人）、骰子数量（2~4颗）、计算方式（加法·乘法）。",
     "把手机放在中间，屏幕会按人数平分。点自己的区域掷骰子。",
     "大家都掷完后显示<b>👑 最高</b>和<b>💀 最低</b>。点中间再来一次！"
+   ],
+   [
+    "🎲 骰子 → <b>🔮 猜数字</b>。从1~6里点一个本局数字，或点<b>🎲 随机决定</b>。选中的数字会在中间大大显示。",
+    "每人在屏幕上<b>按住0.5秒</b>再松开，那个位置就会出现骰子（多人同时也可以）。",
+    "掷出中间数字的人变红 <b>中招！💀</b> — 受罚。<b>连点两下</b>（或上方 🔄 换数字）换新数字开始下一局。"
    ],
    [
     "选择人数（2~8人）。打开<b>累积</b>后每成功一次惩罚累加1个。",
@@ -2257,7 +2288,7 @@ export const MANUAL = {
    [
     "🍀 拼手气 → <b>☝️ 手指选人</b>. 选好抽中人数（1~9人）后开始。",
     "大家各放一根手指在屏幕上，每根手指会出现不同颜色的圆。",
-    "所有人松开0.5秒后，只有被抽中的位置会冒出小狼<b>吐舌头</b>气你。点屏幕再来一次。"
+    "所有人松开0.5秒后，只有被抽中的位置会冒出小狼<b>吐舌头</b>气你。连点两下屏幕再来一次。"
    ],
    [
     "选择人数（2~9人）和时间（3~30秒），<b>每人选一只动物</b>（12种，按点的顺序分跑道）。",
@@ -2346,7 +2377,7 @@ export const MANUAL = {
    ],
    [
     "点主界面<b>🗣️ 会话</b>按钮。先选<b>显示语言</b>（对方的语言），再选一个分组 — 👋 问候 · 🚕 交通 · 🍜 餐厅 · 🏨 住宿 · 🍻 酒吧 · 🛍️ 购物·求助 · 🤬 脏话。",
-    "点句子就会用对方的语言<b>白底大字</b>显示（下面小字是自己的语言）。用 ‹ › 在同一分组里切换。",
+    "点句子就会用对方的语言<b>白底大字</b>显示（下面小字是自己的语言）。用 ‹ › 在同一分组里切换。 下面的<b>蓝色文字</b>是用应用语言写的读音（例：안녕하세요 → annyeonghaseyo）。",
     "点<b>🔊 朗读</b>就用那种语言读出来。共95句，没网也能用（朗读需要手机里有该语言的语音）。"
    ],
    [
@@ -2385,6 +2416,10 @@ export const MANUAL = {
    [
     "how-duel",
     "duelTitle"
+   ],
+   [
+    "how-nmatch",
+    "nmTitle"
    ],
    [
     "how-updown",
@@ -2565,6 +2600,7 @@ export const MANUAL = {
    "🎲",
    "🎯",
    "⚔️",
+   "🔮",
    "↕️",
    "🇻🇳",
    "👑",
@@ -2615,7 +2651,7 @@ export const MANUAL = {
   "lead": "รวมมินิเกม · วิธีติดตั้ง",
   "navAndroid": "🤖 ติดตั้งบน Android",
   "navIphone": "🍎 เพิ่มลงหน้าจอโฮม iPhone",
-  "navNew": "🆕 มีอะไรใน v2.2",
+  "navNew": "🆕 มีอะไรใน v2.3",
   "navUpdate": "🔄 อัปเดต",
   "navFaq": "❓ คำถามที่พบบ่อย",
   "qAndroid": "🤖 แอป Android",
@@ -2710,11 +2746,12 @@ export const MANUAL = {
    ]
   ],
   "mainT": "🎮 หน้าหลัก",
-  "mainP": "เลือกได้ 6 ภาษาด้วยปุ่ม 🌐 ภาษา ข้างโลโก้ ดูเวอร์ชัน (<b>v2.2</b>) ได้ที่ด้านล่างสุด",
-  "hNew": "🆕 มีอะไรใน v2.2",
-  "newIntro": "Wolf Games v2.2 มีเกมและฟีเจอร์ต่อไปนี้",
+  "mainP": "เลือกได้ 6 ภาษาด้วยปุ่ม 🌐 ภาษา ข้างโลโก้ ดูเวอร์ชัน (<b>v2.3</b>) ได้ที่ด้านล่างสุด",
+  "hNew": "🆕 มีอะไรใน v2.3",
+  "newIntro": "Wolf Games v2.3 มีเกมและฟีเจอร์ต่อไปนี้",
   "newFeat": [
    "🌐 6 ภาษา: 한국어 · English · 日本語 · 简体中文 · ไทย · Tiếng Việt",
+   "🆕 v2.3: 🔮 ทายตัวเลข · 🗣️ คำอ่านในการ์ดประโยค · ☝️ จิ้มนิ้วเลือกคน แตะสองครั้ง",
    "🆕 🎰 สล็อตหมาป่า · 🧱 เจงก้าหมาป่า · ⚖️ ทรงตัวหมาป่า · 🃏 จับคู่หมาป่า",
    "✨ v1.9: 🐺 หมาป่าซ่อนเหรียญ · 📤 แชร์ · 🏁 อันดับวิ่งแข่งหมาป่าตัวใหญ่ · 🍺 เคิร์ลลิงหมาป่า → 🐺 เกมหมาป่า · 🎯 ใช้คำว่า \"ทำโทษ\" · \"โดน\"",
    "✨ v1.8: 🏗️ ต่อตึก · 🔴 ทำตาม · 🍺 เคิร์ลลิงหมาป่า · ✂️ ตัดสายระเบิด · 📏 ตารางเทียบไซซ์ · 💰 เคลียร์ระหว่างทาง · 📤 ส่งออก · 🔄 ตรวจหาอัปเดต",
@@ -2732,13 +2769,11 @@ export const MANUAL = {
   ],
   "hChange": "🛠 การแก้ไขล่าสุด",
   "changes": [
+   "🔮 เพิ่ม ทายตัวเลข ใน 🎲 ลูกเต๋า: เลือกเลขทุกรอบ (เลือกเอง · 🎲 สุ่ม) แสดงใหญ่ตรงกลาง — ทุกคนกดนิ้วค้างเพื่อทอย ใครได้เลขนั้นโดน! แตะสองครั้ง = เลขใหม่",
+   "🗣️ การ์ดประโยค: แสดงคำอ่านเป็นภาษาของแอป — ภาษาไทยใช้อักษรไทย (안녕하세요 → อันนยองฮาเซโย) เกาหลีใช้ฮันกึล ญี่ปุ่นใช้คาตากานะ อังกฤษ·จีน·เวียดนามใช้อักษรโรมัน",
+   "☝️ จิ้มนิ้วเลือกคน: หน้าผลลัพธ์ต้องแตะสองครั้งถึงจะเริ่มใหม่ (เผลอแตะครั้งเดียวไม่หาย)",
    "💰 หารค่าใช้จ่าย · เคลียร์ระหว่างทาง: แตะยอดเงินเพื่อใส่จำนวนที่จ่ายจริง (เวลาเงินทอนหรือเงินไม่พอ) 0 = ข้าม ส่วนต่างยกไปรอบถัดไป",
-   "💱 แลกเงิน: เลข \"1\" ตอนแรกเป็นแค่ตัวอักษรจางๆ — พิมพ์ตัวเลขก็เริ่มจากเลขนั้นทันที (ไม่ต้องลบ 1)",
-   "💬 เปลี่ยนลิงก์ส่งความเห็น: ลิงก์ข้าง \"รวมมินิเกม\" ในหน้าหลักจะไปที่โพสต์ใหม่",
-   "🎰 เพิ่ม สล็อตหมาป่า ใน 🍀 เกมดวง: ดึงคันโยกแล้วรูป 3 ช่องหยุดทีละช่อง — 💀 โดนทำโทษ, 🐺 3 ตัว ทุกคน, รูปเหมือนกัน 3 อัน ชี้คน",
-   "🧱 เพิ่ม เจงก้าหมาป่า ใน ⚡ เกมไหวพริบ: กดบล็อกแล้วลากออก — ลากเร็วหรือนิ้วขยับขึ้นลง เกจโยกจะเพิ่ม เกจเต็มหอถล่ม โดนทำโทษ",
-   "⚖️ เพิ่ม ทรงตัวหมาป่า ใน ⚡ เกมไหวพริบ: เอียงมือถือให้หมาป่าอยู่บนจาน — 6 วินาทีขึ้น \"ส่งต่อ!\" (หมาป่าหยุด 3 วิ) ส่งต่อแต่ละครั้ง 🔥 Lv เพิ่ม (จานเล็กและลื่นขึ้น ลมแรงและดันตลอด) ทำตกโดนทำโทษ",
-   "🃏 เพิ่ม จับคู่หมาป่า ใน ⚔️ เกมดวล: เปิดการ์ดทีละ 2 ใบหาหมาป่าที่เหมือนกัน (2–6 คน, 4–10 คู่) — แต้มน้อยสุดโดนทำโทษ"
+   "💱 แลกเงิน: เลข \"1\" ตอนแรกเป็นแค่ตัวอักษรจางๆ — พิมพ์ตัวเลขก็เริ่มจากเลขนั้นทันที (ไม่ต้องลบ 1)"
   ],
   "hUpdate": "🔄 อัปเดต",
   "updA": "<b>Android</b>: ดาวน์โหลด APK ใหม่ด้วย QR หรือปุ่มเดิมแล้วติดตั้ง จะติดตั้ง <b>ทับแอปเดิม</b> โดยไม่ต้องลบ",
@@ -2800,6 +2835,11 @@ export const MANUAL = {
     "เลือกจำนวนคน (2–4) จำนวนลูกเต๋า (2–4) และวิธีคิด (บวก·คูณ)",
     "วางโทรศัพท์ไว้ตรงกลาง หน้าจอจะแบ่งเท่า ๆ กัน แตะพื้นที่ของตัวเองเพื่อทอย",
     "พอทุกคนทอยแล้วจะแสดง <b>👑 สูงสุด</b> และ <b>💀 ต่ำสุด</b> แตะตรงกลางเพื่อเล่นใหม่!"
+   ],
+   [
+    "🎲 ลูกเต๋า → <b>🔮 ทายตัวเลข</b> แตะเลข 1–6 ของรอบนี้ หรือ <b>🎲 สุ่มเลข</b> เลขที่เลือกจะขึ้นใหญ่ตรงกลาง",
+    "ทุกคน<b>กดนิ้วค้าง 0.5 วิ</b>บนจอแล้วปล่อย จะมีลูกเต๋าขึ้นตรงนั้น (หลายคนพร้อมกันได้)",
+    "ใครได้เลขตรงกลางจะเป็นสีแดง <b>โดน! 💀</b> — โดนทำโทษ <b>แตะสองครั้ง</b> (หรือ 🔄 เลขใหม่ ด้านบน) เพื่อเริ่มรอบใหม่ด้วยเลขใหม่"
    ],
    [
     "เลือกจำนวนคน (2–8 คน) ถ้าเปิด <b>สะสม</b> ทุกครั้งที่ทายถูกจะสะสมบทลงโทษเพิ่ม 1 ครั้ง",
@@ -2909,7 +2949,7 @@ export const MANUAL = {
    [
     "🍀 เกมดวง → <b>☝️ จิ้มนิ้วเลือกคน</b>. เลือกจำนวนคนที่จะโดน (1–9 คน) แล้วเริ่ม",
     "ทุกคนวางนิ้วบนหน้าจอคนละนิ้ว แต่ละนิ้วจะมีวงกลมคนละสี",
-    "เมื่อทุกคนยกนิ้วออก 0.5 วินาที หมาป่าจะโผล่เฉพาะตรงคนที่โดนแล้ว<b>แลบลิ้นแบร่~</b> แตะหน้าจอเพื่อเล่นใหม่"
+    "เมื่อทุกคนยกนิ้วออก 0.5 วินาที หมาป่าจะโผล่เฉพาะตรงคนที่โดนแล้ว<b>แลบลิ้นแบร่~</b> แตะหน้าจอสองครั้งเพื่อเล่นใหม่"
    ],
    [
     "เลือกจำนวนคน (2–9) และเวลา (3–30 วินาที) แล้ว<b>แต่ละคนเลือกสัตว์</b> (12 ชนิด ลำดับที่แตะ = เลขลู่)",
@@ -2998,7 +3038,7 @@ export const MANUAL = {
    ],
    [
     "แตะปุ่ม <b>🗣️ ประโยค</b> ที่หน้าหลัก เลือก<b>ภาษาที่จะให้ดู</b> (ภาษาของอีกฝ่าย) ก่อน แล้วเลือกหมวด — 👋 ทักทาย · 🚕 เดินทาง · 🍜 ร้านอาหาร · 🏨 ที่พัก · 🍻 บาร์ · 🛍️ ช้อปปิ้ง·ขอความช่วยเหลือ · 🤬 คำด่า",
-    "แตะประโยคเพื่อแสดง<b>ตัวใหญ่บนพื้นขาว</b>เป็นภาษาของอีกฝ่าย (ข้างล่างเป็นภาษาเราตัวเล็ก) ใช้ ‹ › เลื่อนในหมวดเดียวกัน",
+    "แตะประโยคเพื่อแสดง<b>ตัวใหญ่บนพื้นขาว</b>เป็นภาษาของอีกฝ่าย (ข้างล่างเป็นภาษาเราตัวเล็ก) ใช้ ‹ › เลื่อนในหมวดเดียวกัน <b>ตัวอักษรสีฟ้า</b>ข้างล่างคือคำอ่านเป็นภาษาของแอป (เช่น 안녕하세요 → อันนยองฮาเซโย)",
     "แตะ <b>🔊 เปิดเสียง</b> เพื่อฟังการอ่านออกเสียง มีทั้งหมด 95 ประโยค ไม่ต้องใช้เน็ต (เสียงต้องมีเสียงภาษานั้นในมือถือ)"
    ],
    [
@@ -3037,6 +3077,10 @@ export const MANUAL = {
    [
     "how-duel",
     "duelTitle"
+   ],
+   [
+    "how-nmatch",
+    "nmTitle"
    ],
    [
     "how-updown",
@@ -3217,6 +3261,7 @@ export const MANUAL = {
    "🎲",
    "🎯",
    "⚔️",
+   "🔮",
    "↕️",
    "🇻🇳",
    "👑",
@@ -3267,7 +3312,7 @@ export const MANUAL = {
   "lead": "Tuyển tập mini game · Hướng dẫn cài đặt",
   "navAndroid": "🤖 Cài trên Android",
   "navIphone": "🍎 Thêm vào MH chính iPhone",
-  "navNew": "🆕 Có gì trong v2.2",
+  "navNew": "🆕 Có gì trong v2.3",
   "navUpdate": "🔄 Cập nhật",
   "navFaq": "❓ Câu hỏi thường gặp",
   "qAndroid": "🤖 Ứng dụng Android",
@@ -3362,11 +3407,12 @@ export const MANUAL = {
    ]
   ],
   "mainT": "🎮 Màn hình chính",
-  "mainP": "Chọn 1 trong 6 ngôn ngữ bằng nút 🌐 Ngôn ngữ cạnh logo. Phiên bản (<b>v2.2</b>) hiện ở dưới cùng.",
-  "hNew": "🆕 Có gì trong v2.2",
-  "newIntro": "Wolf Games v2.2 gồm các trò chơi và tính năng sau.",
+  "mainP": "Chọn 1 trong 6 ngôn ngữ bằng nút 🌐 Ngôn ngữ cạnh logo. Phiên bản (<b>v2.3</b>) hiện ở dưới cùng.",
+  "hNew": "🆕 Có gì trong v2.3",
+  "newIntro": "Wolf Games v2.3 gồm các trò chơi và tính năng sau.",
   "newFeat": [
    "🌐 6 ngôn ngữ: 한국어 · English · 日本語 · 简体中文 · ไทย · Tiếng Việt",
+   "🆕 v2.3: 🔮 Đoán số · 🗣️ cách đọc trong thẻ câu nói · ☝️ Chọn ngón tay chạm hai lần",
    "🆕 🎰 Máy quay sói · 🧱 Jenga sói · ⚖️ Giữ thăng bằng sói · 🃏 Lật hình sói",
    "✨ v1.9: 🐺 Đoán sói · 📤 Chia sẻ · 🏁 Thứ hạng Sói chạy đua hiện to · 🍺 Bi đá sói → 🐺 Trò chơi sói · 🎯 Thống nhất \"bị phạt\" · \"trúng\"",
    "✨ v1.8: 🏗️ Xếp tháp · 🔴 Bắt chước · 🍺 Bi đá sói · ✂️ Cắt dây bom · 📏 Bảng quy đổi cỡ · 💰 Chốt giữa chừng · 📤 Xuất ra · 🔄 Kiểm tra cập nhật",
@@ -3384,13 +3430,11 @@ export const MANUAL = {
   ],
   "hChange": "🛠 Thay đổi gần đây",
   "changes": [
+   "🔮 Thêm Đoán số vào 🎲 Xúc xắc: mỗi ván chọn một số (tự chọn · 🎲 ngẫu nhiên), hiện to ở giữa — mỗi người giữ ngón tay để gieo, ai ra đúng số đó là dính! Chạm hai lần = số mới",
+   "🗣️ Thẻ câu nói: hiện cách đọc bằng ngôn ngữ của app — tiếng Việt, Anh, Trung dùng chữ Latin (สวัสดี → sa-wat-di), tiếng Hàn dùng Hangul, tiếng Nhật dùng katakana, tiếng Thái dùng chữ Thái",
+   "☝️ Chọn ngón tay: ở màn hình kết quả phải chạm hai lần mới chơi lại (lỡ chạm một lần không bị xóa)",
    "💰 Chia tiền · Quyết toán giữa chừng: chạm vào số tiền để nhập số thực tế đã trả (khi thiếu tiền lẻ hay tiền mặt), 0 = bỏ qua, phần chênh lệch chuyển sang lần sau",
-   "💱 Đổi tiền: số \"1\" ban đầu giờ chỉ là chữ gợi ý mờ — gõ số là nhập ngay từ số đó (không cần xóa số 1)",
-   "💬 Đổi link góp ý: link bên cạnh \"Tuyển tập mini game\" ở màn hình chính giờ mở bài viết mới",
-   "🎰 Thêm Máy quay sói vào 🍀 Trò may rủi: kéo cần, 3 ô dừng lần lượt — 💀 bị phạt, 🐺 3 con cả nhóm, 3 hình giống nhau thì chỉ định",
-   "🧱 Thêm Jenga sói vào ⚡ Trò phản xạ: giữ và kéo khối ra — kéo nhanh hoặc ngón tay lệch lên xuống thì thanh lắc tăng, đầy là đổ, bị phạt",
-   "⚖️ Thêm Giữ thăng bằng sói vào ⚡ Trò phản xạ: nghiêng máy giữ sói trên đĩa — 6 giây hiện \"Chuyền!\" (sói dừng 3 giây), mỗi lần chuyền 🔥 lên Lv (đĩa nhỏ và trơn hơn, gió mạnh và đẩy liên tục), làm rơi là bị phạt",
-   "🃏 Thêm Lật hình sói vào ⚔️ Trò đối kháng: lật 2 lá tìm sói giống nhau (2–6 người, 4–10 cặp) — ít điểm nhất bị phạt"
+   "💱 Đổi tiền: số \"1\" ban đầu giờ chỉ là chữ gợi ý mờ — gõ số là nhập ngay từ số đó (không cần xóa số 1)"
   ],
   "hUpdate": "🔄 Cập nhật",
   "updA": "<b>Android</b>: tải APK mới bằng cùng mã QR hoặc nút rồi cài. Ứng dụng được cài <b>đè lên bản cũ</b>, không cần xóa.",
@@ -3452,6 +3496,11 @@ export const MANUAL = {
     "Chọn số người (2–4), số xúc xắc (2–4) và cách tính (cộng·nhân).",
     "Đặt điện thoại giữa bàn, màn hình chia đều. Chạm vào phần của mình để lắc.",
     "Ai cũng lắc xong sẽ hiện <b>👑 Cao nhất</b> và <b>💀 Thấp nhất</b>. Chạm giữa để chơi lại!"
+   ],
+   [
+    "🎲 Xúc xắc → <b>🔮 Đoán số</b>. Chạm một số 1–6 cho ván này hoặc <b>🎲 Chọn ngẫu nhiên</b>. Số đã chọn hiện to ở giữa.",
+    "Mỗi người <b>giữ ngón tay 0.5 giây</b> trên màn hình rồi thả — xúc xắc hiện ra ở chỗ đó (nhiều người cùng lúc cũng được).",
+    "Ai ra đúng số ở giữa sẽ đỏ lên <b>Dính! 💀</b> — bị phạt. <b>Chạm hai lần</b> (hoặc 🔄 Số mới ở trên) để sang ván mới với số mới."
    ],
    [
     "Chọn số người (2–8). Bật <b>cộng dồn</b> thì mỗi lần đoán đúng dồn thêm 1 hình phạt.",
@@ -3561,7 +3610,7 @@ export const MANUAL = {
    [
     "🍀 Trò may rủi → <b>☝️ Chọn ngón tay</b>. Chọn số người bị chọn (1–9) rồi bắt đầu.",
     "Mỗi người đặt một ngón tay lên màn hình. Mỗi ngón có một vòng tròn màu riêng.",
-    "Khi mọi người nhấc tay ra 0,5 giây, sói chỉ hiện ở chỗ người bị chọn và <b>lè lưỡi lêu lêu</b>. Chạm màn hình để chơi lại."
+    "Khi mọi người nhấc tay ra 0,5 giây, sói chỉ hiện ở chỗ người bị chọn và <b>lè lưỡi lêu lêu</b>. Chạm hai lần vào màn hình để chơi lại."
    ],
    [
     "Chọn số người (2–9) và thời gian (3–30 giây), rồi <b>mỗi người chọn một con vật</b> (12 loại, thứ tự chạm = số làn).",
@@ -3650,7 +3699,7 @@ export const MANUAL = {
    ],
    [
     "Chạm nút <b>🗣️ Câu nói</b> ở màn hình chính. Chọn <b>ngôn ngữ hiển thị</b> (tiếng của người kia) trước, rồi chọn nhóm — 👋 Chào hỏi · 🚕 Đi lại · 🍜 Nhà hàng · 🏨 Khách sạn · 🍻 Quán nhậu · 🛍️ Mua sắm·Giúp đỡ · 🤬 Chửi vui.",
-    "Chạm một câu để hiện <b>chữ to trên nền trắng</b> bằng tiếng của họ (bên dưới là tiếng của mình, chữ nhỏ). Dùng ‹ › để chuyển trong cùng nhóm.",
+    "Chạm một câu để hiện <b>chữ to trên nền trắng</b> bằng tiếng của họ (bên dưới là tiếng của mình, chữ nhỏ). Dùng ‹ › để chuyển trong cùng nhóm. <b>Dòng chữ xanh</b> bên dưới là cách đọc bằng ngôn ngữ của app (vd: สวัสดี → sa-wat-di).",
     "Chạm <b>🔊 Phát âm</b> để nghe đọc to. 95 câu, không cần mạng (phát âm cần có giọng đọc của ngôn ngữ đó trên điện thoại)."
    ],
    [
@@ -3689,6 +3738,10 @@ export const MANUAL = {
    [
     "how-duel",
     "duelTitle"
+   ],
+   [
+    "how-nmatch",
+    "nmTitle"
    ],
    [
     "how-updown",
@@ -3869,6 +3922,7 @@ export const MANUAL = {
    "🎲",
    "🎯",
    "⚔️",
+   "🔮",
    "↕️",
    "🇻🇳",
    "👑",

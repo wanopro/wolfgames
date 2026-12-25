@@ -88,7 +88,7 @@ export function fingerPick(root, back) {
 
   const play = () => {
     const spots = []; // { id, x, y, color, down, t0 }
-    let phase = 'touch', timer = 0, resultAt = 0, msg = '', msgUntil = 0;
+    let phase = 'touch', timer = 0, resultAt = 0, msg = '', msgUntil = 0, lastTap = 0;
     const body = h('div', { class: 'body', style: 'touch-action:none' });
     const hint = h('div', { class: 'h-sub', style: 'position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font-size:18px;line-height:28px;padding:24px;white-space:pre-line;pointer-events:none' });
     const head = h('div', { style: 'position:absolute;left:0;right:0;top:10px;text-align:center;font-size:20px;font-weight:800;pointer-events:none;color:var(--accent)' });
@@ -141,7 +141,8 @@ export function fingerPick(root, back) {
     const el = cv.canvas;
     el.addEventListener('pointerdown', (e) => {
       e.preventDefault();
-      if (phase === 'result') { if (performance.now() - resultAt > 600) { reset(); vibe.tap(); } return; }
+      // 결과 화면: 실수로 한 번 닿아도 안 지워지게 — 두 번 톡톡(0.4초 안) 눌러야 다시 시작
+      if (phase === 'result') { const t = performance.now(); if (t - resultAt > 600) { if (t - lastTap < 400) { lastTap = 0; reset(); vibe.strong(); } else { lastTap = t; vibe.tap(); } } return; }
       try { el.setPointerCapture(e.pointerId); } catch (_) { /* 무시 */ }
       clearTimeout(timer); msgUntil = 0;
       spots.push({ id: e.pointerId, ...pos(e), color: pick(), down: true, t0: performance.now() });

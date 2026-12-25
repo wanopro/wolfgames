@@ -3,6 +3,32 @@
 # 각 항목: (이모지, 6개 언어 문장)
 
 CHANGELOG = [
+    dict(ver='2.3', date='2026-12-25', items=[
+        ('🔮', dict(
+            ko='🔮 🎲 주사위게임에 숫자 맞추기 추가: 매판 숫자를 정하면(직접 · 🎲 랜덤) 가운데 크게 — 각자 손가락을 꾹 눌러 굴리고, 그 숫자가 나온 사람이 당첨! 두 번 톡톡 = 새 숫자',
+            en='🔮 New in 🎲 Dice, Number Match: pick a number each round (or 🎲 random), shown big in the middle — everyone holds a finger to roll, whoever rolls it is it! Double-tap = new number',
+            ja='🔮 🎲 サイコロに 数字当て 追加：毎回数字を決めると（選ぶ・🎲 ランダム）真ん中に大きく — 指を押してサイコロを振り、その数字が出た人が当たり！2回トントン = 新しい数字',
+            zh='🔮 🎲 骰子新增 猜数字：每局先定一个数字（自选 · 🎲 随机），在中间大大显示 — 各自按住手指掷骰子，掷出那个数字的人中招！连点两下 = 换新数字',
+            th='🔮 เพิ่ม ทายตัวเลข ใน 🎲 ลูกเต๋า: เลือกเลขทุกรอบ (เลือกเอง · 🎲 สุ่ม) แสดงใหญ่ตรงกลาง — ทุกคนกดนิ้วค้างเพื่อทอย ใครได้เลขนั้นโดน! แตะสองครั้ง = เลขใหม่',
+            vi='🔮 Thêm Đoán số vào 🎲 Xúc xắc: mỗi ván chọn một số (tự chọn · 🎲 ngẫu nhiên), hiện to ở giữa — mỗi người giữ ngón tay để gieo, ai ra đúng số đó là dính! Chạm hai lần = số mới',
+        )),
+        ('🗣️', dict(
+            ko='🗣️ 회화 카드: 앱 언어로 발음 표기 — 한국어는 한글(สวัสดี → 싸왓디), 일본어는 가타카나, 태국어는 태국 글자, 영어·중국어·베트남어는 로마자로 보여줘요',
+            en='🗣️ Phrase Cards: pronunciation in your app language — Latin letters for English, Chinese and Vietnamese (สวัสดี → sa-wat-di), Hangul for Korean, katakana for Japanese, Thai script for Thai',
+            ja='🗣️ 会話カード：アプリの言語で読み方表示 — 日本語はカタカナ（안녕하세요 → アンニョンハセヨ）、韓国語はハングル、タイ語はタイ文字、英語・中国語・ベトナム語はローマ字',
+            zh='🗣️ 会话卡片：用应用语言显示读音 — 中文、英语、越南语用拉丁字母（안녕하세요 → annyeonghaseyo），韩语用韩文，日语用片假名，泰语用泰文',
+            th='🗣️ การ์ดประโยค: แสดงคำอ่านเป็นภาษาของแอป — ภาษาไทยใช้อักษรไทย (안녕하세요 → อันนยองฮาเซโย) เกาหลีใช้ฮันกึล ญี่ปุ่นใช้คาตากานะ อังกฤษ·จีน·เวียดนามใช้อักษรโรมัน',
+            vi='🗣️ Thẻ câu nói: hiện cách đọc bằng ngôn ngữ của app — tiếng Việt, Anh, Trung dùng chữ Latin (สวัสดี → sa-wat-di), tiếng Hàn dùng Hangul, tiếng Nhật dùng katakana, tiếng Thái dùng chữ Thái',
+        )),
+        ('☝️', dict(
+            ko='☝️ 손가락선택: 결과 화면에서 두 번 톡톡 눌러야 다시 시작 (실수로 한 번 닿아도 안 지워져요)',
+            en='☝️ Finger Pick: double-tap to start again from the result screen (a single accidental touch no longer clears it)',
+            ja='☝️ 指えらび：結果画面は2回トントンでもう一度（うっかり1回触れても消えません）',
+            zh='☝️ 手指选人：结果画面要连点两下才重新开始（不小心碰一下不会清掉）',
+            th='☝️ จิ้มนิ้วเลือกคน: หน้าผลลัพธ์ต้องแตะสองครั้งถึงจะเริ่มใหม่ (เผลอแตะครั้งเดียวไม่หาย)',
+            vi='☝️ Chọn ngón tay: ở màn hình kết quả phải chạm hai lần mới chơi lại (lỡ chạm một lần không bị xóa)',
+        )),
+    ]),
     dict(ver='2.2', date='2026-12-05', items=[
         ('💰', dict(
             ko='💰 여행 정산 · 중간 정산: 금액을 눌러서 실제로 주고받은 만큼 직접 입력 (거스름돈·잔액이 모자랄 때), 0이면 빼고, 차이는 다음 정산으로',

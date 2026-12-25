@@ -82,12 +82,15 @@ fun PhraseScreen(onBack: () -> Unit, mine: Lang, second: Lang?) {
     }
     val my = remember(mine) { stringsFor(mine).phrases.split('|') }
     val theirs = remember(to) { stringsFor(to).phrases.split('|') }
+    // 발음 표기: 앱 언어로 읽는 현지어 발음 (예: 한국어 → 태국어 "싸왓디")
+    val pron = remember(mine, to) { if (to != mine) com.wolfgames.app.i18n.Pron.of(mine.code, to.code) else null }
     if (open >= 0) {
         BackHandler { open = -1; tts[0]?.stop(); note = "" }
         Column(Modifier.fillMaxSize().background(Color.White).systemBarsPadding().padding(16.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             Spacer(Modifier.weight(1f))
             Text(PH_ICONS[open], fontSize = 64.sp)
             Text(theirs[open], color = Color(0xFF111111), fontSize = 40.sp, lineHeight = 50.sp, fontWeight = FontWeight.Black, textAlign = TextAlign.Center, modifier = Modifier.padding(top = 14.dp).widthIn(max = 600.dp))
+            if (pron != null) Text(pron.getOrElse(open) { "" }, color = Color(0xFF1565C0), fontSize = 22.sp, lineHeight = 30.sp, fontWeight = FontWeight.ExtraBold, textAlign = TextAlign.Center, modifier = Modifier.padding(top = 8.dp).widthIn(max = 600.dp))
             if (to != mine) Text(my[open], color = Color(0xFF666666), fontSize = 18.sp, textAlign = TextAlign.Center, modifier = Modifier.padding(top = 12.dp))
             Box(Modifier.padding(top = 18.dp).clip(RoundedCornerShape(26.dp)).background(Color(0xFF1565C0)).clickable { vibe.tap(); speak(theirs[open]) }.padding(horizontal = 26.dp, vertical = 12.dp)) {
                 Text(s.phSpeak, color = Color.White, fontSize = 18.sp, fontWeight = FontWeight.ExtraBold, textAlign = TextAlign.Center)
@@ -127,6 +130,7 @@ fun PhraseScreen(onBack: () -> Unit, mine: Lang, second: Lang?) {
                     Column {
                         Text(m, color = WG.Text, fontSize = 16.sp, fontWeight = FontWeight.Bold)
                         if (to != mine) Text(theirs.getOrElse(i) { "" }, color = WG.SubText, fontSize = 15.sp)
+                        if (pron != null) Text("🔈 " + pron.getOrElse(i) { "" }, color = Color(0xFFFFD740), fontSize = 14.sp)
                     }
                 }
             }

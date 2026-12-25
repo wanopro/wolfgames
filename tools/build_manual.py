@@ -231,6 +231,14 @@ def game_shots(b, lang):
     for k, (fx, fy) in enumerate([(0.5, 0.85), (0.2, 0.2), (0.8, 0.2)]):
         area_tap(fx, fy, 60 + k); pg.wait_for_timeout(120)
     pg.wait_for_timeout(1100); shot('how-duel')
+    # 🔮 숫자 맞추기 (v2.3): 4 를 고르고 3명이 굴림 — 한 명이 4 (당첨)
+    home(); card(0); card(5); pg.wait_for_timeout(300); pg.locator('.nmdie').nth(3).click(); pg.wait_for_timeout(500)
+    for k, (x, y, v) in enumerate([(100, 220, 2), (290, 240, 4), (190, 600, 6)]):
+        pg.evaluate(f"Math.__r = Math.random; Math.random = () => {(v - 1) / 6 + 0.05}")
+        pg.dispatch_event('canvas', 'pointerdown', {'pointerId': 80 + k, 'clientX': x, 'clientY': y, 'bubbles': True})
+        pg.evaluate("Math.random = Math.__r"); pg.wait_for_timeout(650)
+        pg.dispatch_event('canvas', 'pointerup', {'pointerId': 80 + k, 'clientX': x, 'clientY': y, 'bubbles': True}); pg.wait_for_timeout(150)
+    pg.wait_for_timeout(700); shot('how-nmatch')
     # 반응속도 대결 (3명): 초록 → 모두 터치
     home(); card(2); card(0); pg.locator('.stepper').first.locator('button').last.click(); start()
     # 화면이 초록색으로 바뀔 때까지 기다림 (P1 영역 색 확인)

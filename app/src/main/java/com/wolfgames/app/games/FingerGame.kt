@@ -90,6 +90,7 @@ private fun FingerPlay(losers: Int, onExit: () -> Unit) {
     val spots = remember { mutableStateListOf<Spot>() }
     var result by remember { mutableStateOf(false) }
     var resultAt by remember { mutableLongStateOf(0L) }
+    var lastTapT by remember { mutableLongStateOf(0L) }
     var msgUntil by remember { mutableLongStateOf(0L) }
     var now by remember { mutableLongStateOf(System.currentTimeMillis()) }
     var timer by remember { mutableStateOf<Job?>(null) }
@@ -131,7 +132,8 @@ private fun FingerPlay(losers: Int, onExit: () -> Unit) {
                                 when {
                                     change.changedToDown() -> {
                                         if (result) {
-                                            if (t - resultAt > 600) { spots.clear(); result = false; vibe.tap() }
+                                            // 결과 화면: 두 번 톡톡(0.4초 안) 눌러야 다시 시작
+                                            if (t - resultAt > 600) { if (t - lastTapT < 400) { lastTapT = 0L; spots.clear(); result = false; vibe.strong() } else { lastTapT = t; vibe.tap() } }
                                         } else {
                                             timer?.cancel()
                                             msgUntil = 0L

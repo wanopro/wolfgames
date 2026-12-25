@@ -540,4 +540,12 @@ private fun build(a: Strings, b: Strings): Strings = Strings().apply {
     bbHold = { p0 -> join2(a.bbHold(p0), b.bbHold(p0)) }
     bbNoSensor = join2(a.bbNoSensor, b.bbNoSensor)
     stMidEdit = join2(a.stMidEdit, b.stMidEdit)
+    nmTitle = join2(a.nmTitle, b.nmTitle)
+    nmSub = join2(a.nmSub, b.nmSub)
+    nmPick = join2(a.nmPick, b.nmPick)
+    nmRandom = join2(a.nmRandom, b.nmRandom)
+    nmHint = join2(a.nmHint, b.nmHint)
+    nmAgain = join2(a.nmAgain, b.nmAgain)
+    nmNew = join2(a.nmNew, b.nmNew)
+    nmHit = join2(a.nmHit, b.nmHit)
 }

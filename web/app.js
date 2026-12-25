@@ -1,6 +1,6 @@
 // 울프 게임즈 웹 버전 — 화면 이동, 메인, 언어 설정
 import { S, h, btn, card, top, lang, LANGS, vibe, VERSION, dualize, one, SEP, main1 } from './core.js';
-import { rollDice, shutBox, fiveDice, d789, diceDuel } from './games-dice.js';
+import { rollDice, shutBox, fiveDice, d789, diceDuel, numMatch } from './games-dice.js';
 import { reaction, colorGame, stopwatch, bombGame } from './games-quick.js';
 import { upDown, hoChiMinh } from './games-cards.js';
 import { fingerPick } from './games-finger.js';
@@ -37,6 +37,7 @@ const SCREENS = {
   five: fiveDice,
   d789,
   duel: diceDuel,
+  nmatch: numMatch,
   quick: quickMenu,
   react: reaction,
   color: colorGame,
@@ -89,7 +90,7 @@ const SCREENS = {
   phrase: phraseScreen,
   settle: settleScreen,
 };
-const PARENT = { roll: 'dice', shut: 'dice', five: 'dice', d789: 'dice', duel: 'dice', react: 'quick', color: 'quick', stop: 'quick', bomb: 'luck', updown: 'cards', hcm: 'cards', finger: 'luck', teeth: 'wolves', race: 'wolves', pirate: 'wolves', arrow: 'wolves', ladder: 'luck', roulette: 'luck', four: 'battle', tug: 'battle', slap: 'battle', ttt: 'battle', gomoku: 'battle', plinko: 'luck', nbomb: 'luck', balloon: 'luck', tower: 'quick', simon: 'quick', curling: 'wolves', wire: 'luck', yabawi: 'wolves', slot: 'luck', jenga: 'quick', balance: 'quick', memory: 'battle', beer: 'quick', coin: 'luck', kings: 'cards' };
+const PARENT = { nmatch: 'dice', roll: 'dice', shut: 'dice', five: 'dice', d789: 'dice', duel: 'dice', react: 'quick', color: 'quick', stop: 'quick', bomb: 'luck', updown: 'cards', hcm: 'cards', finger: 'luck', teeth: 'wolves', race: 'wolves', pirate: 'wolves', arrow: 'wolves', ladder: 'luck', roulette: 'luck', four: 'battle', tug: 'battle', slap: 'battle', ttt: 'battle', gomoku: 'battle', plinko: 'luck', nbomb: 'luck', balloon: 'luck', tower: 'quick', simon: 'quick', curling: 'wolves', wire: 'luck', yabawi: 'wolves', slot: 'luck', jenga: 'quick', balance: 'quick', memory: 'battle', beer: 'quick', coin: 'luck', kings: 'cards' };
 
 // ---------- 화면 이동 (휴대폰 뒤로가기 버튼과 연동) ----------
 function show(name) {
@@ -205,7 +206,8 @@ function diceMenu(root) {
     card('🔢', s.shutTitle, s.shutSub, () => go('shut')),
     card('🎲', s.fiveTitle, s.fiveSub, () => go('five')),
     card('🎯', s.d789Title, s.d789Sub, () => go('d789')),
-    card('⚔️', s.duelTitle, s.duelSub, () => go('duel'))));
+    card('⚔️', s.duelTitle, s.duelSub, () => go('duel')),
+    card('🔮', s.nmTitle, s.nmSub, () => go('nmatch'))));
 }
 
 function fingerMenu(root) {

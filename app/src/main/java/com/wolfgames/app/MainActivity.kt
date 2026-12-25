@@ -62,6 +62,7 @@ import com.wolfgames.app.games.FingerGame
 import com.wolfgames.app.games.BombGameScreen
 import com.wolfgames.app.games.ColorGameScreen
 import com.wolfgames.app.games.DiceDuelScreen
+import com.wolfgames.app.games.NumMatchGame
 import com.wolfgames.app.games.ReactionGameScreen
 import com.wolfgames.app.games.StopwatchScreen
 import com.wolfgames.app.games.TugWarScreen
@@ -155,7 +156,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-enum class Screen { Home, DiceMenu, RollDice, ShutBox, FiveDice, D789, CardMenu, UpDown, HoChiMinh, FingerMenu, Finger, WolfMenu, LuckMenu, BattleMenu, DiceDuel, QuickMenu, Reaction, ColorReact, Stopwatch, Bomb, Croc, Ladder, Roulette, Race, Pirate, Arrow, Four, Calc, Fx, Language, Changelog, Tug, Slap, Beer, Coin, Kings, Qr, Plinko, Ttt, Gomoku, Hotel, NumberBomb, Balloon, Tower, Simon, WireCut, Curling, Sizes, CalcSettle, Phrase, Settle, Yabawi, Share, Slot, Jenga, Memory, Balance }
+enum class Screen { Home, DiceMenu, RollDice, ShutBox, FiveDice, D789, CardMenu, UpDown, HoChiMinh, FingerMenu, Finger, WolfMenu, LuckMenu, BattleMenu, DiceDuel, QuickMenu, Reaction, ColorReact, Stopwatch, Bomb, Croc, Ladder, Roulette, Race, Pirate, Arrow, Four, Calc, Fx, Language, Changelog, Tug, Slap, Beer, Coin, Kings, Qr, Plinko, Ttt, Gomoku, Hotel, NumberBomb, Balloon, Tower, Simon, WireCut, Curling, Sizes, CalcSettle, Phrase, Settle, Yabawi, Share, Slot, Jenga, Memory, Balance, NumMatch }
 
 @Composable
 fun App(langPref: String, currentLang: Lang, lang2: Lang?, onLangChange: (String, String?) -> Unit) {
@@ -163,7 +164,7 @@ fun App(langPref: String, currentLang: Lang, lang2: Lang?, onLangChange: (String
     val s = LocalStrings.current
     val back: () -> Unit = {
         screen = when (screen) {
-            Screen.RollDice, Screen.ShutBox, Screen.FiveDice, Screen.D789, Screen.DiceDuel -> Screen.DiceMenu
+            Screen.RollDice, Screen.ShutBox, Screen.FiveDice, Screen.D789, Screen.DiceDuel, Screen.NumMatch -> Screen.DiceMenu
             Screen.Reaction, Screen.ColorReact, Screen.Stopwatch, Screen.Beer, Screen.Tower, Screen.Simon, Screen.Jenga, Screen.Balance -> Screen.QuickMenu
             Screen.Tug, Screen.Slap, Screen.Ttt, Screen.Gomoku, Screen.Memory -> Screen.BattleMenu
             Screen.Coin, Screen.Plinko, Screen.NumberBomb, Screen.Balloon, Screen.WireCut, Screen.Slot, Screen.Finger -> Screen.LuckMenu
@@ -222,6 +223,7 @@ fun App(langPref: String, currentLang: Lang, lang2: Lang?, onLangChange: (String
                 MenuItem("⚖️", s.bbTitle, s.bbSub, Screen.Balance),
             )) { screen = it }
             Screen.DiceDuel -> DiceDuelScreen(onBack = back)
+            Screen.NumMatch -> NumMatchGame(onBack = back)
             Screen.Reaction -> ReactionGameScreen(onBack = back)
             Screen.ColorReact -> ColorGameScreen(onBack = back)
             Screen.Stopwatch -> StopwatchScreen(onBack = back)
@@ -560,6 +562,7 @@ fun DiceMenuScreen(onBack: () -> Unit, onSelect: (Screen) -> Unit) {
             MenuCard("🎲", s.fiveTitle, s.fiveSub) { onSelect(Screen.FiveDice) }
             MenuCard("🎯", s.d789Title, s.d789Sub) { onSelect(Screen.D789) }
             MenuCard("⚔️", s.duelTitle, s.duelSub) { onSelect(Screen.DiceDuel) }
+            MenuCard("🔮", s.nmTitle, s.nmSub) { onSelect(Screen.NumMatch) }
         }
     }
 }

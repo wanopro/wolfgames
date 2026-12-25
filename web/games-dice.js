@@ -1,4 +1,4 @@
-// 주사위 게임 5종: 주사위 굴리기 / 숫자 뒤집기 잭팟 / 5개 주사위 / 789 / 주사위 대결
+// 주사위 게임 6종: 주사위 굴리기 / 숫자 뒤집기 잭팟 / 5개 주사위 / 789 / 주사위 대결 / 숫자 맞추기
 import { C, S, h, btn, top, stepper, toggle, setupPanel, resultOverlay, liveCanvas, vibe, drawDie, dieSvg, sleep, rnd, animate } from './core.js';
 import { splitStage, hub, choice } from './games-quick.js';
 import { region, lines, text, badge } from './split.js';
@@ -410,4 +410,106 @@ export function diceDuel(root, back) {
   };
   setup();
   return () => { if (cv) cv.stop(); };
+}
+
+// ===================== 1-6 숫자 맞추기 (v2.3) =====================
+// 매판 숫자를 하나 정하고(가운데 크게), 각자 손가락을 0.5초 눌러 주사위를 굴려요 — 그 숫자가 나온 사람이 당첨.
+// 두 번 톡톡 = 주사위 지우고 새 숫자 고르기, 위 버튼 = 같은 숫자로 주사위만 지우기
+export function numMatch(root, back) {
+  const s = S();
+  const HOLD = 500, TAP = 300, DTAP = 400;
+  const active = new Map(), placed = [];
+  let target = 0, lastTap = 0, lastPos = { x: 0, y: 0 }, pickedAt = 0, hitBuzz = 0;
+  const body = h('div', { class: 'body' });
+  const picker = h('div', { class: 'nmpick' });
+  const hint = h('div', { class: 'h-sub', style: 'position:absolute;left:0;right:0;bottom:22px;text-align:center;font-size:16px;line-height:24px;padding:0 24px;white-space:pre-line;pointer-events:none' });
+  root.append(top(s.nmTitle, back, btn(s.nmNew, () => newRound(), 'tbtn accent')), body);
+
+  const choose = (v) => { target = v; pickedAt = performance.now(); placed.length = 0; picker.style.display = 'none'; vibe.strong(); };
+  const newRound = () => {
+    placed.length = 0; active.clear(); target = 0;
+    picker.replaceChildren(
+      h('div', { class: 'nmpt' }, s.nmPick),
+      h('div', { class: 'nmgrid' }, [1, 2, 3, 4, 5, 6].map((v) => btn(dieSvg(v, 78), () => choose(v), 'nmdie'))),
+      btn(s.nmRandom, () => {
+        // 🎲 랜덤: 잠깐 번갈아 반짝이다 멈춤
+        const btns = [...picker.querySelectorAll('.nmdie')], end = rnd(1, 6); let k = 0;
+        const step = () => { btns.forEach((b, i) => b.classList.toggle('on', i === k % 6)); vibe.tap(); if (++k < 12 + end) setTimeout(step, 40 + k * 6); else setTimeout(() => choose(((k - 1) % 6) + 1), 350); };
+        step();
+      }, 'btn'));
+    picker.style.display = 'flex';
+  };
+
+  const pick = () => {
+    const used = [...active.values()].map((a) => a.color).concat(placed.map((p) => p.color));
+    return C.players.find((c) => !used.includes(c)) || C.players[rnd(0, C.players.length - 1)];
+  };
+  const pos = (e) => { const r = cv.canvas.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
+
+  const cv = liveCanvas(body, (ctx, W, H) => {
+    const now = performance.now(), tt = now / 1000;
+    hint.textContent = !target ? '' : placed.length ? s.nmAgain : s.nmHint;
+    if (target) {
+      // 가운데 큰 숫자 (뽑을 때 톡 커졌다 작아짐)
+      const k = Math.min(1, (now - pickedAt) / 350), pop = 1 + Math.sin(k * Math.PI) * 0.25;
+      const S0 = Math.min(W, H) * 0.42 * pop, hits = placed.filter((d) => d.value === target).length;
+      ctx.save(); ctx.globalAlpha = hits ? 0.5 + Math.sin(tt * 8) * 0.15 : 0.32;
+      ctx.translate(W / 2, H / 2 - 10); drawDie(ctx, 0, 0, S0, target, hits ? '#FF3D5A' : '#FFD740'); ctx.restore();
+      ctx.fillStyle = hits ? '#FF3D5A' : '#FFD740'; ctx.font = `900 ${Math.round(S0 * 0.22)}px sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.globalAlpha = 0.85; ctx.fillText(`🎯 ${target}`, W / 2, H / 2 - 10 - S0 * 0.5 - S0 * 0.16); ctx.globalAlpha = 1;
+    }
+    for (const d of placed) {
+      const hit = d.value === target;
+      ctx.save();
+      if (hit) {
+        const g = ctx.createRadialGradient(d.x, d.y, 20, d.x, d.y, 86); g.addColorStop(0, 'rgba(255,61,90,.8)'); g.addColorStop(1, 'rgba(255,61,90,0)');
+        ctx.fillStyle = g; ctx.beginPath(); ctx.arc(d.x, d.y, 86, 0, 7); ctx.fill();
+      }
+      ctx.globalAlpha = hit ? 1 : 0.75;
+      ctx.beginPath(); ctx.arc(d.x, d.y, 47.5, 0, 7); ctx.fillStyle = d.color + '38'; ctx.fill();
+      ctx.translate(d.x, d.y); const sc = hit ? 1.25 * (1 + Math.sin(tt * 6) * 0.05) : 0.95; ctx.scale(sc, sc);
+      if (hit) ctx.rotate(Math.sin(tt * 9) * 0.1);
+      drawDie(ctx, 0, 0, 64, d.value, hit ? '#FF3D5A' : d.color);
+      ctx.restore();
+      if (hit) {
+        const lab = s.nmHit; ctx.font = '900 16px sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+        const w = ctx.measureText(lab).width + 22;
+        ctx.fillStyle = '#FF3D5A'; ctx.beginPath(); ctx.roundRect(d.x - w / 2, d.y + 52, w, 28, 14); ctx.fill();
+        ctx.fillStyle = '#fff'; ctx.fillText(lab, d.x, d.y + 67);
+      }
+    }
+    for (const a of active.values()) {
+      const p = Math.min(1, (now - a.start) / HOLD);
+      if (!a.ready && p >= 1) { a.ready = true; vibe.strong(); }
+      ctx.beginPath(); ctx.arc(a.x, a.y, 50, 0, 7); ctx.fillStyle = a.color; ctx.fill();
+      ctx.beginPath(); ctx.arc(a.x, a.y, 59.6, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * p);
+      ctx.lineWidth = 6; ctx.lineCap = 'round'; ctx.strokeStyle = a.ready ? '#fff' : a.color; ctx.stroke();
+      if (a.ready) { ctx.beginPath(); ctx.arc(a.x, a.y, 27.5, 0, 7); ctx.fillStyle = 'rgba(255,255,255,.35)'; ctx.fill(); }
+    }
+  });
+  body.append(hint, picker);
+  const el = cv.canvas;
+  el.addEventListener('pointerdown', (e) => {
+    e.preventDefault(); if (!target) return;
+    try { el.setPointerCapture(e.pointerId); } catch (_) { /* 무시 */ }
+    active.set(e.pointerId, { ...pos(e), start: performance.now(), color: pick(), value: rnd(1, 6), ready: false });
+    vibe.tap();
+  });
+  el.addEventListener('pointermove', (e) => { const a = active.get(e.pointerId); if (a) Object.assign(a, pos(e)); });
+  const up = (e) => {
+    const a = active.get(e.pointerId);
+    if (!a) return;
+    active.delete(e.pointerId);
+    const now = performance.now(), held = now - a.start;
+    if (held >= HOLD) { placed.push({ x: a.x, y: a.y, value: a.value, color: a.color }); if (a.value === target) { vibe.strong(); hitBuzz = now; } }
+    else if (held < TAP) {
+      if (now - lastTap < DTAP && Math.hypot(a.x - lastPos.x, a.y - lastPos.y) < 60) { lastTap = 0; newRound(); vibe.strong(); }
+      else { lastTap = now; lastPos = { x: a.x, y: a.y }; }
+    }
+  };
+  el.addEventListener('pointerup', up);
+  el.addEventListener('pointercancel', (e) => active.delete(e.pointerId));
+  if (location.search.includes('debug')) window._nm = { get target() { return target; } }; // 테스트용
+  newRound();
+  return () => cv.stop();
 }
