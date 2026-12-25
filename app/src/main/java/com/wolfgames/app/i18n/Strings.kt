@@ -580,6 +580,7 @@ class Strings {
     lateinit var nmAgain: String
     lateinit var nmNew: String
     lateinit var nmHit: String
+    lateinit var nmCont: String
 }
 
 val KoStrings = Strings().apply {
@@ -1115,6 +1116,7 @@ val KoStrings = Strings().apply {
     nmAgain = "두 번 톡톡 → 새 숫자로 다음 판"
     nmNew = "🔄 새 숫자"
     nmHit = "당첨! 💀"
+    nmCont = "당첨자 없음 — 두 번 톡톡 → 같은 숫자로 이어서"
 }
 
 val EnStrings = Strings().apply {
@@ -1650,6 +1652,7 @@ val EnStrings = Strings().apply {
     nmAgain = "Double-tap → next round with a new number"
     nmNew = "🔄 New number"
     nmHit = "You're it! 💀"
+    nmCont = "No one yet — double-tap → keep going with the same number"
 }
 
 val JaStrings = Strings().apply {
@@ -2185,6 +2188,7 @@ val JaStrings = Strings().apply {
     nmAgain = "トントンと2回 → 新しい数字で次へ"
     nmNew = "🔄 新しい数字"
     nmHit = "当たり！💀"
+    nmCont = "まだ誰も当たってない — 2回トントン → 同じ数字で続ける"
 }
 
 val ZhStrings = Strings().apply {
@@ -2720,6 +2724,7 @@ val ZhStrings = Strings().apply {
     nmAgain = "连点两下 → 换新数字下一局"
     nmNew = "🔄 换数字"
     nmHit = "中招！💀"
+    nmCont = "还没人中招 — 连点两下 → 用同一个数字继续"
 }
 
 val ThStrings = Strings().apply {
@@ -3255,6 +3260,7 @@ val ThStrings = Strings().apply {
     nmAgain = "แตะสองครั้ง → รอบใหม่ เลขใหม่"
     nmNew = "🔄 เลขใหม่"
     nmHit = "โดน! 💀"
+    nmCont = "ยังไม่มีใครโดน — แตะสองครั้ง → เล่นต่อด้วยเลขเดิม"
 }
 
 val ViStrings = Strings().apply {
@@ -3790,6 +3796,7 @@ val ViStrings = Strings().apply {
     nmAgain = "Chạm hai lần → ván mới, số mới"
     nmNew = "🔄 Số mới"
     nmHit = "Dính! 💀"
+    nmCont = "Chưa ai dính — chạm hai lần → tiếp tục với số cũ"
 }
 
 fun stringsFor(lang: Lang): Strings = when (lang) {

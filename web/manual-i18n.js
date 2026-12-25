@@ -5,7 +5,7 @@ export const MANUAL = {
   "lead": "미니 게임 모음 · 설치 안내",
   "navAndroid": "🤖 안드로이드 설치",
   "navIphone": "🍎 아이폰 홈 화면 추가",
-  "navNew": "🆕 v2.3 구성",
+  "navNew": "🆕 v2.3.1 구성",
   "navUpdate": "🔄 업데이트",
   "navFaq": "❓ 자주 묻는 질문",
   "qAndroid": "🤖 안드로이드 앱",
@@ -101,9 +101,9 @@ export const MANUAL = {
    ]
   ],
   "mainT": "🎮 메인 화면",
-  "mainP": "로고 옆 🌐 언어 버튼으로 6개 언어 중에 고를 수 있고, 맨 아래에서 버전(<b>v2.3</b>)을 확인할 수 있어요.",
-  "hNew": "🆕 v2.3 구성",
-  "newIntro": "울프 게임즈 v2.3에는 아래 게임과 기능이 들어 있어요.",
+  "mainP": "로고 옆 🌐 언어 버튼으로 6개 언어 중에 고를 수 있고, 맨 아래에서 버전(<b>v2.3.1</b>)을 확인할 수 있어요.",
+  "hNew": "🆕 v2.3.1 구성",
+  "newIntro": "울프 게임즈 v2.3.1에는 아래 게임과 기능이 들어 있어요.",
   "newFeat": [
    "🌐 6개 언어: 한국어 · English · 日本語 · 简体中文 · ไทย · Tiếng Việt",
    "🆕 v2.3: 🔮 숫자 맞추기 · 🗣️ 회화 발음 표기 · ☝️ 손가락선택 두 번 톡톡",
@@ -124,11 +124,11 @@ export const MANUAL = {
   ],
   "hChange": "🛠 최근 수정 내용",
   "changes": [
+   "🔮 숫자 맞추기: 🎲 랜덤을 더 눈에 띄게 — 위에 큰 주사위가 숫자를 바꾸며 돌고 칸이 크게 반짝, 멈추면 세 번 깜빡이고 결정",
+   "🔮 숫자 맞추기: 당첨자가 없으면 두 번 톡톡 → 같은 숫자로 이어서 (당첨자가 나오면 새 숫자로 다음 판)",
    "🔮 🎲 주사위게임에 숫자 맞추기 추가: 매판 숫자를 정하면(직접 · 🎲 랜덤) 가운데 크게 — 각자 손가락을 꾹 눌러 굴리고, 그 숫자가 나온 사람이 당첨! 두 번 톡톡 = 새 숫자",
    "🗣️ 회화 카드: 앱 언어로 발음 표기 — 한국어는 한글(สวัสดี → 싸왓디), 일본어는 가타카나, 태국어는 태국 글자, 영어·중국어·베트남어는 로마자로 보여줘요",
-   "☝️ 손가락선택: 결과 화면에서 두 번 톡톡 눌러야 다시 시작 (실수로 한 번 닿아도 안 지워져요)",
-   "💰 여행 정산 · 중간 정산: 금액을 눌러서 실제로 주고받은 만큼 직접 입력 (거스름돈·잔액이 모자랄 때), 0이면 빼고, 차이는 다음 정산으로",
-   "💱 환율 계산: 처음 칸의 \"1\"은 흐린 안내 글자로 — 숫자를 누르면 그 숫자부터 바로 입력 (1 지울 필요 없음)"
+   "☝️ 손가락선택: 결과 화면에서 두 번 톡톡 눌러야 다시 시작 (실수로 한 번 닿아도 안 지워져요)"
   ],
   "hUpdate": "🔄 업데이트",
   "updA": "<b>안드로이드</b>: 같은 QR이나 같은 버튼으로 새 APK를 받아 설치하면 됩니다. <b>기존 앱을 지우지 않고</b> 덮어 설치돼요.",
@@ -192,9 +192,9 @@ export const MANUAL = {
     "모두 굴리면 <b>👑 최고</b>와 <b>💀 최저</b>가 표시돼요. 가운데 원을 누르면 다시!"
    ],
    [
-    "🎲 주사위 → <b>🔮 숫자 맞추기</b>. 이번 판 숫자를 1~6 중에 누르거나 <b>🎲 랜덤으로 정하기</b>. 고른 숫자가 가운데 크게 떠요.",
+    "🎲 주사위 → <b>🔮 숫자 맞추기</b>. 이번 판 숫자를 1~6 중에 누르거나 <b>🎲 랜덤으로 정하기</b>. 고른 숫자가 가운데 크게 떠요. 랜덤은 위에 큰 주사위가 돌다가 세 번 깜빡이고 멈춰요.",
     "각자 화면에 손가락을 <b>0.5초 꾹</b> 눌렀다 떼면 그 자리에 주사위가 나와요 (여러 명 동시에 돼요).",
-    "가운데 숫자가 나온 사람은 빨갛게 <b>당첨! 💀</b> — 벌칙. <b>두 번 톡톡</b>(또는 위 🔄 새 숫자) 누르면 새 숫자로 다음 판."
+    "가운데 숫자가 나온 사람은 빨갛게 <b>당첨! 💀</b> — 벌칙. 당첨자가 나왔으면 <b>두 번 톡톡</b> → 새 숫자로 다음 판, 아무도 안 나왔으면 <b>두 번 톡톡</b> → 같은 숫자로 이어서. 위 🔄 새 숫자는 언제든 새 숫자."
    ],
    [
     "인원(2~8명)을 정해요. <b>누적</b> 옵션을 켜면 성공할 때마다 벌칙이 1개씩 쌓여요.",
@@ -667,7 +667,7 @@ export const MANUAL = {
   "lead": "Mini game collection · Install guide",
   "navAndroid": "🤖 Android install",
   "navIphone": "🍎 iPhone home screen",
-  "navNew": "🆕 What's in v2.3",
+  "navNew": "🆕 What's in v2.3.1",
   "navUpdate": "🔄 Updates",
   "navFaq": "❓ FAQ",
   "qAndroid": "🤖 Android app",
@@ -763,9 +763,9 @@ export const MANUAL = {
    ]
   ],
   "mainT": "🎮 Main screen",
-  "mainP": "Choose from 6 languages with the 🌐 Language button next to the logo. The version (<b>v2.3</b>) is shown at the bottom.",
-  "hNew": "🆕 What's in v2.3",
-  "newIntro": "Wolf Games v2.3 includes these games and features.",
+  "mainP": "Choose from 6 languages with the 🌐 Language button next to the logo. The version (<b>v2.3.1</b>) is shown at the bottom.",
+  "hNew": "🆕 What's in v2.3.1",
+  "newIntro": "Wolf Games v2.3.1 includes these games and features.",
   "newFeat": [
    "🌐 6 languages: 한국어 · English · 日本語 · 简体中文 · ไทย · Tiếng Việt",
    "🆕 v2.3: 🔮 Number Match · 🗣️ phrase pronunciation · ☝️ Finger Pick double-tap",
@@ -786,11 +786,11 @@ export const MANUAL = {
   ],
   "hChange": "🛠 Latest changes",
   "changes": [
+   "🔮 Number Match: 🎲 Random stands out more — a big die spins through the numbers on top and the boxes flash big, then it blinks three times when it stops",
+   "🔮 Number Match: if no one rolled it, double-tap → keep going with the same number (new number once someone is it)",
    "🔮 New in 🎲 Dice, Number Match: pick a number each round (or 🎲 random), shown big in the middle — everyone holds a finger to roll, whoever rolls it is it! Double-tap = new number",
    "🗣️ Phrase Cards: pronunciation in your app language — Latin letters for English, Chinese and Vietnamese (สวัสดี → sa-wat-di), Hangul for Korean, katakana for Japanese, Thai script for Thai",
-   "☝️ Finger Pick: double-tap to start again from the result screen (a single accidental touch no longer clears it)",
-   "💰 Split bill · Settle now: tap an amount to enter what was actually paid (when change or cash runs short), 0 skips it, the difference carries over",
-   "💱 Exchange: the \"1\" in the empty box is now just a faded hint — type a number and it starts right away (no need to delete the 1)"
+   "☝️ Finger Pick: double-tap to start again from the result screen (a single accidental touch no longer clears it)"
   ],
   "hUpdate": "🔄 Updates",
   "updA": "<b>Android</b>: download the new APK with the same QR code or button and install it. It installs <b>over the old app</b> — no need to delete it.",
@@ -854,9 +854,9 @@ export const MANUAL = {
     "When everyone has rolled, <b>👑 Highest</b> and <b>💀 Lowest</b> are shown. Tap the center to play again!"
    ],
    [
-    "🎲 Dice → <b>🔮 Number Match</b>. Tap a number 1–6 for this round or <b>🎲 Random</b>. The number shows big in the middle.",
+    "🎲 Dice → <b>🔮 Number Match</b>. Tap a number 1–6 for this round or <b>🎲 Random</b>. The number shows big in the middle. With Random, a big die spins on top and blinks three times when it stops.",
     "Everyone <b>press and hold 0.5s</b> on the screen, then let go — a die appears there (several people at once is fine).",
-    "Whoever rolls the middle number turns red: <b>You're it! 💀</b> — penalty. <b>Double-tap</b> (or 🔄 New number at the top) for the next round."
+    "Whoever rolls the middle number turns red: <b>You're it! 💀</b> — penalty. If someone is it, <b>double-tap</b> → next round with a new number; if no one rolled it, <b>double-tap</b> → keep going with the same number. 🔄 New number at the top changes it any time."
    ],
    [
     "Choose the number of players (2–8). With the <b>stack</b> option, 1 penalty is added to the pot for every success.",
@@ -1329,7 +1329,7 @@ export const MANUAL = {
   "lead": "ミニゲーム集 · インストール案内",
   "navAndroid": "🤖 Androidにインストール",
   "navIphone": "🍎 iPhoneのホーム画面に追加",
-  "navNew": "🆕 v2.3の内容",
+  "navNew": "🆕 v2.3.1の内容",
   "navUpdate": "🔄 アップデート",
   "navFaq": "❓ よくある質問",
   "qAndroid": "🤖 Androidアプリ",
@@ -1424,9 +1424,9 @@ export const MANUAL = {
    ]
   ],
   "mainT": "🎮 メイン画面",
-  "mainP": "ロゴ横の🌐言語ボタンで6言語から選べます。一番下でバージョン（<b>v2.3</b>）を確認できます。",
-  "hNew": "🆕 v2.3の内容",
-  "newIntro": "ウルフゲームズv2.3には次のゲームと機能が入っています。",
+  "mainP": "ロゴ横の🌐言語ボタンで6言語から選べます。一番下でバージョン（<b>v2.3.1</b>）を確認できます。",
+  "hNew": "🆕 v2.3.1の内容",
+  "newIntro": "ウルフゲームズv2.3.1には次のゲームと機能が入っています。",
   "newFeat": [
    "🌐 6言語：한국어 · English · 日本語 · 简体中文 · ไทย · Tiếng Việt",
    "🆕 v2.3: 🔮 数字当て · 🗣️ 会話の読み方表示 · ☝️ 指えらび 2回トントン",
@@ -1447,11 +1447,11 @@ export const MANUAL = {
   ],
   "hChange": "🛠 最近の変更",
   "changes": [
+   "🔮 数字当て：🎲 ランダムをもっと目立つように — 上で大きなサイコロが数字を変えながら回り、マスが大きく光って、止まると3回点滅して決定",
+   "🔮 数字当て：当たりがいなければ2回トントン → 同じ数字で続ける（当たりが出たら新しい数字で次へ）",
    "🔮 🎲 サイコロに 数字当て 追加：毎回数字を決めると（選ぶ・🎲 ランダム）真ん中に大きく — 指を押してサイコロを振り、その数字が出た人が当たり！2回トントン = 新しい数字",
    "🗣️ 会話カード：アプリの言語で読み方表示 — 日本語はカタカナ（안녕하세요 → アンニョンハセヨ）、韓国語はハングル、タイ語はタイ文字、英語・中国語・ベトナム語はローマ字",
-   "☝️ 指えらび：結果画面は2回トントンでもう一度（うっかり1回触れても消えません）",
-   "💰 旅行精算・途中精算：金額をタップして実際にやり取りした額を直接入力（お釣りや手持ちが足りないとき）、0なら除外、差額は次の精算へ",
-   "💱 為替計算：最初の「1」は薄い案内文字に — 数字を押すとその数字からすぐ入力（1を消さなくてOK）"
+   "☝️ 指えらび：結果画面は2回トントンでもう一度（うっかり1回触れても消えません）"
   ],
   "hUpdate": "🔄 アップデート",
   "updA": "<b>Android</b>：同じQRコードかボタンで新しいAPKをダウンロードしてインストールします。<b>古いアプリを消さずに</b>上書きされます。",
@@ -1515,9 +1515,9 @@ export const MANUAL = {
     "全員振ると<b>👑 最高</b>と<b>💀 最低</b>が表示されます。真ん中を押すともう一度！"
    ],
    [
-    "🎲 サイコロ → <b>🔮 数字当て</b>。今回の数字を1〜6から押すか<b>🎲 ランダムで決める</b>。選んだ数字が真ん中に大きく出ます。",
+    "🎲 サイコロ → <b>🔮 数字当て</b>。今回の数字を1〜6から押すか<b>🎲 ランダムで決める</b>。選んだ数字が真ん中に大きく出ます。 ランダムは上の大きなサイコロが回って、3回点滅して止まります。",
     "それぞれ画面に指を<b>0.5秒押して</b>離すと、その場所にサイコロが出ます（何人同時でもOK）。",
-    "真ん中の数字が出た人は赤く<b>当たり！💀</b> — 罰ゲーム。<b>2回トントン</b>（または上の 🔄 新しい数字）で新しい数字の次の回へ。"
+    "真ん中の数字が出た人は赤く<b>当たり！💀</b> — 罰ゲーム。当たりが出たら<b>2回トントン</b> → 新しい数字で次へ、誰も出なければ<b>2回トントン</b> → 同じ数字で続ける。上の 🔄 新しい数字はいつでも数字を変えます。"
    ],
    [
     "人数（2〜8人）を決めます。<b>累積</b>をオンにすると成功するたびに罰ゲームが1つずつ増えます。",
@@ -1990,7 +1990,7 @@ export const MANUAL = {
   "lead": "迷你游戏合集 · 安装说明",
   "navAndroid": "🤖 安卓安装",
   "navIphone": "🍎 iPhone添加到主屏幕",
-  "navNew": "🆕 v2.3内容",
+  "navNew": "🆕 v2.3.1内容",
   "navUpdate": "🔄 更新",
   "navFaq": "❓ 常见问题",
   "qAndroid": "🤖 安卓应用",
@@ -2085,9 +2085,9 @@ export const MANUAL = {
    ]
   ],
   "mainT": "🎮 主界面",
-  "mainP": "用标志旁边的🌐语言按钮可以在6种语言中选择，最下面可以看到版本（<b>v2.3</b>）。",
-  "hNew": "🆕 v2.3内容",
-  "newIntro": "沃夫游戏v2.3包含以下游戏和功能。",
+  "mainP": "用标志旁边的🌐语言按钮可以在6种语言中选择，最下面可以看到版本（<b>v2.3.1</b>）。",
+  "hNew": "🆕 v2.3.1内容",
+  "newIntro": "沃夫游戏v2.3.1包含以下游戏和功能。",
   "newFeat": [
    "🌐 6种语言：한국어 · English · 日本語 · 简体中文 · ไทย · Tiếng Việt",
    "🆕 v2.3: 🔮 猜数字 · 🗣️ 会话读音 · ☝️ 手指选人 连点两下",
@@ -2108,11 +2108,11 @@ export const MANUAL = {
   ],
   "hChange": "🛠 最近修改",
   "changes": [
+   "🔮 猜数字：🎲 随机更醒目 — 上方大骰子不停换数字，格子大大闪亮，停下时闪三下再确定",
+   "🔮 猜数字：没人中招时连点两下 → 用同一个数字继续（有人中招才换新数字下一局）",
    "🔮 🎲 骰子新增 猜数字：每局先定一个数字（自选 · 🎲 随机），在中间大大显示 — 各自按住手指掷骰子，掷出那个数字的人中招！连点两下 = 换新数字",
    "🗣️ 会话卡片：用应用语言显示读音 — 中文、英语、越南语用拉丁字母（안녕하세요 → annyeonghaseyo），韩语用韩文，日语用片假名，泰语用泰文",
-   "☝️ 手指选人：结果画面要连点两下才重新开始（不小心碰一下不会清掉）",
-   "💰 旅行结算 · 中途结算：点金额直接输入实际收付的数目（零钱或余额不够时），0 就跳过，差额转到下次结算",
-   "💱 汇率换算：一开始的\"1\"变成浅色提示 — 按数字就直接从该数字开始输入（不用再删掉1）"
+   "☝️ 手指选人：结果画面要连点两下才重新开始（不小心碰一下不会清掉）"
   ],
   "hUpdate": "🔄 更新",
   "updA": "<b>安卓</b>：用同一个二维码或按钮下载新的APK并安装即可。<b>不用删除旧应用</b>，直接覆盖安装。",
@@ -2176,9 +2176,9 @@ export const MANUAL = {
     "大家都掷完后显示<b>👑 最高</b>和<b>💀 最低</b>。点中间再来一次！"
    ],
    [
-    "🎲 骰子 → <b>🔮 猜数字</b>。从1~6里点一个本局数字，或点<b>🎲 随机决定</b>。选中的数字会在中间大大显示。",
+    "🎲 骰子 → <b>🔮 猜数字</b>。从1~6里点一个本局数字，或点<b>🎲 随机决定</b>。选中的数字会在中间大大显示。 随机时上方大骰子会转动，闪三下后停下。",
     "每人在屏幕上<b>按住0.5秒</b>再松开，那个位置就会出现骰子（多人同时也可以）。",
-    "掷出中间数字的人变红 <b>中招！💀</b> — 受罚。<b>连点两下</b>（或上方 🔄 换数字）换新数字开始下一局。"
+    "掷出中间数字的人变红 <b>中招！💀</b> — 受罚。有人中招时<b>连点两下</b> → 换新数字下一局；没人中招时<b>连点两下</b> → 用同一个数字继续。上方 🔄 换数字随时可以换。"
    ],
    [
     "选择人数（2~8人）。打开<b>累积</b>后每成功一次惩罚累加1个。",
@@ -2651,7 +2651,7 @@ export const MANUAL = {
   "lead": "รวมมินิเกม · วิธีติดตั้ง",
   "navAndroid": "🤖 ติดตั้งบน Android",
   "navIphone": "🍎 เพิ่มลงหน้าจอโฮม iPhone",
-  "navNew": "🆕 มีอะไรใน v2.3",
+  "navNew": "🆕 มีอะไรใน v2.3.1",
   "navUpdate": "🔄 อัปเดต",
   "navFaq": "❓ คำถามที่พบบ่อย",
   "qAndroid": "🤖 แอป Android",
@@ -2746,9 +2746,9 @@ export const MANUAL = {
    ]
   ],
   "mainT": "🎮 หน้าหลัก",
-  "mainP": "เลือกได้ 6 ภาษาด้วยปุ่ม 🌐 ภาษา ข้างโลโก้ ดูเวอร์ชัน (<b>v2.3</b>) ได้ที่ด้านล่างสุด",
-  "hNew": "🆕 มีอะไรใน v2.3",
-  "newIntro": "Wolf Games v2.3 มีเกมและฟีเจอร์ต่อไปนี้",
+  "mainP": "เลือกได้ 6 ภาษาด้วยปุ่ม 🌐 ภาษา ข้างโลโก้ ดูเวอร์ชัน (<b>v2.3.1</b>) ได้ที่ด้านล่างสุด",
+  "hNew": "🆕 มีอะไรใน v2.3.1",
+  "newIntro": "Wolf Games v2.3.1 มีเกมและฟีเจอร์ต่อไปนี้",
   "newFeat": [
    "🌐 6 ภาษา: 한국어 · English · 日本語 · 简体中文 · ไทย · Tiếng Việt",
    "🆕 v2.3: 🔮 ทายตัวเลข · 🗣️ คำอ่านในการ์ดประโยค · ☝️ จิ้มนิ้วเลือกคน แตะสองครั้ง",
@@ -2769,11 +2769,11 @@ export const MANUAL = {
   ],
   "hChange": "🛠 การแก้ไขล่าสุด",
   "changes": [
+   "🔮 ทายตัวเลข: 🎲 สุ่มเด่นขึ้น — ลูกเต๋าใหญ่ด้านบนหมุนเปลี่ยนเลข ช่องกะพริบใหญ่ หยุดแล้วกะพริบสามครั้งก่อนเลือก",
+   "🔮 ทายตัวเลข: ถ้ายังไม่มีใครโดน แตะสองครั้ง → เล่นต่อด้วยเลขเดิม (มีคนโดนแล้วค่อยเปลี่ยนเลขใหม่)",
    "🔮 เพิ่ม ทายตัวเลข ใน 🎲 ลูกเต๋า: เลือกเลขทุกรอบ (เลือกเอง · 🎲 สุ่ม) แสดงใหญ่ตรงกลาง — ทุกคนกดนิ้วค้างเพื่อทอย ใครได้เลขนั้นโดน! แตะสองครั้ง = เลขใหม่",
    "🗣️ การ์ดประโยค: แสดงคำอ่านเป็นภาษาของแอป — ภาษาไทยใช้อักษรไทย (안녕하세요 → อันนยองฮาเซโย) เกาหลีใช้ฮันกึล ญี่ปุ่นใช้คาตากานะ อังกฤษ·จีน·เวียดนามใช้อักษรโรมัน",
-   "☝️ จิ้มนิ้วเลือกคน: หน้าผลลัพธ์ต้องแตะสองครั้งถึงจะเริ่มใหม่ (เผลอแตะครั้งเดียวไม่หาย)",
-   "💰 หารค่าใช้จ่าย · เคลียร์ระหว่างทาง: แตะยอดเงินเพื่อใส่จำนวนที่จ่ายจริง (เวลาเงินทอนหรือเงินไม่พอ) 0 = ข้าม ส่วนต่างยกไปรอบถัดไป",
-   "💱 แลกเงิน: เลข \"1\" ตอนแรกเป็นแค่ตัวอักษรจางๆ — พิมพ์ตัวเลขก็เริ่มจากเลขนั้นทันที (ไม่ต้องลบ 1)"
+   "☝️ จิ้มนิ้วเลือกคน: หน้าผลลัพธ์ต้องแตะสองครั้งถึงจะเริ่มใหม่ (เผลอแตะครั้งเดียวไม่หาย)"
   ],
   "hUpdate": "🔄 อัปเดต",
   "updA": "<b>Android</b>: ดาวน์โหลด APK ใหม่ด้วย QR หรือปุ่มเดิมแล้วติดตั้ง จะติดตั้ง <b>ทับแอปเดิม</b> โดยไม่ต้องลบ",
@@ -2837,9 +2837,9 @@ export const MANUAL = {
     "พอทุกคนทอยแล้วจะแสดง <b>👑 สูงสุด</b> และ <b>💀 ต่ำสุด</b> แตะตรงกลางเพื่อเล่นใหม่!"
    ],
    [
-    "🎲 ลูกเต๋า → <b>🔮 ทายตัวเลข</b> แตะเลข 1–6 ของรอบนี้ หรือ <b>🎲 สุ่มเลข</b> เลขที่เลือกจะขึ้นใหญ่ตรงกลาง",
+    "🎲 ลูกเต๋า → <b>🔮 ทายตัวเลข</b> แตะเลข 1–6 ของรอบนี้ หรือ <b>🎲 สุ่มเลข</b> เลขที่เลือกจะขึ้นใหญ่ตรงกลาง ถ้าสุ่ม ลูกเต๋าใหญ่ด้านบนจะหมุนแล้วกะพริบสามครั้งก่อนหยุด",
     "ทุกคน<b>กดนิ้วค้าง 0.5 วิ</b>บนจอแล้วปล่อย จะมีลูกเต๋าขึ้นตรงนั้น (หลายคนพร้อมกันได้)",
-    "ใครได้เลขตรงกลางจะเป็นสีแดง <b>โดน! 💀</b> — โดนทำโทษ <b>แตะสองครั้ง</b> (หรือ 🔄 เลขใหม่ ด้านบน) เพื่อเริ่มรอบใหม่ด้วยเลขใหม่"
+    "ใครได้เลขตรงกลางจะเป็นสีแดง <b>โดน! 💀</b> — โดนทำโทษ ถ้ามีคนโดนแล้ว <b>แตะสองครั้ง</b> → รอบใหม่ด้วยเลขใหม่ ถ้ายังไม่มีใครโดน <b>แตะสองครั้ง</b> → เล่นต่อด้วยเลขเดิม ปุ่ม 🔄 เลขใหม่ ด้านบนเปลี่ยนเลขได้ทุกเมื่อ"
    ],
    [
     "เลือกจำนวนคน (2–8 คน) ถ้าเปิด <b>สะสม</b> ทุกครั้งที่ทายถูกจะสะสมบทลงโทษเพิ่ม 1 ครั้ง",
@@ -3312,7 +3312,7 @@ export const MANUAL = {
   "lead": "Tuyển tập mini game · Hướng dẫn cài đặt",
   "navAndroid": "🤖 Cài trên Android",
   "navIphone": "🍎 Thêm vào MH chính iPhone",
-  "navNew": "🆕 Có gì trong v2.3",
+  "navNew": "🆕 Có gì trong v2.3.1",
   "navUpdate": "🔄 Cập nhật",
   "navFaq": "❓ Câu hỏi thường gặp",
   "qAndroid": "🤖 Ứng dụng Android",
@@ -3407,9 +3407,9 @@ export const MANUAL = {
    ]
   ],
   "mainT": "🎮 Màn hình chính",
-  "mainP": "Chọn 1 trong 6 ngôn ngữ bằng nút 🌐 Ngôn ngữ cạnh logo. Phiên bản (<b>v2.3</b>) hiện ở dưới cùng.",
-  "hNew": "🆕 Có gì trong v2.3",
-  "newIntro": "Wolf Games v2.3 gồm các trò chơi và tính năng sau.",
+  "mainP": "Chọn 1 trong 6 ngôn ngữ bằng nút 🌐 Ngôn ngữ cạnh logo. Phiên bản (<b>v2.3.1</b>) hiện ở dưới cùng.",
+  "hNew": "🆕 Có gì trong v2.3.1",
+  "newIntro": "Wolf Games v2.3.1 gồm các trò chơi và tính năng sau.",
   "newFeat": [
    "🌐 6 ngôn ngữ: 한국어 · English · 日本語 · 简体中文 · ไทย · Tiếng Việt",
    "🆕 v2.3: 🔮 Đoán số · 🗣️ cách đọc trong thẻ câu nói · ☝️ Chọn ngón tay chạm hai lần",
@@ -3430,11 +3430,11 @@ export const MANUAL = {
   ],
   "hChange": "🛠 Thay đổi gần đây",
   "changes": [
+   "🔮 Đoán số: 🎲 Ngẫu nhiên nổi bật hơn — xúc xắc to phía trên đổi số liên tục, ô sáng to, dừng lại thì nháy ba lần rồi chọn",
+   "🔮 Đoán số: nếu chưa ai dính, chạm hai lần → tiếp tục với số cũ (có người dính mới sang số mới)",
    "🔮 Thêm Đoán số vào 🎲 Xúc xắc: mỗi ván chọn một số (tự chọn · 🎲 ngẫu nhiên), hiện to ở giữa — mỗi người giữ ngón tay để gieo, ai ra đúng số đó là dính! Chạm hai lần = số mới",
    "🗣️ Thẻ câu nói: hiện cách đọc bằng ngôn ngữ của app — tiếng Việt, Anh, Trung dùng chữ Latin (สวัสดี → sa-wat-di), tiếng Hàn dùng Hangul, tiếng Nhật dùng katakana, tiếng Thái dùng chữ Thái",
-   "☝️ Chọn ngón tay: ở màn hình kết quả phải chạm hai lần mới chơi lại (lỡ chạm một lần không bị xóa)",
-   "💰 Chia tiền · Quyết toán giữa chừng: chạm vào số tiền để nhập số thực tế đã trả (khi thiếu tiền lẻ hay tiền mặt), 0 = bỏ qua, phần chênh lệch chuyển sang lần sau",
-   "💱 Đổi tiền: số \"1\" ban đầu giờ chỉ là chữ gợi ý mờ — gõ số là nhập ngay từ số đó (không cần xóa số 1)"
+   "☝️ Chọn ngón tay: ở màn hình kết quả phải chạm hai lần mới chơi lại (lỡ chạm một lần không bị xóa)"
   ],
   "hUpdate": "🔄 Cập nhật",
   "updA": "<b>Android</b>: tải APK mới bằng cùng mã QR hoặc nút rồi cài. Ứng dụng được cài <b>đè lên bản cũ</b>, không cần xóa.",
@@ -3498,9 +3498,9 @@ export const MANUAL = {
     "Ai cũng lắc xong sẽ hiện <b>👑 Cao nhất</b> và <b>💀 Thấp nhất</b>. Chạm giữa để chơi lại!"
    ],
    [
-    "🎲 Xúc xắc → <b>🔮 Đoán số</b>. Chạm một số 1–6 cho ván này hoặc <b>🎲 Chọn ngẫu nhiên</b>. Số đã chọn hiện to ở giữa.",
+    "🎲 Xúc xắc → <b>🔮 Đoán số</b>. Chạm một số 1–6 cho ván này hoặc <b>🎲 Chọn ngẫu nhiên</b>. Số đã chọn hiện to ở giữa. Khi chọn ngẫu nhiên, xúc xắc to phía trên sẽ quay rồi nháy ba lần khi dừng.",
     "Mỗi người <b>giữ ngón tay 0.5 giây</b> trên màn hình rồi thả — xúc xắc hiện ra ở chỗ đó (nhiều người cùng lúc cũng được).",
-    "Ai ra đúng số ở giữa sẽ đỏ lên <b>Dính! 💀</b> — bị phạt. <b>Chạm hai lần</b> (hoặc 🔄 Số mới ở trên) để sang ván mới với số mới."
+    "Ai ra đúng số ở giữa sẽ đỏ lên <b>Dính! 💀</b> — bị phạt. Có người dính thì <b>chạm hai lần</b> → ván mới với số mới; chưa ai dính thì <b>chạm hai lần</b> → tiếp tục với số cũ. Nút 🔄 Số mới ở trên đổi số bất cứ lúc nào."
    ],
    [
     "Chọn số người (2–8). Bật <b>cộng dồn</b> thì mỗi lần đoán đúng dồn thêm 1 hình phạt.",

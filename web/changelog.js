@@ -1,6 +1,34 @@
 // 자동 생성 파일: tools/changelog.py 를 고친 뒤  python3 tools/gen_changelog.py
 export const CHANGELOG = [
  {
+  "ver": "2.3.1",
+  "date": "2026-12-25",
+  "items": [
+   [
+    "🎲",
+    {
+     "ko": "🔮 숫자 맞추기: 🎲 랜덤을 더 눈에 띄게 — 위에 큰 주사위가 숫자를 바꾸며 돌고 칸이 크게 반짝, 멈추면 세 번 깜빡이고 결정",
+     "en": "🔮 Number Match: 🎲 Random stands out more — a big die spins through the numbers on top and the boxes flash big, then it blinks three times when it stops",
+     "ja": "🔮 数字当て：🎲 ランダムをもっと目立つように — 上で大きなサイコロが数字を変えながら回り、マスが大きく光って、止まると3回点滅して決定",
+     "zh": "🔮 猜数字：🎲 随机更醒目 — 上方大骰子不停换数字，格子大大闪亮，停下时闪三下再确定",
+     "th": "🔮 ทายตัวเลข: 🎲 สุ่มเด่นขึ้น — ลูกเต๋าใหญ่ด้านบนหมุนเปลี่ยนเลข ช่องกะพริบใหญ่ หยุดแล้วกะพริบสามครั้งก่อนเลือก",
+     "vi": "🔮 Đoán số: 🎲 Ngẫu nhiên nổi bật hơn — xúc xắc to phía trên đổi số liên tục, ô sáng to, dừng lại thì nháy ba lần rồi chọn"
+    }
+   ],
+   [
+    "🔁",
+    {
+     "ko": "🔮 숫자 맞추기: 당첨자가 없으면 두 번 톡톡 → 같은 숫자로 이어서 (당첨자가 나오면 새 숫자로 다음 판)",
+     "en": "🔮 Number Match: if no one rolled it, double-tap → keep going with the same number (new number once someone is it)",
+     "ja": "🔮 数字当て：当たりがいなければ2回トントン → 同じ数字で続ける（当たりが出たら新しい数字で次へ）",
+     "zh": "🔮 猜数字：没人中招时连点两下 → 用同一个数字继续（有人中招才换新数字下一局）",
+     "th": "🔮 ทายตัวเลข: ถ้ายังไม่มีใครโดน แตะสองครั้ง → เล่นต่อด้วยเลขเดิม (มีคนโดนแล้วค่อยเปลี่ยนเลขใหม่)",
+     "vi": "🔮 Đoán số: nếu chưa ai dính, chạm hai lần → tiếp tục với số cũ (có người dính mới sang số mới)"
+    }
+   ]
+  ]
+ },
+ {
   "ver": "2.3",
   "date": "2026-12-25",
   "items": [

@@ -548,4 +548,5 @@ private fun build(a: Strings, b: Strings): Strings = Strings().apply {
     nmAgain = join2(a.nmAgain, b.nmAgain)
     nmNew = join2(a.nmNew, b.nmNew)
     nmHit = join2(a.nmHit, b.nmHit)
+    nmCont = join2(a.nmCont, b.nmCont)
 }

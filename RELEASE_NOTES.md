@@ -1,13 +1,11 @@
-## 🐺 울프 게임즈 v2.3
+## 🐺 울프 게임즈 v2.3.1
 
-- 🔮 **숫자 맞추기** (🎲 주사위게임): 매판 숫자를 정하면(직접 고르기 · 🎲 랜덤) 가운데 크게 — 각자 손가락을 0.5초 꾹 눌러 주사위를 굴리고, 그 숫자가 나온 사람이 💀 당첨! 두 번 톡톡하면 새 숫자로 다음 판
-- 🗣️ **회화 카드 발음 표기**: 상대방 말을 내 앱 언어로 읽는 법을 같이 보여줘요 — 한국어는 한글(สวัสดี → 싸왓디), 일본어는 가타카나, 태국어는 태국 글자, 영어·중국어·베트남어는 로마자
-- ☝️ **손가락선택**: 결과 화면에서 두 번 톡톡 눌러야 다시 시작 (실수로 한 번 닿아도 안 지워져요)
+- 🔮 **숫자 맞추기 · 🎲 랜덤 더 눈에 띄게**: 위에 큰 주사위가 숫자를 바꾸며 돌고 칸이 크게 반짝, 멈추면 세 번 깜빡이고 결정
+- 🔮 **숫자 맞추기 · 같은 숫자로 이어서**: 당첨자가 없으면 두 번 톡톡 → 같은 숫자로 계속 (당첨자가 나오면 새 숫자로 다음 판)
 
-### Wolf Games v2.3 (English)
-- 🔮 New in Dice: Number Match — pick a number each round, whoever rolls it is it
-- 🗣️ Phrase Cards: pronunciation in your app language (Latin letters for English, Chinese and Vietnamese)
-- ☝️ Finger Pick: double-tap to start again from the result screen
+### Wolf Games v2.3.1 (English)
+- 🔮 Number Match: 🎲 Random stands out more (big spinning die, blinks three times)
+- 🔮 Number Match: no one rolled it? Double-tap keeps the same number
 
 > 본 게임은 친목 도모를 위한 단순 랜덤 벌칙 게임이며, 과도한 몰입이나 오프라인에서의 무리한 벌칙 수행(음주 강요 등)으로 인한 사고에 대해 개발자는 책임지지 않습니다.
 

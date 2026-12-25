@@ -414,7 +414,7 @@ export function diceDuel(root, back) {
 
 // ===================== 1-6 숫자 맞추기 (v2.3) =====================
 // 매판 숫자를 하나 정하고(가운데 크게), 각자 손가락을 0.5초 눌러 주사위를 굴려요 — 그 숫자가 나온 사람이 당첨.
-// 두 번 톡톡 = 주사위 지우고 새 숫자 고르기, 위 버튼 = 같은 숫자로 주사위만 지우기
+// 두 번 톡톡 = 당첨자 있으면 새 숫자, 없으면 같은 숫자로 이어서 / 위 🔄 버튼 = 언제든 새 숫자
 export function numMatch(root, back) {
   const s = S();
   const HOLD = 500, TAP = 300, DTAP = 400;
@@ -426,15 +426,23 @@ export function numMatch(root, back) {
   root.append(top(s.nmTitle, back, btn(s.nmNew, () => newRound(), 'tbtn accent')), body);
 
   const choose = (v) => { target = v; pickedAt = performance.now(); placed.length = 0; picker.style.display = 'none'; vibe.strong(); };
+  let rb = null;
   const newRound = () => {
     placed.length = 0; active.clear(); target = 0;
     picker.replaceChildren(
       h('div', { class: 'nmpt' }, s.nmPick),
       h('div', { class: 'nmgrid' }, [1, 2, 3, 4, 5, 6].map((v) => btn(dieSvg(v, 78), () => choose(v), 'nmdie'))),
-      btn(s.nmRandom, () => {
-        // 🎲 랜덤: 잠깐 번갈아 반짝이다 멈춤
+      rb = btn(s.nmRandom, () => {
+        // 🎲 랜덤: 큰 주사위가 위에서 숫자를 바꾸며 돌고, 아래 칸도 크게 반짝 → 멈추면 세 번 깜빡이고 결정
+        rb.disabled = true;
         const btns = [...picker.querySelectorAll('.nmdie')], end = rnd(1, 6); let k = 0;
-        const step = () => { btns.forEach((b, i) => b.classList.toggle('on', i === k % 6)); vibe.tap(); if (++k < 12 + end) setTimeout(step, 40 + k * 6); else setTimeout(() => choose(((k - 1) % 6) + 1), 350); };
+        const big = h('div', { class: 'nmroll' }); picker.querySelector('.nmpt').after(big); picker.classList.add('spin');
+        const show = (v) => { btns.forEach((b, i) => b.classList.toggle('on', i === v - 1)); big.replaceChildren(dieSvg(v, 120)); big.classList.remove('pop'); void big.offsetWidth; big.classList.add('pop'); };
+        const step = () => {
+          const v = (k % 6) + 1; show(v); vibe.tap();
+          if (++k < 12 + end) setTimeout(step, 45 + k * 9);
+          else { let f = 0; const fl = () => { big.classList.toggle('hide', f % 2 === 0); btns[v - 1].classList.toggle('on', f % 2 === 1); if (++f < 6) setTimeout(fl, 110); else { vibe.strong(); setTimeout(() => { picker.classList.remove('spin'); choose(v); }, 200); } }; setTimeout(fl, 250); }
+        };
         step();
       }, 'btn'));
     picker.style.display = 'flex';
@@ -448,7 +456,8 @@ export function numMatch(root, back) {
 
   const cv = liveCanvas(body, (ctx, W, H) => {
     const now = performance.now(), tt = now / 1000;
-    hint.textContent = !target ? '' : placed.length ? s.nmAgain : s.nmHint;
+    const anyHit = placed.some((d) => d.value === target);
+    hint.textContent = !target ? '' : !placed.length ? s.nmHint : anyHit ? s.nmAgain : s.nmCont;
     if (target) {
       // 가운데 큰 숫자 (뽑을 때 톡 커졌다 작아짐)
       const k = Math.min(1, (now - pickedAt) / 350), pop = 1 + Math.sin(k * Math.PI) * 0.25;
@@ -503,7 +512,8 @@ export function numMatch(root, back) {
     const now = performance.now(), held = now - a.start;
     if (held >= HOLD) { placed.push({ x: a.x, y: a.y, value: a.value, color: a.color }); if (a.value === target) { vibe.strong(); hitBuzz = now; } }
     else if (held < TAP) {
-      if (now - lastTap < DTAP && Math.hypot(a.x - lastPos.x, a.y - lastPos.y) < 60) { lastTap = 0; newRound(); vibe.strong(); }
+      // 두 번 톡톡: 당첨자가 있으면 새 숫자로 다음 판, 없으면 같은 숫자로 주사위만 지우고 이어서
+      if (now - lastTap < DTAP && Math.hypot(a.x - lastPos.x, a.y - lastPos.y) < 60) { lastTap = 0; if (placed.some((d) => d.value === target)) newRound(); else { placed.length = 0; pickedAt = performance.now(); } vibe.strong(); }
       else { lastTap = now; lastPos = { x: a.x, y: a.y }; }
     }
   };

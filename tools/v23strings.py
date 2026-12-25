@@ -8,6 +8,7 @@ S = {
  'nmHint': ['각자 손가락을 0.5초 꾹 누르면 주사위가 나와요\n가운데 숫자가 나오면 당첨!', 'Everyone press and hold 0.5s to roll a die\nRoll the number in the middle = you\'re it!', 'それぞれ指を0.5秒押すとサイコロが出ます\n真ん中の数字が出たら当たり！', '每人手指按住0.5秒就会掷出骰子\n掷出中间的数字就中招！', 'ทุกคนกดนิ้วค้าง 0.5 วิ เพื่อทอยลูกเต๋า\nได้เลขตรงกลาง = โดน!', 'Mỗi người giữ ngón tay 0.5 giây để gieo xúc xắc\nRa đúng số ở giữa là dính!'],
  'nmAgain': ['두 번 톡톡 → 새 숫자로 다음 판', 'Double-tap → next round with a new number', 'トントンと2回 → 新しい数字で次へ', '连点两下 → 换新数字下一局', 'แตะสองครั้ง → รอบใหม่ เลขใหม่', 'Chạm hai lần → ván mới, số mới'],
  'nmNew': ['🔄 새 숫자', '🔄 New number', '🔄 新しい数字', '🔄 换数字', '🔄 เลขใหม่', '🔄 Số mới'],
+ 'nmCont': ['당첨자 없음 — 두 번 톡톡 → 같은 숫자로 이어서', 'No one yet — double-tap → keep going with the same number', 'まだ誰も当たってない — 2回トントン → 同じ数字で続ける', '还没人中招 — 连点两下 → 用同一个数字继续', 'ยังไม่มีใครโดน — แตะสองครั้ง → เล่นต่อด้วยเลขเดิม', 'Chưa ai dính — chạm hai lần → tiếp tục với số cũ'],
  'nmHit': ['당첨! 💀', "You're it! 💀", '当たり！💀', '中招！💀', 'โดน! 💀', 'Dính! 💀'],
 }
 MENU = {'menuDiceSub': ('end', ['숫자 맞추기', 'Number Match', '数字当て', '猜数字', 'ทายตัวเลข', 'Đoán số'])}

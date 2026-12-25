@@ -2,6 +2,7 @@ package com.wolfgames.app.games
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -24,6 +25,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.runtime.withFrameMillis
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
@@ -70,7 +72,8 @@ private data class NmDie(val pos: Offset, val value: Int, val color: Color)
  * 1-6 🔮 숫자 맞추기 (v2.3)
  * - 매판 숫자 하나를 고르고(1~6 또는 🎲 랜덤) 가운데 크게 표시
  * - 각자 손가락을 0.5초 꾹 눌렀다 떼면 주사위 — 그 숫자가 나온 사람이 당첨 💀
- * - 두 번 톡톡 = 새 숫자로 다음 판, 위 버튼도 새 숫자
+ * - 두 번 톡톡 = 당첨자 있으면 새 숫자로 다음 판, 없으면 같은 숫자로 이어서 / 위 🔄 버튼 = 언제든 새 숫자
+ * - 🎲 랜덤: 위에 큰 주사위가 숫자를 바꾸며 돌고 아래 칸도 크게 반짝, 멈추면 세 번 깜빡이고 결정
  */
 @Composable
 fun NumMatchGame(onBack: () -> Unit) {
@@ -109,8 +112,10 @@ fun NumMatchGame(onBack: () -> Unit) {
     LaunchedEffect(spinning) {
         if (!spinning) return@LaunchedEffect
         val end = Random.nextInt(1, 7); var k = 0
-        while (k < 12 + end) { spin = k % 6 + 1; vibe.tap(); delay(40L + k * 6L); k++ }
-        delay(350); spinning = false; choose(spin); spin = 0
+        while (k < 12 + end) { spin = k % 6 + 1; vibe.tap(); delay(45L + k * 9L); k++ }
+        val v = spin; delay(250)
+        repeat(6) { f -> spin = if (f % 2 == 0) 0 else v; delay(110) } // 세 번 깜빡
+        spin = v; vibe.strong(); delay(200); spinning = false; choose(v); spin = 0
     }
 
     GameScaffold(title = s.nmTitle, onBack = onBack, actions = { VTextButton(onClick = { newRound() }) { Text(s.nmNew, color = WG.Accent) } }) {
@@ -129,7 +134,7 @@ fun NumMatchGame(onBack: () -> Unit) {
                                         val held = t - a.start
                                         if (held >= NM_HOLD) { placed.add(NmDie(a.pos, a.value, a.color)); if (a.value == target) vibe.strong() }
                                         else if (held < NM_TAP) {
-                                            if (t - lastTapT < NM_DTAP && (a.pos - lastTapPos).getDistance() < dTapDist) { lastTapT = 0L; newRound(); vibe.strong() }
+                                            if (t - lastTapT < NM_DTAP && (a.pos - lastTapPos).getDistance() < dTapDist) { lastTapT = 0L; if (placed.any { it.value == target }) newRound() else { placed.clear(); pickedAt = t }; vibe.strong() }
                                             else { lastTapT = t; lastTapPos = a.pos }
                                         }
                                     }
@@ -184,18 +189,28 @@ fun NumMatchGame(onBack: () -> Unit) {
                 }
             }
             if (target != 0) {
-                Text(if (placed.isEmpty()) s.nmHint else s.nmAgain, color = WG.SubText, fontSize = 16.sp, lineHeight = 24.sp, textAlign = TextAlign.Center,
+                Text(if (placed.isEmpty()) s.nmHint else if (placed.any { it.value == target }) s.nmAgain else s.nmCont, color = WG.SubText, fontSize = 16.sp, lineHeight = 24.sp, textAlign = TextAlign.Center,
                     modifier = Modifier.align(Alignment.BottomCenter).padding(start = 24.dp, end = 24.dp, bottom = 22.dp))
             } else {
                 // 숫자 고르기
                 Column(Modifier.fillMaxSize().background(Color(0xEB0E101A)).padding(20.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(18.dp, Alignment.CenterVertically)) {
                     Text(s.nmPick, color = WG.Accent, fontSize = 22.sp, fontWeight = FontWeight.Black)
+                    if (spinning) {
+                        // 돌아가는 큰 주사위 (위)
+                        Box(Modifier.size(132.dp), contentAlignment = Alignment.Center) {
+                            if (spin != 0) Canvas(Modifier.size(120.dp)) {
+                                drawCircle(Color(0x66FFD740), radius = size.minDimension * 0.62f)
+                                drawIntoCanvas { cc -> val x = Ctx(cc.nativeCanvas, density.density); val sz = size.width / density.density; x.die(sz / 2, sz / 2, sz, spin); x.finish() }
+                            }
+                        }
+                    }
                     for (row in 0..1) {
                         Row(horizontalArrangement = Arrangement.spacedBy(14.dp)) {
                             for (c in 1..3) {
                                 val v = row * 3 + c; val on = spin == v
-                                Box(Modifier.size(90.dp).clip(RoundedCornerShape(18.dp)).background(if (on) Color(0x59FFD740) else Color.Transparent).clickable(enabled = !spinning) { choose(v) }, contentAlignment = Alignment.Center) {
-                                    Canvas(Modifier.size(if (on) 86.dp else 78.dp)) {
+                                Box(Modifier.size(90.dp).alpha(if (spinning && !on) 0.35f else 1f).clip(RoundedCornerShape(18.dp)).background(if (on) Color(0x8CFFD740) else Color.Transparent)
+                                    .then(if (on) Modifier.border(4.dp, Color(0xFFFFD740), RoundedCornerShape(18.dp)) else Modifier).clickable(enabled = !spinning) { choose(v) }, contentAlignment = Alignment.Center) {
+                                    Canvas(Modifier.size(if (on) 88.dp else 78.dp)) {
                                         drawIntoCanvas { cc -> val x = Ctx(cc.nativeCanvas, density.density); val sz = size.width / density.density; x.die(sz / 2, sz / 2, sz, v); x.finish() }
                                     }
                                 }

@@ -339,6 +339,12 @@ canvas { display: block; touch-action: none; }
 .nmgrid { display: grid; grid-template-columns: repeat(3, auto); gap: 14px; }
 .nmdie { background: none; border: 0; padding: 6px; border-radius: 18px; cursor: pointer; transition: transform .1s; }
 .nmdie:active, .nmdie.on { transform: scale(1.12); background: rgba(255,215,64,.35); }
+.nmpick.spin .nmdie { opacity: .35; pointer-events: none; }
+.nmpick.spin .nmdie.on { opacity: 1; transform: scale(1.3); background: rgba(255,215,64,.55); box-shadow: 0 0 0 4px #FFD740, 0 0 28px 8px rgba(255,215,64,.75); }
+.nmroll { height: 132px; display: flex; align-items: center; justify-content: center; filter: drop-shadow(0 0 22px rgba(255,215,64,.9)); }
+.nmroll.pop { animation: nmpop .14s ease-out; }
+.nmroll.hide { visibility: hidden; }
+@keyframes nmpop { from { transform: scale(.75) rotate(-14deg); } to { transform: scale(1) rotate(0); } }
 
 /* 🗣️ 회화 발음 표기 */
 .phtx .phpr { color: #FFD740; font-size: 14px; }
