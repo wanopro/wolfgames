@@ -1,6 +1,23 @@
 // 자동 생성 파일: tools/changelog.py 를 고친 뒤  python3 tools/gen_changelog.py
 export const CHANGELOG = [
  {
+  "ver": "2.3.2",
+  "date": "2026-12-25",
+  "items": [
+   [
+    "🗣️",
+    {
+     "ko": "🗣️ 회화 카드: 발음이 안 나오던 조합도 모두 표시 — 영어 화면 → 베트남어(Xin chào → sin chow), 중국어 화면 → 영어·베트남어(Hello → 哈喽), 베트남어 화면 → 영어(Thank you → thanh-kiu)",
+     "en": "🗣️ Phrase Cards: pronunciation now shows for every language pair — including Vietnamese on the English screen (Xin chào → sin chow)",
+     "ja": "🗣️ 会話カード：読み方が出なかった組み合わせもすべて表示（英語画面のベトナム語、中国語画面の英語・ベトナム語、ベトナム語画面の英語）",
+     "zh": "🗣️ 会话卡片：之前没有读音的组合现在也都显示 — 中文画面的英语、越南语用汉字标音（Hello → 哈喽，Xin chào → 新 早）",
+     "th": "🗣️ การ์ดประโยค: แสดงคำอ่านครบทุกคู่ภาษาแล้ว (รวมเวียดนามบนหน้าจออังกฤษ, อังกฤษ·เวียดนามบนหน้าจอจีน, อังกฤษบนหน้าจอเวียดนาม)",
+     "vi": "🗣️ Thẻ câu nói: giờ cặp ngôn ngữ nào cũng có cách đọc — tiếng Anh trên màn hình tiếng Việt cũng có (Thank you → thanh-kiu)"
+    }
+   ]
+  ]
+ },
+ {
   "ver": "2.3.1",
   "date": "2026-12-25",
   "items": [

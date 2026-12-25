@@ -1,11 +1,9 @@
-## 🐺 울프 게임즈 v2.3.1
+## 🐺 울프 게임즈 v2.3.2
 
-- 🔮 **숫자 맞추기 · 🎲 랜덤 더 눈에 띄게**: 위에 큰 주사위가 숫자를 바꾸며 돌고 칸이 크게 반짝, 멈추면 세 번 깜빡이고 결정
-- 🔮 **숫자 맞추기 · 같은 숫자로 이어서**: 당첨자가 없으면 두 번 톡톡 → 같은 숫자로 계속 (당첨자가 나오면 새 숫자로 다음 판)
+- 🗣️ **회화 카드 발음 빠진 곳 채움**: 영어 화면에서 베트남어(Xin chào → sin chow), 중국어 화면에서 영어·베트남어(Hello → 哈喽), 베트남어 화면에서 영어(Thank you → thanh-kiu)도 이제 발음이 나와요 — 6개 언어 모든 조합
 
-### Wolf Games v2.3.1 (English)
-- 🔮 Number Match: 🎲 Random stands out more (big spinning die, blinks three times)
-- 🔮 Number Match: no one rolled it? Double-tap keeps the same number
+### Wolf Games v2.3.2 (English)
+- 🗣️ Phrase Cards: pronunciation now shows for every language pair, including Vietnamese on the English screen (Xin chào → sin chow)
 
 > 본 게임은 친목 도모를 위한 단순 랜덤 벌칙 게임이며, 과도한 몰입이나 오프라인에서의 무리한 벌칙 수행(음주 강요 등)으로 인한 사고에 대해 개발자는 책임지지 않습니다.
 
