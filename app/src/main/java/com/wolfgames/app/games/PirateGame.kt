@@ -4,6 +4,7 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -133,10 +134,10 @@ fun PirateGame(onBack: () -> Unit) {
                 color = WG.SubText,
                 fontSize = 15.sp,
             )
-            Spacer(Modifier.weight(1f))
+            // 남은 공간 안에 꼭 맞게 (폴드처럼 가로로 넓은 화면에서도 아래가 안 잘리게)
+            Box(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.Center) {
             Canvas(
                 Modifier
-                    .fillMaxWidth()
                     .aspectRatio(0.9f)
                     .pointerInput(round) {
                         detectTapGestures { p ->
@@ -206,7 +207,7 @@ fun PirateGame(onBack: () -> Unit) {
                     x.text(s.fingerMerong, 0f, 2f, hr * 0.42f, "#E53950"); x.restore(); x.finish()
                 }
             }
-            Spacer(Modifier.weight(1f))
+            }
             if (popped) {
                 BigButton(s.playAgain, Modifier.fillMaxWidth()) { round++ }
             } else {

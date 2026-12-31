@@ -8,6 +8,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -161,8 +162,11 @@ private fun ShutBoxPlay(playerCount: Int, onSetup: () -> Unit) {
             )
             Text(s.numbersLeft(flipped.count { !it }), color = WG.SubText, fontSize = 14.sp)
 
+            // 숫자 판: 남은 공간 안에 비율 유지하며 꼭 맞게 (폴드처럼 가로로 넓은 화면에서도 아래 주사위·버튼이 안 잘리게)
+            Box(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.TopCenter) {
+            Column(Modifier.aspectRatio(1.1f), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             for (row in 0 until 3) {
-                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                Row(Modifier.weight(1f).fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                     for (col in 0 until 4) {
                         val num = row * 4 + col + 1
                         NumberTile(
@@ -174,8 +178,8 @@ private fun ShutBoxPlay(playerCount: Int, onSetup: () -> Unit) {
                     }
                 }
             }
-
-            Spacer(Modifier.weight(1f))
+            }
+            }
 
             Row(
                 verticalAlignment = Alignment.CenterVertically,
@@ -251,7 +255,7 @@ private fun NumberTile(
     }
     Box(
         modifier
-            .aspectRatio(0.85f)
+            .fillMaxHeight()
             .clip(RoundedCornerShape(14.dp))
             .background(bg)
             .clickable(enabled = available, onClick = onClick),

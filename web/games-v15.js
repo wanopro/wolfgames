@@ -290,6 +290,20 @@ export const KC_ICONS = ['🌊', '👉', '🙋', '🚽', '💃', '🎉', '🙌',
 const RANK = ['', 'A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K'];
 export function kingsCup(root, back) {
   const s = S();
+  // 시작 전: 설명 + 카드별 할 일(벌칙) 목록을 미리 보여줌
+  let stop = null;
+  const setup = () => { if (stop) { stop(); stop = null; } root.replaceChildren(top(`🃏 ${s.kcTitle}`, back), h('div', { class: 'body' }, setupPanel(s.kcDesc, () => { root.replaceChildren(); stop = kingsCupPlay(root, setup); }, kcList(s)))); };
+  setup();
+  return () => { if (stop) stop(); };
+}
+function kcList(s) {
+  const names = s.kcNames.split('|'), descs = s.kcDescs.split('|');
+  return h('div', { class: 'kclist' }, ...KC_ICONS.map((ic, i) => h('div', { style: 'display:grid;grid-template-columns:28px 30px 1fr;gap:8px;align-items:start;padding:7px 0;border-bottom:1px solid #2C2C3E' },
+    h('b', { style: 'color:var(--accent)' }, RANK[i + 1]), h('span', { style: 'font-size:22px' }, ic),
+    h('div', {}, h('b', {}, names[i]), h('div', { style: 'color:var(--sub);font-size:13px' }, descs[i])))));
+}
+function kingsCupPlay(root, back) {
+  const s = S();
   const names = s.kcNames.split('|'), descs = s.kcDescs.split('|');
   let deck, cur, at = 0, kings = 0, cv = null;
   const reset = () => { deck = newDeck(); cur = null; kings = 0; };

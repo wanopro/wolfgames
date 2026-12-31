@@ -424,6 +424,31 @@ private fun Ctx.wrapText(str: String, x: Float, y: Float, maxW: Float, size: Flo
 
 @Composable
 fun KingsCupScreen(onBack: () -> Unit) {
+    // 시작 전: 설명 + 카드별 할 일(벌칙) 목록을 미리 보여줌
+    val s = LocalStrings.current
+    var started by rememberSaveable { mutableStateOf(com.wolfgames.app.DebugOpen.autostart) }
+    if (!started) GameScaffold("🃏 ${s.kcTitle}", onBack) { SetupPanel(s.kcDesc, { started = true }) { KcCardList() } }
+    else { BackHandler { started = false }; KingsCupPlay { started = false } }
+}
+
+@Composable
+private fun KcCardList() {
+    val s = LocalStrings.current
+    val names = s.kcNames.split('|'); val descs = s.kcDescs.split('|')
+    Column {
+        for (i in 0 until 13) Row(Modifier.fillMaxWidth().padding(vertical = 6.dp)) {
+            Text(PCard.RANKS[i + 1], color = WG.Accent, fontWeight = FontWeight.Black, modifier = Modifier.width(30.dp))
+            Text(KC_ICONS[i], fontSize = 20.sp, modifier = Modifier.width(34.dp))
+            Column(Modifier.weight(1f)) {
+                Text(names.getOrElse(i) { "" }, color = WG.Text, fontWeight = FontWeight.Bold)
+                Text(descs.getOrElse(i) { "" }, color = WG.SubText, fontSize = 13.sp)
+            }
+        }
+    }
+}
+
+@Composable
+private fun KingsCupPlay(onBack: () -> Unit) {
     val s = LocalStrings.current; val vibe = LocalVibe.current
     val names = s.kcNames.split('|'); val descs = s.kcDescs.split('|')
     val st = remember { KingsState() }

@@ -6,6 +6,7 @@ import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -101,11 +102,11 @@ fun ArrowGame(onBack: () -> Unit) {
                 fontWeight = FontWeight.Black,
                 textAlign = TextAlign.Center,
             )
-            Spacer(Modifier.weight(1f))
+            // 남은 공간 안에 꼭 맞게 (폴드처럼 가로로 넓은 화면에서도 아래가 안 잘리게)
+            Box(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.Center) {
             val tap = remember { MutableInteractionSource() }
             Canvas(
                 Modifier
-                    .fillMaxWidth()
                     .aspectRatio(1f)
                     .clickable(interactionSource = tap, indication = null) { spin() },
             ) {
@@ -122,7 +123,7 @@ fun ArrowGame(onBack: () -> Unit) {
                     drawSpinWolf(r, open, bite = stopped && !spinning)
                 }
             }
-            Spacer(Modifier.weight(1f))
+            }
             Stepper(s.arrowSeconds, secs, 1..15) { if (!spinning) secs = it }
             BigButton(s.spin, Modifier.fillMaxWidth(), enabled = !spinning) { spin() }
         }

@@ -3,6 +3,24 @@
 # 각 항목: (이모지, 6개 언어 문장)
 
 CHANGELOG = [
+    dict(ver='2.3.3', date='2026-12-31', items=[
+        ('📱', dict(
+            ko='📱 폴드처럼 펼치면 넓은 화면에서 아래가 잘리던 게임 수정 — 늑대 돌리기 · 늑대 룰렛 · 4목 · 돌림판 · 숫자 뒤집기 잭팟 판이 화면 안에 꼭 맞게',
+            en='📱 Fixed games cut off at the bottom on wide screens like an unfolded Fold — Wolf Spin, Wolf Roulette, Connect 4, Roulette and Number Flip Jackpot now fit',
+            ja='📱 フォールドを広げたような横に広い画面で下が切れていたゲームを修正 — オオカミ回し・オオカミルーレット・4目並べ・ルーレット・数字めくりジャックポットが画面に収まるように',
+            zh='📱 修复折叠屏展开等宽屏上底部被截断的游戏 — 转狼、狼轮盘、四子棋、转盘、翻数字大奖现在都能完整显示',
+            th='📱 แก้เกมที่ด้านล่างโดนตัดบนจอกว้างอย่างจอพับที่กางออก — หมุนหมาป่า · รูเล็ตหมาป่า · เรียง 4 · วงล้อ · พลิกตัวเลขแจ็กพอต พอดีจอแล้ว',
+            vi='📱 Sửa các trò bị cắt phía dưới trên màn hình rộng như Fold khi mở ra — Quay sói, Sói may rủi, Nối 4, Vòng quay, Lật số Jackpot giờ vừa màn hình',
+        )),
+        ('📋', dict(
+            ko='📋 정해진 벌칙은 시작 전에 미리 보기 — 플링코는 아래 칸 7종(벌칙·반 벌칙·다시·오른쪽·왼쪽·다 같이·통과), 글로벌 킹스컵은 시작 전 설명 화면에 카드 13장별 할 일',
+            en='📋 See the set penalties before you start — Plinko shows its 7 slots, Global King\'s Cup now has a start screen listing what each of the 13 cards means',
+            ja='📋 決まった罰ゲームを始める前に確認 — プリンコは下の7マス、グローバル・キングスカップは開始前の説明画面にカード13枚ごとのやること',
+            zh='📋 开始前就能看到固定惩罚 — 弹珠台显示下方7种格子，全球国王杯新增开始前说明画面，列出13张牌各自要做的事',
+            th='📋 ดูบทลงโทษที่กำหนดไว้ก่อนเริ่ม — พลิงโกแสดงช่อง 7 แบบ, คิงส์คัพสากลมีหน้าคำอธิบายก่อนเริ่มพร้อมสิ่งที่ต้องทำของไพ่ 13 ใบ',
+            vi='📋 Xem trước các hình phạt đã định trước khi bắt đầu — Plinko hiện 7 ô bên dưới, King\'s Cup toàn cầu có màn hình giới thiệu liệt kê việc của 13 lá bài',
+        )),
+    ]),
     dict(ver='2.3.2', date='2026-12-25', items=[
         ('🗣️', dict(
             ko='🗣️ 회화 카드: 발음이 안 나오던 조합도 모두 표시 — 영어 화면 → 베트남어(Xin chào → sin chow), 중국어 화면 → 영어·베트남어(Hello → 哈喽), 베트남어 화면 → 영어(Thank you → thanh-kiu)',

@@ -5,7 +5,7 @@ export const MANUAL = {
   "lead": "미니 게임 모음 · 설치 안내",
   "navAndroid": "🤖 안드로이드 설치",
   "navIphone": "🍎 아이폰 홈 화면 추가",
-  "navNew": "🆕 v2.3.2 구성",
+  "navNew": "🆕 v2.3.3 구성",
   "navUpdate": "🔄 업데이트",
   "navFaq": "❓ 자주 묻는 질문",
   "qAndroid": "🤖 안드로이드 앱",
@@ -101,9 +101,9 @@ export const MANUAL = {
    ]
   ],
   "mainT": "🎮 메인 화면",
-  "mainP": "로고 옆 🌐 언어 버튼으로 6개 언어 중에 고를 수 있고, 맨 아래에서 버전(<b>v2.3.2</b>)을 확인할 수 있어요.",
-  "hNew": "🆕 v2.3.2 구성",
-  "newIntro": "울프 게임즈 v2.3.2에는 아래 게임과 기능이 들어 있어요.",
+  "mainP": "로고 옆 🌐 언어 버튼으로 6개 언어 중에 고를 수 있고, 맨 아래에서 버전(<b>v2.3.3</b>)을 확인할 수 있어요.",
+  "hNew": "🆕 v2.3.3 구성",
+  "newIntro": "울프 게임즈 v2.3.3에는 아래 게임과 기능이 들어 있어요.",
   "newFeat": [
    "🌐 6개 언어: 한국어 · English · 日本語 · 简体中文 · ไทย · Tiếng Việt",
    "🆕 v2.3: 🔮 숫자 맞추기 · 🗣️ 회화 발음 표기 · ☝️ 손가락선택 두 번 톡톡",
@@ -124,12 +124,11 @@ export const MANUAL = {
   ],
   "hChange": "🛠 최근 수정 내용",
   "changes": [
+   "📱 폴드처럼 펼치면 넓은 화면에서 아래가 잘리던 게임 수정 — 늑대 돌리기 · 늑대 룰렛 · 4목 · 돌림판 · 숫자 뒤집기 잭팟 판이 화면 안에 꼭 맞게",
+   "📋 정해진 벌칙은 시작 전에 미리 보기 — 플링코는 아래 칸 7종(벌칙·반 벌칙·다시·오른쪽·왼쪽·다 같이·통과), 글로벌 킹스컵은 시작 전 설명 화면에 카드 13장별 할 일",
    "🗣️ 회화 카드: 발음이 안 나오던 조합도 모두 표시 — 영어 화면 → 베트남어(Xin chào → sin chow), 중국어 화면 → 영어·베트남어(Hello → 哈喽), 베트남어 화면 → 영어(Thank you → thanh-kiu)",
    "🔮 숫자 맞추기: 🎲 랜덤을 더 눈에 띄게 — 위에 큰 주사위가 숫자를 바꾸며 돌고 칸이 크게 반짝, 멈추면 세 번 깜빡이고 결정",
-   "🔮 숫자 맞추기: 당첨자가 없으면 두 번 톡톡 → 같은 숫자로 이어서 (당첨자가 나오면 새 숫자로 다음 판)",
-   "🔮 🎲 주사위게임에 숫자 맞추기 추가: 매판 숫자를 정하면(직접 · 🎲 랜덤) 가운데 크게 — 각자 손가락을 꾹 눌러 굴리고, 그 숫자가 나온 사람이 당첨! 두 번 톡톡 = 새 숫자",
-   "🗣️ 회화 카드: 앱 언어로 발음 표기 — 한국어는 한글(สวัสดี → 싸왓디), 일본어는 가타카나, 태국어는 태국 글자, 영어·중국어·베트남어는 로마자로 보여줘요",
-   "☝️ 손가락선택: 결과 화면에서 두 번 톡톡 눌러야 다시 시작 (실수로 한 번 닿아도 안 지워져요)"
+   "🔮 숫자 맞추기: 당첨자가 없으면 두 번 톡톡 → 같은 숫자로 이어서 (당첨자가 나오면 새 숫자로 다음 판)"
   ],
   "hUpdate": "🔄 업데이트",
   "updA": "<b>안드로이드</b>: 같은 QR이나 같은 버튼으로 새 APK를 받아 설치하면 됩니다. <b>기존 앱을 지우지 않고</b> 덮어 설치돼요.",
@@ -668,7 +667,7 @@ export const MANUAL = {
   "lead": "Mini game collection · Install guide",
   "navAndroid": "🤖 Android install",
   "navIphone": "🍎 iPhone home screen",
-  "navNew": "🆕 What's in v2.3.2",
+  "navNew": "🆕 What's in v2.3.3",
   "navUpdate": "🔄 Updates",
   "navFaq": "❓ FAQ",
   "qAndroid": "🤖 Android app",
@@ -764,9 +763,9 @@ export const MANUAL = {
    ]
   ],
   "mainT": "🎮 Main screen",
-  "mainP": "Choose from 6 languages with the 🌐 Language button next to the logo. The version (<b>v2.3.2</b>) is shown at the bottom.",
-  "hNew": "🆕 What's in v2.3.2",
-  "newIntro": "Wolf Games v2.3.2 includes these games and features.",
+  "mainP": "Choose from 6 languages with the 🌐 Language button next to the logo. The version (<b>v2.3.3</b>) is shown at the bottom.",
+  "hNew": "🆕 What's in v2.3.3",
+  "newIntro": "Wolf Games v2.3.3 includes these games and features.",
   "newFeat": [
    "🌐 6 languages: 한국어 · English · 日本語 · 简体中文 · ไทย · Tiếng Việt",
    "🆕 v2.3: 🔮 Number Match · 🗣️ phrase pronunciation · ☝️ Finger Pick double-tap",
@@ -787,12 +786,11 @@ export const MANUAL = {
   ],
   "hChange": "🛠 Latest changes",
   "changes": [
+   "📱 Fixed games cut off at the bottom on wide screens like an unfolded Fold — Wolf Spin, Wolf Roulette, Connect 4, Roulette and Number Flip Jackpot now fit",
+   "📋 See the set penalties before you start — Plinko shows its 7 slots, Global King's Cup now has a start screen listing what each of the 13 cards means",
    "🗣️ Phrase Cards: pronunciation now shows for every language pair — including Vietnamese on the English screen (Xin chào → sin chow)",
    "🔮 Number Match: 🎲 Random stands out more — a big die spins through the numbers on top and the boxes flash big, then it blinks three times when it stops",
-   "🔮 Number Match: if no one rolled it, double-tap → keep going with the same number (new number once someone is it)",
-   "🔮 New in 🎲 Dice, Number Match: pick a number each round (or 🎲 random), shown big in the middle — everyone holds a finger to roll, whoever rolls it is it! Double-tap = new number",
-   "🗣️ Phrase Cards: pronunciation in your app language — Latin letters for English, Chinese and Vietnamese (สวัสดี → sa-wat-di), Hangul for Korean, katakana for Japanese, Thai script for Thai",
-   "☝️ Finger Pick: double-tap to start again from the result screen (a single accidental touch no longer clears it)"
+   "🔮 Number Match: if no one rolled it, double-tap → keep going with the same number (new number once someone is it)"
   ],
   "hUpdate": "🔄 Updates",
   "updA": "<b>Android</b>: download the new APK with the same QR code or button and install it. It installs <b>over the old app</b> — no need to delete it.",
@@ -1331,7 +1329,7 @@ export const MANUAL = {
   "lead": "ミニゲーム集 · インストール案内",
   "navAndroid": "🤖 Androidにインストール",
   "navIphone": "🍎 iPhoneのホーム画面に追加",
-  "navNew": "🆕 v2.3.2の内容",
+  "navNew": "🆕 v2.3.3の内容",
   "navUpdate": "🔄 アップデート",
   "navFaq": "❓ よくある質問",
   "qAndroid": "🤖 Androidアプリ",
@@ -1426,9 +1424,9 @@ export const MANUAL = {
    ]
   ],
   "mainT": "🎮 メイン画面",
-  "mainP": "ロゴ横の🌐言語ボタンで6言語から選べます。一番下でバージョン（<b>v2.3.2</b>）を確認できます。",
-  "hNew": "🆕 v2.3.2の内容",
-  "newIntro": "ウルフゲームズv2.3.2には次のゲームと機能が入っています。",
+  "mainP": "ロゴ横の🌐言語ボタンで6言語から選べます。一番下でバージョン（<b>v2.3.3</b>）を確認できます。",
+  "hNew": "🆕 v2.3.3の内容",
+  "newIntro": "ウルフゲームズv2.3.3には次のゲームと機能が入っています。",
   "newFeat": [
    "🌐 6言語：한국어 · English · 日本語 · 简体中文 · ไทย · Tiếng Việt",
    "🆕 v2.3: 🔮 数字当て · 🗣️ 会話の読み方表示 · ☝️ 指えらび 2回トントン",
@@ -1449,12 +1447,11 @@ export const MANUAL = {
   ],
   "hChange": "🛠 最近の変更",
   "changes": [
+   "📱 フォールドを広げたような横に広い画面で下が切れていたゲームを修正 — オオカミ回し・オオカミルーレット・4目並べ・ルーレット・数字めくりジャックポットが画面に収まるように",
+   "📋 決まった罰ゲームを始める前に確認 — プリンコは下の7マス、グローバル・キングスカップは開始前の説明画面にカード13枚ごとのやること",
    "🗣️ 会話カード：読み方が出なかった組み合わせもすべて表示（英語画面のベトナム語、中国語画面の英語・ベトナム語、ベトナム語画面の英語）",
    "🔮 数字当て：🎲 ランダムをもっと目立つように — 上で大きなサイコロが数字を変えながら回り、マスが大きく光って、止まると3回点滅して決定",
-   "🔮 数字当て：当たりがいなければ2回トントン → 同じ数字で続ける（当たりが出たら新しい数字で次へ）",
-   "🔮 🎲 サイコロに 数字当て 追加：毎回数字を決めると（選ぶ・🎲 ランダム）真ん中に大きく — 指を押してサイコロを振り、その数字が出た人が当たり！2回トントン = 新しい数字",
-   "🗣️ 会話カード：アプリの言語で読み方表示 — 日本語はカタカナ（안녕하세요 → アンニョンハセヨ）、韓国語はハングル、タイ語はタイ文字、英語・中国語・ベトナム語はローマ字",
-   "☝️ 指えらび：結果画面は2回トントンでもう一度（うっかり1回触れても消えません）"
+   "🔮 数字当て：当たりがいなければ2回トントン → 同じ数字で続ける（当たりが出たら新しい数字で次へ）"
   ],
   "hUpdate": "🔄 アップデート",
   "updA": "<b>Android</b>：同じQRコードかボタンで新しいAPKをダウンロードしてインストールします。<b>古いアプリを消さずに</b>上書きされます。",
@@ -1993,7 +1990,7 @@ export const MANUAL = {
   "lead": "迷你游戏合集 · 安装说明",
   "navAndroid": "🤖 安卓安装",
   "navIphone": "🍎 iPhone添加到主屏幕",
-  "navNew": "🆕 v2.3.2内容",
+  "navNew": "🆕 v2.3.3内容",
   "navUpdate": "🔄 更新",
   "navFaq": "❓ 常见问题",
   "qAndroid": "🤖 安卓应用",
@@ -2088,9 +2085,9 @@ export const MANUAL = {
    ]
   ],
   "mainT": "🎮 主界面",
-  "mainP": "用标志旁边的🌐语言按钮可以在6种语言中选择，最下面可以看到版本（<b>v2.3.2</b>）。",
-  "hNew": "🆕 v2.3.2内容",
-  "newIntro": "沃夫游戏v2.3.2包含以下游戏和功能。",
+  "mainP": "用标志旁边的🌐语言按钮可以在6种语言中选择，最下面可以看到版本（<b>v2.3.3</b>）。",
+  "hNew": "🆕 v2.3.3内容",
+  "newIntro": "沃夫游戏v2.3.3包含以下游戏和功能。",
   "newFeat": [
    "🌐 6种语言：한국어 · English · 日本語 · 简体中文 · ไทย · Tiếng Việt",
    "🆕 v2.3: 🔮 猜数字 · 🗣️ 会话读音 · ☝️ 手指选人 连点两下",
@@ -2111,12 +2108,11 @@ export const MANUAL = {
   ],
   "hChange": "🛠 最近修改",
   "changes": [
+   "📱 修复折叠屏展开等宽屏上底部被截断的游戏 — 转狼、狼轮盘、四子棋、转盘、翻数字大奖现在都能完整显示",
+   "📋 开始前就能看到固定惩罚 — 弹珠台显示下方7种格子，全球国王杯新增开始前说明画面，列出13张牌各自要做的事",
    "🗣️ 会话卡片：之前没有读音的组合现在也都显示 — 中文画面的英语、越南语用汉字标音（Hello → 哈喽，Xin chào → 新 早）",
    "🔮 猜数字：🎲 随机更醒目 — 上方大骰子不停换数字，格子大大闪亮，停下时闪三下再确定",
-   "🔮 猜数字：没人中招时连点两下 → 用同一个数字继续（有人中招才换新数字下一局）",
-   "🔮 🎲 骰子新增 猜数字：每局先定一个数字（自选 · 🎲 随机），在中间大大显示 — 各自按住手指掷骰子，掷出那个数字的人中招！连点两下 = 换新数字",
-   "🗣️ 会话卡片：用应用语言显示读音 — 中文、英语、越南语用拉丁字母（안녕하세요 → annyeonghaseyo），韩语用韩文，日语用片假名，泰语用泰文",
-   "☝️ 手指选人：结果画面要连点两下才重新开始（不小心碰一下不会清掉）"
+   "🔮 猜数字：没人中招时连点两下 → 用同一个数字继续（有人中招才换新数字下一局）"
   ],
   "hUpdate": "🔄 更新",
   "updA": "<b>安卓</b>：用同一个二维码或按钮下载新的APK并安装即可。<b>不用删除旧应用</b>，直接覆盖安装。",
@@ -2655,7 +2651,7 @@ export const MANUAL = {
   "lead": "รวมมินิเกม · วิธีติดตั้ง",
   "navAndroid": "🤖 ติดตั้งบน Android",
   "navIphone": "🍎 เพิ่มลงหน้าจอโฮม iPhone",
-  "navNew": "🆕 มีอะไรใน v2.3.2",
+  "navNew": "🆕 มีอะไรใน v2.3.3",
   "navUpdate": "🔄 อัปเดต",
   "navFaq": "❓ คำถามที่พบบ่อย",
   "qAndroid": "🤖 แอป Android",
@@ -2750,9 +2746,9 @@ export const MANUAL = {
    ]
   ],
   "mainT": "🎮 หน้าหลัก",
-  "mainP": "เลือกได้ 6 ภาษาด้วยปุ่ม 🌐 ภาษา ข้างโลโก้ ดูเวอร์ชัน (<b>v2.3.2</b>) ได้ที่ด้านล่างสุด",
-  "hNew": "🆕 มีอะไรใน v2.3.2",
-  "newIntro": "Wolf Games v2.3.2 มีเกมและฟีเจอร์ต่อไปนี้",
+  "mainP": "เลือกได้ 6 ภาษาด้วยปุ่ม 🌐 ภาษา ข้างโลโก้ ดูเวอร์ชัน (<b>v2.3.3</b>) ได้ที่ด้านล่างสุด",
+  "hNew": "🆕 มีอะไรใน v2.3.3",
+  "newIntro": "Wolf Games v2.3.3 มีเกมและฟีเจอร์ต่อไปนี้",
   "newFeat": [
    "🌐 6 ภาษา: 한국어 · English · 日本語 · 简体中文 · ไทย · Tiếng Việt",
    "🆕 v2.3: 🔮 ทายตัวเลข · 🗣️ คำอ่านในการ์ดประโยค · ☝️ จิ้มนิ้วเลือกคน แตะสองครั้ง",
@@ -2773,12 +2769,11 @@ export const MANUAL = {
   ],
   "hChange": "🛠 การแก้ไขล่าสุด",
   "changes": [
+   "📱 แก้เกมที่ด้านล่างโดนตัดบนจอกว้างอย่างจอพับที่กางออก — หมุนหมาป่า · รูเล็ตหมาป่า · เรียง 4 · วงล้อ · พลิกตัวเลขแจ็กพอต พอดีจอแล้ว",
+   "📋 ดูบทลงโทษที่กำหนดไว้ก่อนเริ่ม — พลิงโกแสดงช่อง 7 แบบ, คิงส์คัพสากลมีหน้าคำอธิบายก่อนเริ่มพร้อมสิ่งที่ต้องทำของไพ่ 13 ใบ",
    "🗣️ การ์ดประโยค: แสดงคำอ่านครบทุกคู่ภาษาแล้ว (รวมเวียดนามบนหน้าจออังกฤษ, อังกฤษ·เวียดนามบนหน้าจอจีน, อังกฤษบนหน้าจอเวียดนาม)",
    "🔮 ทายตัวเลข: 🎲 สุ่มเด่นขึ้น — ลูกเต๋าใหญ่ด้านบนหมุนเปลี่ยนเลข ช่องกะพริบใหญ่ หยุดแล้วกะพริบสามครั้งก่อนเลือก",
-   "🔮 ทายตัวเลข: ถ้ายังไม่มีใครโดน แตะสองครั้ง → เล่นต่อด้วยเลขเดิม (มีคนโดนแล้วค่อยเปลี่ยนเลขใหม่)",
-   "🔮 เพิ่ม ทายตัวเลข ใน 🎲 ลูกเต๋า: เลือกเลขทุกรอบ (เลือกเอง · 🎲 สุ่ม) แสดงใหญ่ตรงกลาง — ทุกคนกดนิ้วค้างเพื่อทอย ใครได้เลขนั้นโดน! แตะสองครั้ง = เลขใหม่",
-   "🗣️ การ์ดประโยค: แสดงคำอ่านเป็นภาษาของแอป — ภาษาไทยใช้อักษรไทย (안녕하세요 → อันนยองฮาเซโย) เกาหลีใช้ฮันกึล ญี่ปุ่นใช้คาตากานะ อังกฤษ·จีน·เวียดนามใช้อักษรโรมัน",
-   "☝️ จิ้มนิ้วเลือกคน: หน้าผลลัพธ์ต้องแตะสองครั้งถึงจะเริ่มใหม่ (เผลอแตะครั้งเดียวไม่หาย)"
+   "🔮 ทายตัวเลข: ถ้ายังไม่มีใครโดน แตะสองครั้ง → เล่นต่อด้วยเลขเดิม (มีคนโดนแล้วค่อยเปลี่ยนเลขใหม่)"
   ],
   "hUpdate": "🔄 อัปเดต",
   "updA": "<b>Android</b>: ดาวน์โหลด APK ใหม่ด้วย QR หรือปุ่มเดิมแล้วติดตั้ง จะติดตั้ง <b>ทับแอปเดิม</b> โดยไม่ต้องลบ",
@@ -3317,7 +3312,7 @@ export const MANUAL = {
   "lead": "Tuyển tập mini game · Hướng dẫn cài đặt",
   "navAndroid": "🤖 Cài trên Android",
   "navIphone": "🍎 Thêm vào MH chính iPhone",
-  "navNew": "🆕 Có gì trong v2.3.2",
+  "navNew": "🆕 Có gì trong v2.3.3",
   "navUpdate": "🔄 Cập nhật",
   "navFaq": "❓ Câu hỏi thường gặp",
   "qAndroid": "🤖 Ứng dụng Android",
@@ -3412,9 +3407,9 @@ export const MANUAL = {
    ]
   ],
   "mainT": "🎮 Màn hình chính",
-  "mainP": "Chọn 1 trong 6 ngôn ngữ bằng nút 🌐 Ngôn ngữ cạnh logo. Phiên bản (<b>v2.3.2</b>) hiện ở dưới cùng.",
-  "hNew": "🆕 Có gì trong v2.3.2",
-  "newIntro": "Wolf Games v2.3.2 gồm các trò chơi và tính năng sau.",
+  "mainP": "Chọn 1 trong 6 ngôn ngữ bằng nút 🌐 Ngôn ngữ cạnh logo. Phiên bản (<b>v2.3.3</b>) hiện ở dưới cùng.",
+  "hNew": "🆕 Có gì trong v2.3.3",
+  "newIntro": "Wolf Games v2.3.3 gồm các trò chơi và tính năng sau.",
   "newFeat": [
    "🌐 6 ngôn ngữ: 한국어 · English · 日本語 · 简体中文 · ไทย · Tiếng Việt",
    "🆕 v2.3: 🔮 Đoán số · 🗣️ cách đọc trong thẻ câu nói · ☝️ Chọn ngón tay chạm hai lần",
@@ -3435,12 +3430,11 @@ export const MANUAL = {
   ],
   "hChange": "🛠 Thay đổi gần đây",
   "changes": [
+   "📱 Sửa các trò bị cắt phía dưới trên màn hình rộng như Fold khi mở ra — Quay sói, Sói may rủi, Nối 4, Vòng quay, Lật số Jackpot giờ vừa màn hình",
+   "📋 Xem trước các hình phạt đã định trước khi bắt đầu — Plinko hiện 7 ô bên dưới, King's Cup toàn cầu có màn hình giới thiệu liệt kê việc của 13 lá bài",
    "🗣️ Thẻ câu nói: giờ cặp ngôn ngữ nào cũng có cách đọc — tiếng Anh trên màn hình tiếng Việt cũng có (Thank you → thanh-kiu)",
    "🔮 Đoán số: 🎲 Ngẫu nhiên nổi bật hơn — xúc xắc to phía trên đổi số liên tục, ô sáng to, dừng lại thì nháy ba lần rồi chọn",
-   "🔮 Đoán số: nếu chưa ai dính, chạm hai lần → tiếp tục với số cũ (có người dính mới sang số mới)",
-   "🔮 Thêm Đoán số vào 🎲 Xúc xắc: mỗi ván chọn một số (tự chọn · 🎲 ngẫu nhiên), hiện to ở giữa — mỗi người giữ ngón tay để gieo, ai ra đúng số đó là dính! Chạm hai lần = số mới",
-   "🗣️ Thẻ câu nói: hiện cách đọc bằng ngôn ngữ của app — tiếng Việt, Anh, Trung dùng chữ Latin (สวัสดี → sa-wat-di), tiếng Hàn dùng Hangul, tiếng Nhật dùng katakana, tiếng Thái dùng chữ Thái",
-   "☝️ Chọn ngón tay: ở màn hình kết quả phải chạm hai lần mới chơi lại (lỡ chạm một lần không bị xóa)"
+   "🔮 Đoán số: nếu chưa ai dính, chạm hai lần → tiếp tục với số cũ (có người dính mới sang số mới)"
   ],
   "hUpdate": "🔄 Cập nhật",
   "updA": "<b>Android</b>: tải APK mới bằng cùng mã QR hoặc nút rồi cài. Ứng dụng được cài <b>đè lên bản cũ</b>, không cần xóa.",

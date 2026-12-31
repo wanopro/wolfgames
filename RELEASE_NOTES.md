@@ -1,9 +1,11 @@
-## 🐺 울프 게임즈 v2.3.2
+## 🐺 울프 게임즈 v2.3.3
 
-- 🗣️ **회화 카드 발음 빠진 곳 채움**: 영어 화면에서 베트남어(Xin chào → sin chow), 중국어 화면에서 영어·베트남어(Hello → 哈喽), 베트남어 화면에서 영어(Thank you → thanh-kiu)도 이제 발음이 나와요 — 6개 언어 모든 조합
+- 📱 **폴드 넓은 화면 아래 잘림 수정**: 늑대 돌리기 · 늑대 룰렛 · 4목 · 돌림판 · 숫자 뒤집기 잭팟 판이 화면 안에 꼭 맞게
+- 📋 **정해진 벌칙 미리 보기**: 플링코는 시작 전에 칸 7종, 글로벌 킹스컵은 시작 전 설명 화면에 카드 13장별 할 일
 
-### Wolf Games v2.3.2 (English)
-- 🗣️ Phrase Cards: pronunciation now shows for every language pair, including Vietnamese on the English screen (Xin chào → sin chow)
+### Wolf Games v2.3.3 (English)
+- 📱 Fixed bottom cut-off on wide screens like an unfolded Fold (Wolf Spin, Wolf Roulette, Connect 4, Roulette, Number Flip Jackpot)
+- 📋 See set penalties before starting: Plinko slots and the King's Cup card list
 
 > 본 게임은 친목 도모를 위한 단순 랜덤 벌칙 게임이며, 과도한 몰입이나 오프라인에서의 무리한 벌칙 수행(음주 강요 등)으로 인한 사고에 대해 개발자는 책임지지 않습니다.
 

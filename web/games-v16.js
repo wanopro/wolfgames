@@ -91,7 +91,10 @@ export function simulate(W, H, x0, seed) {
 export function plinko(root, back) {
   const s = S();
   let cv = null;
-  const setup = () => { if (cv) { cv.stop(); cv = null; } root.replaceChildren(top(s.plinkoTitle, back), h('div', { class: 'body' }, setupPanel(s.plinkoDesc, play))); };
+  const setup = () => { if (cv) { cv.stop(); cv = null; } root.replaceChildren(top(s.plinkoTitle, back), h('div', { class: 'body' }, setupPanel(s.plinkoDesc, play, slotChips()))); };
+  // 시작 전 설명에 아래 칸 종류(벌칙 목록)를 미리 보여줌
+  const slotChips = () => h('div', { class: 'chips' }, ...PLINKO_ICONS.map((ic, i) => h('div', { class: 'chip', style: `background:${PLINKO_COLS[i]}33;border-color:${PLINKO_COLS[i]}` },
+    h('span', { class: 'ci' }, ic), h('span', { class: 'cl' }, s.plinkoSlots.split('|')[i].split(SEP).join('\n')))));
   const play = () => {
     const labels = s.plinkoSlots.split('|');
     // phase: ready → drop → result → shuffle → ready

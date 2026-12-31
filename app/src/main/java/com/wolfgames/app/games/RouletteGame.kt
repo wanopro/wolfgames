@@ -7,6 +7,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -149,11 +150,11 @@ private fun RoulettePlay(m: Int, k: Int, onSetup: () -> Unit) {
         )
         Text(s.wheelInfo(m, k), color = WG.SubText, fontSize = 14.sp)
 
-        Spacer(Modifier.weight(1f))
+        // 남은 공간 안에 꼭 맞게 (폴드처럼 가로로 넓은 화면에서도 아래가 안 잘리게)
+        Box(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.Center) {
 
         Canvas(
             Modifier
-                .fillMaxWidth()
                 .aspectRatio(1f)
                 .clickable(interactionSource = tapSource, indication = null) { spin() },
         ) {
@@ -225,7 +226,7 @@ private fun RoulettePlay(m: Int, k: Int, onSetup: () -> Unit) {
             drawPath(pointer, Color.Black, style = Stroke(width = 2.dp.toPx()))
         }
 
-        Spacer(Modifier.weight(1f))
+        }
 
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             BigButton(s.spin, Modifier.weight(1f), enabled = !spinning) { spin() }

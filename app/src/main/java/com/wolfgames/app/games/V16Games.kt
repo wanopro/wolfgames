@@ -2,6 +2,27 @@ package com.wolfgames.app.games
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.shape.RoundedCornerShape
+import com.wolfgames.app.ui.Text
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -52,9 +73,9 @@ private fun ease(u: Float) = 1f - (1f - u.coerceIn(0f, 1f)).pow(3)
 
 /** 설정 화면 → 게임 화면 */
 @Composable
-private fun SetupThen16(title: String, onBack: () -> Unit, desc: String, game: @Composable () -> Unit) {
+private fun SetupThen16(title: String, onBack: () -> Unit, desc: String, extra: @Composable ColumnScope.() -> Unit = {}, game: @Composable () -> Unit) {
     var started by rememberSaveable { mutableStateOf(com.wolfgames.app.DebugOpen.autostart) }
-    if (!started) GameScaffold(title, onBack) { SetupPanel(desc, { started = true }) {} }
+    if (!started) GameScaffold(title, onBack) { SetupPanel(desc, { started = true }, content = extra) }
     else { BackHandler { started = false }; GameScaffold(title, onBack = { started = false }) { game() } }
 }
 
@@ -252,7 +273,7 @@ private class PlinkoGame(val vibe: Vibe) : PadGame {
 @Composable
 fun PlinkoScreen(onBack: () -> Unit) {
     val s = LocalStrings.current; val vibe = LocalVibe.current
-    SetupThen16(s.plinkoTitle, onBack, s.plinkoDesc) { PadCanvas(remember { PlinkoGame(vibe) }) }
+    SetupThen16(s.plinkoTitle, onBack, s.plinkoDesc, extra = { PlinkoSlotChips(s.plinkoSlots) }) { PadCanvas(remember { PlinkoGame(vibe) }) }
 }
 
 // ===================== 🟢🔴 삼목 =====================
@@ -451,3 +472,29 @@ fun GomokuScreen(onBack: () -> Unit) {
     val s = LocalStrings.current; val vibe = LocalVibe.current
     SetupThen16(s.gomokuTitle, onBack, s.gomokuDesc) { PadCanvas(remember { GomokuGame(vibe) }) }
 }
+
+/** 시작 전 설명에 아래 칸 종류(벌칙 목록)를 미리 보여줌 (한 줄에 4개) */
+@Composable
+private fun PlinkoSlotChips(slots: String) {
+    val labels = slots.split('|')
+    Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        PLINKO_ICONS.indices.chunked(4).forEach { row ->
+            Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                row.forEach { i ->
+                    val col = Color(android.graphics.Color.parseColor(PLINKO_COLS[i]))
+                    Column(
+                        Modifier.weight(1f).fillMaxHeight().clip(RoundedCornerShape(12.dp)).background(col.copy(alpha = 0.2f))
+                            .border(1.5.dp, col, RoundedCornerShape(12.dp)).padding(horizontal = 4.dp, vertical = 8.dp),
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.Center,
+                    ) {
+                        Text(ic(i), fontSize = 22.sp)
+                        Text(labels.getOrElse(i) { "" }, color = Color.White, fontSize = 12.5.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center, lineHeight = 16.sp)
+                    }
+                }
+                repeat(4 - row.size) { Spacer(Modifier.weight(1f)) }
+            }
+        }
+    }
+}
+private fun ic(i: Int) = PLINKO_ICONS[i]
